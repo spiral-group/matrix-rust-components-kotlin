@@ -1,3 +1,5 @@
+// Modified by the Spiral authors, 2026: the POM names Spiral's fork; the licence stays Apache-2.0.
+
 apply plugin: 'maven-publish'
 apply plugin: 'signing'
 
@@ -27,7 +29,7 @@ afterEvaluate {
                 pom {
                     name = PUBLISH_ARTIFACT_ID
                     description = PUBLISH_DESCRIPTION
-                    url = 'https://github.com/matrix-org/matrix-rust-components-kotlin'
+                    url = 'https://github.com/spiral-group/matrix-rust-components-kotlin'
                     licenses {
                         license {
                             name = 'The Apache Software License, Version 2.0'
@@ -36,16 +38,16 @@ afterEvaluate {
                     }
                     developers {
                         developer {
-                            id = 'matrixdev'
-                            name = 'matrixdev'
-                            email = 'android@element.io'
+                            id = 'spiral'
+                            name = 'the Spiral authors'
+                            email = 'support@spiral.md'
                         }
                     }
 
                     scm {
-                        connection = 'scm:git:git://github.com/matrix-org/matrix-rust-components-kotlin.git'
-                        developerConnection = 'scm:git:ssh://git@github.com/matrix-org/matrix-rust-components-kotlin.git'
-                        url = 'https://github.com/matrix-org/matrix-rust-components-kotlin'
+                        connection = 'scm:git:git://github.com/spiral-group/matrix-rust-components-kotlin.git'
+                        developerConnection = 'scm:git:ssh://git@github.com/spiral-group/matrix-rust-components-kotlin.git'
+                        url = 'https://github.com/spiral-group/matrix-rust-components-kotlin'
                     }
                 }
             }

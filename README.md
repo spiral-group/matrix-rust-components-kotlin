@@ -1,3 +1,17 @@
+<!-- Modified by the Spiral authors, 2026: this fork, its releases and where to ask for sources. -->
+
+# Spiral's fork
+
+This is Spiral's fork of matrix-rust-components-kotlin. It distributes the Android library
+(`org.matrix.rustcomponents:sdk-android`) built from [Spiral's matrix-rust-sdk](https://github.com/spiral-group/matrix-rust-sdk),
+as GitHub release assets in the layout an Ivy repository reads: tag `sdk-<version>`, version
+`<upstream>-spiral.<n>`. It is never published to Maven Central. NOTICE says what was changed;
+`PROVENANCE.json` names the SDK commit, the toolchain and the sha256 of every file of the release.
+A release is built with `Tools/Release/build-release.sh` and checked with `Tools/Release/release_assets.py check`,
+which also runs on the downloaded assets. Source requests and security reports: support@spiral.md.
+
+The upstream text follows.
+
 # Matrix rust components kotlin
 
 This repository is used for distributing kotlin releases of the Matrix Rust SDK. It'll provide the corresponding aar and also publish them on maven.

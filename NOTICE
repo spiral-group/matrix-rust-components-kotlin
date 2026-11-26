@@ -1,0 +1,30 @@
+matrix-rust-components-kotlin, Spiral's fork
+Copyright 2026 the Spiral authors.
+
+"The Spiral authors" is Andrii Panasiuk, the individual developer who
+publishes Spiral and holds the copyright in Spiral's code. Spiral is the
+product's name, not a company.
+
+Source requests: support@spiral.md
+
+This repository is a modified version of matrix-rust-components-kotlin
+(https://github.com/matrix-org/matrix-rust-components-kotlin), Copyright The
+Matrix.org Foundation C.I.C. and its contributors, licensed under the Apache
+License, Version 2.0 (LICENSE; upstream names the licence in its README and
+POM but ships no LICENSE file, so the text was added here).
+
+The Spiral authors modified it in 2026. Their changes are licensed under the
+Apache License, Version 2.0, too. They sit on top of the upstream tag
+sdk-v26.11.17, so `git diff sdk-v26.11.17` lists every file they added,
+changed or removed. The files they added carry the header "Copyright 2026 the
+Spiral authors.". Every upstream file they changed by hand says so near its
+top ("Modified by the Spiral authors, 2026: ..."), except the Kotlin files in
+sdk/sdk-android/src/main/kotlin, which are generated, and
+buildSrc/src/main/kotlin/BuildVersionsSDK.kt, which scripts/release.sh stamps.
+They removed upstream's GitHub workflows (.github/workflows), which publish
+with upstream's credentials.
+
+The generated Kotlin and the AAR of each release are built from Spiral's fork
+of matrix-rust-sdk (https://github.com/spiral-group/matrix-rust-sdk);
+PROVENANCE.json names the exact commit, the toolchain and the sha256 of every
+file of the release.
