@@ -1936,6 +1936,9 @@ enum class TimelineReadReceiptTracking {
     ALL_EVENTS,
     /**
      * Track read receipts only for message-like events.
+     *
+     * A state event from another user isn't a read: it adds no implicit read
+     * receipt.
      */
     MESSAGE_LIKE_EVENTS,
     /**

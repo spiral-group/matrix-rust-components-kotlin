@@ -1,0 +1,23 @@
+{
+  "artifactName": "sdk-android-26.11.17-spiral.1.aar",
+  "artifactSHA256": "3960db6c54cc7bcfd9717ae7d44c5ee173702eb4f566b266a5695513be630522",
+  "artifacts": {
+    "sdk-android-26.11.17-spiral.1-sources.jar": "877f68e3e015b3c50a147c6f8ac07624992936ae9aa5c8228c3e6349001e242a",
+    "sdk-android-26.11.17-spiral.1.aar": "3960db6c54cc7bcfd9717ae7d44c5ee173702eb4f566b266a5695513be630522",
+    "sdk-android-26.11.17-spiral.1.module": "459308bc04ffa45501809d0ac1109662193f0d59ea4335d5adae4eede79bac59",
+    "sdk-android-26.11.17-spiral.1.pom": "416298a7ae01dd10cf91f95dbd9b5d8a3a44ff4b52c5d68e6351dbf24429c550"
+  },
+  "build": {
+    "androidGradlePlugin": "8.13.2",
+    "cargoNDK": "cargo-ndk 4.1.2",
+    "features": "sentry",
+    "gradle": "8.14.2",
+    "ndk": "29.0.14206865",
+    "profile": "small-release-stripped",
+    "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+  },
+  "packageVersion": "26.11.17-spiral.1",
+  "sourceBranch": "spiral/main",
+  "sourceCommit": "e3bb63936c6ddf89f92ba29e6719e6513ff9891f",
+  "sourceUpstreamURL": "https://github.com/spiral-group/matrix-rust-sdk.git"
+}
