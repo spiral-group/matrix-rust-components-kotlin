@@ -953,6 +953,36 @@ internal interface UniffiCallbackInterfaceSpaceServiceSpaceFiltersListenerMethod
 internal interface UniffiCallbackInterfaceSpiralEventListenerMethod0 : com.sun.jna.Callback {
     fun callback(`uniffiHandle`: Long,`events`: RustBuffer.ByValue,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,)
 }
+internal interface UniffiCallbackInterfaceSpiralAgentsAnswerWriterMethod0 : com.sun.jna.Callback {
+    fun callback(`uniffiHandle`: Long,`verdict`: RustBuffer.ByValue,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,)
+}
+internal interface UniffiCallbackInterfaceSpiralAgentsListenerMethod0 : com.sun.jna.Callback {
+    fun callback(`uniffiHandle`: Long,`value`: RustBuffer.ByValue,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,)
+}
+internal interface UniffiCallbackInterfaceSpiralConsentWriterMethod0 : com.sun.jna.Callback {
+    fun callback(`uniffiHandle`: Long,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,)
+}
+internal interface UniffiCallbackInterfaceSpiralFeedListAnswererMethod0 : com.sun.jna.Callback {
+    fun callback(`uniffiHandle`: Long,`held`: RustBuffer.ByValue,`uniffiOutReturn`: RustBuffer,uniffiCallStatus: UniffiRustCallStatus,)
+}
+internal interface UniffiCallbackInterfaceSpiralFeedListenerMethod0 : com.sun.jna.Callback {
+    fun callback(`uniffiHandle`: Long,`value`: RustBuffer.ByValue,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,)
+}
+internal interface UniffiCallbackInterfaceSpiralOwnEditWriterMethod0 : com.sun.jna.Callback {
+    fun callback(`uniffiHandle`: Long,`edit`: RustBuffer.ByValue,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,)
+}
+internal interface UniffiCallbackInterfaceSpiralOwnWriteWriterMethod0 : com.sun.jna.Callback {
+    fun callback(`uniffiHandle`: Long,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,)
+}
+internal interface UniffiCallbackInterfaceSpiralPlatformEffectsMethod0 : com.sun.jna.Callback {
+    fun callback(`uniffiHandle`: Long,`effects`: RustBuffer.ByValue,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,)
+}
+internal interface UniffiCallbackInterfaceSpiralPlatformEffectsMethod1 : com.sun.jna.Callback {
+    fun callback(`uniffiHandle`: Long,`effects`: RustBuffer.ByValue,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,)
+}
+internal interface UniffiCallbackInterfaceSpiralSyncStateListenerMethod0 : com.sun.jna.Callback {
+    fun callback(`uniffiHandle`: Long,`state`: RustBuffer.ByValue,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,)
+}
 internal interface UniffiCallbackInterfaceSyncServiceStateObserverMethod0 : com.sun.jna.Callback {
     fun callback(`uniffiHandle`: Long,`state`: RustBuffer.ByValue,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,)
 }
@@ -1989,6 +2019,180 @@ internal open class UniffiVTableCallbackInterfaceSpiralEventListener(
     }
 
 }
+@Structure.FieldOrder("uniffiFree", "uniffiClone", "write")
+internal open class UniffiVTableCallbackInterfaceSpiralAgentsAnswerWriter(
+    @JvmField internal var `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+    @JvmField internal var `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+    @JvmField internal var `write`: UniffiCallbackInterfaceSpiralAgentsAnswerWriterMethod0? = null,
+) : Structure() {
+    class UniffiByValue(
+        `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+        `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+        `write`: UniffiCallbackInterfaceSpiralAgentsAnswerWriterMethod0? = null,
+    ): UniffiVTableCallbackInterfaceSpiralAgentsAnswerWriter(`uniffiFree`,`uniffiClone`,`write`,), Structure.ByValue
+
+   internal fun uniffiSetValue(other: UniffiVTableCallbackInterfaceSpiralAgentsAnswerWriter) {
+        `uniffiFree` = other.`uniffiFree`
+        `uniffiClone` = other.`uniffiClone`
+        `write` = other.`write`
+    }
+
+}
+@Structure.FieldOrder("uniffiFree", "uniffiClone", "onUpdate")
+internal open class UniffiVTableCallbackInterfaceSpiralAgentsListener(
+    @JvmField internal var `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+    @JvmField internal var `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+    @JvmField internal var `onUpdate`: UniffiCallbackInterfaceSpiralAgentsListenerMethod0? = null,
+) : Structure() {
+    class UniffiByValue(
+        `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+        `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+        `onUpdate`: UniffiCallbackInterfaceSpiralAgentsListenerMethod0? = null,
+    ): UniffiVTableCallbackInterfaceSpiralAgentsListener(`uniffiFree`,`uniffiClone`,`onUpdate`,), Structure.ByValue
+
+   internal fun uniffiSetValue(other: UniffiVTableCallbackInterfaceSpiralAgentsListener) {
+        `uniffiFree` = other.`uniffiFree`
+        `uniffiClone` = other.`uniffiClone`
+        `onUpdate` = other.`onUpdate`
+    }
+
+}
+@Structure.FieldOrder("uniffiFree", "uniffiClone", "write")
+internal open class UniffiVTableCallbackInterfaceSpiralConsentWriter(
+    @JvmField internal var `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+    @JvmField internal var `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+    @JvmField internal var `write`: UniffiCallbackInterfaceSpiralConsentWriterMethod0? = null,
+) : Structure() {
+    class UniffiByValue(
+        `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+        `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+        `write`: UniffiCallbackInterfaceSpiralConsentWriterMethod0? = null,
+    ): UniffiVTableCallbackInterfaceSpiralConsentWriter(`uniffiFree`,`uniffiClone`,`write`,), Structure.ByValue
+
+   internal fun uniffiSetValue(other: UniffiVTableCallbackInterfaceSpiralConsentWriter) {
+        `uniffiFree` = other.`uniffiFree`
+        `uniffiClone` = other.`uniffiClone`
+        `write` = other.`write`
+    }
+
+}
+@Structure.FieldOrder("uniffiFree", "uniffiClone", "answer")
+internal open class UniffiVTableCallbackInterfaceSpiralFeedListAnswerer(
+    @JvmField internal var `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+    @JvmField internal var `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+    @JvmField internal var `answer`: UniffiCallbackInterfaceSpiralFeedListAnswererMethod0? = null,
+) : Structure() {
+    class UniffiByValue(
+        `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+        `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+        `answer`: UniffiCallbackInterfaceSpiralFeedListAnswererMethod0? = null,
+    ): UniffiVTableCallbackInterfaceSpiralFeedListAnswerer(`uniffiFree`,`uniffiClone`,`answer`,), Structure.ByValue
+
+   internal fun uniffiSetValue(other: UniffiVTableCallbackInterfaceSpiralFeedListAnswerer) {
+        `uniffiFree` = other.`uniffiFree`
+        `uniffiClone` = other.`uniffiClone`
+        `answer` = other.`answer`
+    }
+
+}
+@Structure.FieldOrder("uniffiFree", "uniffiClone", "onUpdate")
+internal open class UniffiVTableCallbackInterfaceSpiralFeedListener(
+    @JvmField internal var `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+    @JvmField internal var `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+    @JvmField internal var `onUpdate`: UniffiCallbackInterfaceSpiralFeedListenerMethod0? = null,
+) : Structure() {
+    class UniffiByValue(
+        `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+        `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+        `onUpdate`: UniffiCallbackInterfaceSpiralFeedListenerMethod0? = null,
+    ): UniffiVTableCallbackInterfaceSpiralFeedListener(`uniffiFree`,`uniffiClone`,`onUpdate`,), Structure.ByValue
+
+   internal fun uniffiSetValue(other: UniffiVTableCallbackInterfaceSpiralFeedListener) {
+        `uniffiFree` = other.`uniffiFree`
+        `uniffiClone` = other.`uniffiClone`
+        `onUpdate` = other.`onUpdate`
+    }
+
+}
+@Structure.FieldOrder("uniffiFree", "uniffiClone", "write")
+internal open class UniffiVTableCallbackInterfaceSpiralOwnEditWriter(
+    @JvmField internal var `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+    @JvmField internal var `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+    @JvmField internal var `write`: UniffiCallbackInterfaceSpiralOwnEditWriterMethod0? = null,
+) : Structure() {
+    class UniffiByValue(
+        `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+        `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+        `write`: UniffiCallbackInterfaceSpiralOwnEditWriterMethod0? = null,
+    ): UniffiVTableCallbackInterfaceSpiralOwnEditWriter(`uniffiFree`,`uniffiClone`,`write`,), Structure.ByValue
+
+   internal fun uniffiSetValue(other: UniffiVTableCallbackInterfaceSpiralOwnEditWriter) {
+        `uniffiFree` = other.`uniffiFree`
+        `uniffiClone` = other.`uniffiClone`
+        `write` = other.`write`
+    }
+
+}
+@Structure.FieldOrder("uniffiFree", "uniffiClone", "write")
+internal open class UniffiVTableCallbackInterfaceSpiralOwnWriteWriter(
+    @JvmField internal var `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+    @JvmField internal var `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+    @JvmField internal var `write`: UniffiCallbackInterfaceSpiralOwnWriteWriterMethod0? = null,
+) : Structure() {
+    class UniffiByValue(
+        `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+        `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+        `write`: UniffiCallbackInterfaceSpiralOwnWriteWriterMethod0? = null,
+    ): UniffiVTableCallbackInterfaceSpiralOwnWriteWriter(`uniffiFree`,`uniffiClone`,`write`,), Structure.ByValue
+
+   internal fun uniffiSetValue(other: UniffiVTableCallbackInterfaceSpiralOwnWriteWriter) {
+        `uniffiFree` = other.`uniffiFree`
+        `uniffiClone` = other.`uniffiClone`
+        `write` = other.`write`
+    }
+
+}
+@Structure.FieldOrder("uniffiFree", "uniffiClone", "onFeedEffects", "onAgentsEffects")
+internal open class UniffiVTableCallbackInterfaceSpiralPlatformEffects(
+    @JvmField internal var `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+    @JvmField internal var `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+    @JvmField internal var `onFeedEffects`: UniffiCallbackInterfaceSpiralPlatformEffectsMethod0? = null,
+    @JvmField internal var `onAgentsEffects`: UniffiCallbackInterfaceSpiralPlatformEffectsMethod1? = null,
+) : Structure() {
+    class UniffiByValue(
+        `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+        `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+        `onFeedEffects`: UniffiCallbackInterfaceSpiralPlatformEffectsMethod0? = null,
+        `onAgentsEffects`: UniffiCallbackInterfaceSpiralPlatformEffectsMethod1? = null,
+    ): UniffiVTableCallbackInterfaceSpiralPlatformEffects(`uniffiFree`,`uniffiClone`,`onFeedEffects`,`onAgentsEffects`,), Structure.ByValue
+
+   internal fun uniffiSetValue(other: UniffiVTableCallbackInterfaceSpiralPlatformEffects) {
+        `uniffiFree` = other.`uniffiFree`
+        `uniffiClone` = other.`uniffiClone`
+        `onFeedEffects` = other.`onFeedEffects`
+        `onAgentsEffects` = other.`onAgentsEffects`
+    }
+
+}
+@Structure.FieldOrder("uniffiFree", "uniffiClone", "onUpdate")
+internal open class UniffiVTableCallbackInterfaceSpiralSyncStateListener(
+    @JvmField internal var `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+    @JvmField internal var `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+    @JvmField internal var `onUpdate`: UniffiCallbackInterfaceSpiralSyncStateListenerMethod0? = null,
+) : Structure() {
+    class UniffiByValue(
+        `uniffiFree`: UniffiCallbackInterfaceFree? = null,
+        `uniffiClone`: UniffiCallbackInterfaceClone? = null,
+        `onUpdate`: UniffiCallbackInterfaceSpiralSyncStateListenerMethod0? = null,
+    ): UniffiVTableCallbackInterfaceSpiralSyncStateListener(`uniffiFree`,`uniffiClone`,`onUpdate`,), Structure.ByValue
+
+   internal fun uniffiSetValue(other: UniffiVTableCallbackInterfaceSpiralSyncStateListener) {
+        `uniffiFree` = other.`uniffiFree`
+        `uniffiClone` = other.`uniffiClone`
+        `onUpdate` = other.`onUpdate`
+    }
+
+}
 @Structure.FieldOrder("uniffiFree", "uniffiClone", "onUpdate")
 internal open class UniffiVTableCallbackInterfaceSyncServiceStateObserver(
     @JvmField internal var `uniffiFree`: UniffiCallbackInterfaceFree? = null,
@@ -2205,6 +2409,182 @@ internal object IntegrityCheckingUniffiLib {
     external fun uniffi_matrix_sdk_ffi_checksum_func_message_event_content_new(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_func_parse_matrix_entity_from(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_action_notification(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_action_post_id(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_build_action(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_is_lost_write_redaction(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_lost_write_redaction_reason(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_parse_action(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_artifact_max_bytes(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_artifact_opens(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_write_bucket(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_private_state_fits(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_redaction(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_room_list_move_line(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_write_send_bound_s(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_catalog_digest_matches(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_catalog_max_bytes(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_catalog_parse(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_catalog_template_title(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_call_translation_read(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_others_tool_row(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_own_tool_row(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_room_tools_parse(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_arm_body(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_form_can_submit(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_form_for_edit(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_form_new(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_form_offered_scopes(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_form_params(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_form_scope_needs_members(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_form_trigger(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_is_editable(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_kind_from_wire(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_kind_moment(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_kind_needs_instruction(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_kind_needs_language(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_kind_wire(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_kinds(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_moment_wire(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_offer(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_own_label(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_params_from_json(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_params_json(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_public_label(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_scope(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_tap(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_trigger_from_json(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_trigger_json(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_write_error(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_write_result(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_banner(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_catalog_parse(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_fallback_row(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_newest_server_time(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_redacted_membership_event(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_seed(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_seed_rejoins(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_state_row(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_timeline_event(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_live_post_marker(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_live_post_marker_body_prefix(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_live_post_marker_content(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_artifact_document(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_bridge_failure(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_bridge_ok(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_bridge_request(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_capabilities(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_capability_name(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_change_wording_max_bytes(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_content_json(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_content_max_bytes(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_digest(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_display_aspect(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_grant(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_manifest(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_mount_verdict(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_open(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_origin_check(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_pack(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_pack_template(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_publish_destination(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_request_content(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_request_room_name(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_runtime_supported(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_seed_body_prefix(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_seed_check(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_seed_content(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_shell_csp(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_thread_text(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_time(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_func_create_caption_edit(
     ): Int
@@ -2508,6 +2888,12 @@ internal object IntegrityCheckingUniffiLib {
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_client_upload_encrypted_media(
     ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_client_spiral_newer_access_token(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_client_spiral_platform_sync(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_client_spiral_post_artifact_fetch(
+    ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_client_get_user_presence(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_client_can_set_profile_field(
@@ -2585,6 +2971,8 @@ internal object IntegrityCheckingUniffiLib {
     external fun uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_session_paths(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_set_session_delegate(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_silent_event_types(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_sliding_sync_version_builder(
     ): Int
@@ -3046,6 +3434,8 @@ internal object IntegrityCheckingUniffiLib {
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_room_allow_state_types_at_default_level(
     ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_room_spiral_latest_move_line(
+    ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_room_ignore_device_trust(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_room_send_raw_returning_event_id(
@@ -3055,6 +3445,14 @@ internal object IntegrityCheckingUniffiLib {
     external fun uniffi_matrix_sdk_ffi_checksum_method_room_spiral_load_or_fetch_event_with_relations(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_room_withdraw_verification(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_room_spiral_latest_tools_row_with_event(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_room_spiral_tools_redacted_membership(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_room_spiral_post_edit_content(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_room_spiral_post_live_post(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_roommembersiterator_len(
     ): Int
@@ -3244,7 +3642,201 @@ internal object IntegrityCheckingUniffiLib {
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_spaceservice_top_level_joined_spaces(
     ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_absorb(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_answerable_after_own(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_echo_state(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_next_read(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_prepare_write(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_read_verdict(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_settle_own_write(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_settle_returned_write(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_snapshot(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_write_summary(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralposttouches_allows_haptic(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralposttouches_consume_for_expand(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralposttouches_is_recent(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralposttouches_record(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralposttouches_revoke(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralposttouches_viewer_closed(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiraltokenbucket_take(
+    ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_spiraleventobserver_subscribe(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralcatalog_introduction(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralcatalog_items(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralcatalog_new_items(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralcatalog_resolve(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralcatalog_search(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralcatalog_sections(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralcatalog_titles_json(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_abandon_requests(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_consent_write_failed(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_consent_written(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_failure(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_finish(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_forget(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_is_reading(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_is_stale(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_own_edit(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_own_write(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_read_fresh(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_read_state(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_refresh(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_reread(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_retry_due(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_set_rows(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_show(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_status(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_stop_showing(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_subscribe(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_abandon_requests(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_add_new_posts(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_begin_like(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_clear_new_posts(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_comment(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_discard_comment(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_discard_post(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_end_like(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_finish_badge(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_finish_create_comment(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_finish_create_post(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_finish_list(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_finish_post(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_forget(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_is_like_in_flight(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_list(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_new_posts_count(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_pending_comments(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_pending_posts(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_post(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_publish(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_remove_comment(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_remove_post(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_restore_post(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_retry_comment(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_retry_post(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_revise_post(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_send_comment(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_set_hidden(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_set_likes(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_set_list(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_show_list(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_show_post(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_status(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_stop_showing_list(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_stop_showing_post(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_subscribe(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_upsert(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_upsert_comments(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralplatformsync_agents(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralplatformsync_feed(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralplatformsync_retry_now(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralplatformsync_set_foreground(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralplatformsync_set_language(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralplatformsync_start(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralplatformsync_stop(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralplatformsync_subscribe_state(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralcalltranslationwrite_armed(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralcalltranslationwrite_disabled(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralcalltranslationwrite_room_read(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralcalltranslationwrite_start(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiraltoolstimelineevent_is_read(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiraltoolstimelineevent_origin_server_ts(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_sqlitestorebuilder_cache_size(
     ): Int
@@ -3446,6 +4038,14 @@ internal object IntegrityCheckingUniffiLib {
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_constructor_mediasource_from_url(
     ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_constructor_spiralapppoststate_new(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_constructor_spiralposttouches_new(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_constructor_spiraltokenbucket_new(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_constructor_spiralcalltranslationwrite_new(
+    ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_constructor_sqlitestorebuilder_new(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_accountdatalistener_on_change(
@@ -3568,6 +4168,26 @@ internal object IntegrityCheckingUniffiLib {
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_spiraleventlistener_on_events(
     ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentsanswerwriter_write(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralagentslistener_on_update(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralconsentwriter_write(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedlistanswerer_answer(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralfeedlistener_on_update(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralowneditwriter_write(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralownwritewriter_write(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralplatformeffects_on_feed_effects(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralplatformeffects_on_agents_effects(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_spiralsyncstatelistener_on_update(
+    ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_syncservicestateobserver_on_update(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_synclistenerv2_on_update(
@@ -3646,7 +4266,16 @@ internal object UniffiLib {
         uniffiCallbackInterfaceSpaceRoomListSpaceListener.register(this)
         uniffiCallbackInterfaceSpaceServiceJoinedSpacesListener.register(this)
         uniffiCallbackInterfaceSpaceServiceSpaceFiltersListener.register(this)
+        uniffiCallbackInterfaceSpiralAgentsAnswerWriter.register(this)
+        uniffiCallbackInterfaceSpiralAgentsListener.register(this)
+        uniffiCallbackInterfaceSpiralConsentWriter.register(this)
         uniffiCallbackInterfaceSpiralEventListener.register(this)
+        uniffiCallbackInterfaceSpiralFeedListAnswerer.register(this)
+        uniffiCallbackInterfaceSpiralFeedListener.register(this)
+        uniffiCallbackInterfaceSpiralOwnEditWriter.register(this)
+        uniffiCallbackInterfaceSpiralOwnWriteWriter.register(this)
+        uniffiCallbackInterfaceSpiralPlatformEffects.register(this)
+        uniffiCallbackInterfaceSpiralSyncStateListener.register(this)
         uniffiCallbackInterfaceStickyEventsListener.register(this)
         uniffiCallbackInterfaceSyncListenerV2.register(this)
         uniffiCallbackInterfaceSyncNotificationListener.register(this)
@@ -3976,6 +4605,12 @@ internal object UniffiLib {
     ): Long
     external fun uniffi_matrix_sdk_ffi_fn_method_client_upload_encrypted_media(`ptr`: Long,`data`: RustBuffer.ByValue,
     ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_method_client_spiral_newer_access_token(`ptr`: Long,`rejected`: RustBuffer.ByValue,
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_method_client_spiral_platform_sync(`ptr`: Long,`config`: RustBuffer.ByValue,`me`: RustBuffer.ByValue,`effects`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_method_client_spiral_post_artifact_fetch(`ptr`: Long,`source`: Long,
+    ): Long
     external fun uniffi_matrix_sdk_ffi_fn_method_client_get_user_presence(`ptr`: Long,`userId`: RustBuffer.ByValue,
     ): Long
     external fun uniffi_matrix_sdk_ffi_fn_method_client_can_set_profile_field(`ptr`: Long,`field`: RustBuffer.ByValue,
@@ -4067,6 +4702,8 @@ internal object UniffiLib {
     external fun uniffi_matrix_sdk_ffi_fn_method_clientbuilder_session_paths(`ptr`: Long,`dataPath`: RustBuffer.ByValue,`cachePath`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
     ): Long
     external fun uniffi_matrix_sdk_ffi_fn_method_clientbuilder_set_session_delegate(`ptr`: Long,`sessionDelegate`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_method_clientbuilder_silent_event_types(`ptr`: Long,`eventTypes`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
     ): Long
     external fun uniffi_matrix_sdk_ffi_fn_method_clientbuilder_sliding_sync_version_builder(`ptr`: Long,`versionBuilder`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
     ): Long
@@ -4640,15 +5277,25 @@ internal object UniffiLib {
     ): Long
     external fun uniffi_matrix_sdk_ffi_fn_method_room_allow_state_types_at_default_level(`ptr`: Long,`eventTypes`: RustBuffer.ByValue,
     ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_method_room_spiral_latest_move_line(`ptr`: Long,`language`: RustBuffer.ByValue,
+    ): Long
     external fun uniffi_matrix_sdk_ffi_fn_method_room_ignore_device_trust(`ptr`: Long,`devices`: RustBuffer.ByValue,
     ): Long
-    external fun uniffi_matrix_sdk_ffi_fn_method_room_send_raw_returning_event_id(`ptr`: Long,`eventType`: RustBuffer.ByValue,`content`: RustBuffer.ByValue,
+    external fun uniffi_matrix_sdk_ffi_fn_method_room_send_raw_returning_event_id(`ptr`: Long,`eventType`: RustBuffer.ByValue,`content`: RustBuffer.ByValue,`transactionId`: RustBuffer.ByValue,`start`: RustBuffer.ByValue,`mayHaveSent`: Byte,
     ): Long
     external fun uniffi_matrix_sdk_ffi_fn_method_room_spiral_event_observer(`ptr`: Long,
     ): Long
     external fun uniffi_matrix_sdk_ffi_fn_method_room_spiral_load_or_fetch_event_with_relations(`ptr`: Long,`eventId`: RustBuffer.ByValue,`filter`: RustBuffer.ByValue,
     ): Long
     external fun uniffi_matrix_sdk_ffi_fn_method_room_withdraw_verification(`ptr`: Long,`userIds`: RustBuffer.ByValue,
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_method_room_spiral_latest_tools_row_with_event(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_room_spiral_tools_redacted_membership(`ptr`: Long,`eventId`: RustBuffer.ByValue,`userId`: RustBuffer.ByValue,`originServerTsMs`: Long,
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_method_room_spiral_post_edit_content(`ptr`: Long,`post`: RustBuffer.ByValue,`fileJson`: RustBuffer.ByValue,`eventId`: RustBuffer.ByValue,
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_method_room_spiral_post_live_post(`ptr`: Long,`threadRoot`: RustBuffer.ByValue,`draftEventId`: RustBuffer.ByValue,
     ): Long
     external fun uniffi_matrix_sdk_ffi_fn_clone_roommembersiterator(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
     ): Long
@@ -4906,12 +5553,250 @@ internal object UniffiLib {
     ): Long
     external fun uniffi_matrix_sdk_ffi_fn_method_spaceservice_top_level_joined_spaces(`ptr`: Long,
     ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_clone_spiralapppoststate(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_free_spiralapppoststate(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_constructor_spiralapppoststate_new(`postEventId`: RustBuffer.ByValue,`ownUserId`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_absorb(`ptr`: Long,`rawEvents`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_answerable_after_own(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_echo_state(`ptr`: Long,`pending`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_next_read(`ptr`: Long,`nowS`: Double,`event`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_prepare_write(`ptr`: Long,`opJson`: RustBuffer.ByValue,`pending`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_read_verdict(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_settle_own_write(`ptr`: Long,`eventId`: RustBuffer.ByValue,`write`: RustBuffer.ByValue,`pending`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_settle_returned_write(`ptr`: Long,`write`: RustBuffer.ByValue,`pending`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_snapshot(`ptr`: Long,`language`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_write_summary(`ptr`: Long,`summaryJson`: RustBuffer.ByValue,`touched`: Byte,`joined`: RustBuffer.ByValue,`pending`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_clone_spiralposttouches(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_free_spiralposttouches(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_constructor_spiralposttouches_new(uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralposttouches_allows_haptic(`ptr`: Long,`atS`: Double,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralposttouches_consume_for_expand(`ptr`: Long,`atS`: Double,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralposttouches_is_recent(`ptr`: Long,`atS`: Double,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralposttouches_record(`ptr`: Long,`atS`: Double,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralposttouches_revoke(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralposttouches_viewer_closed(`ptr`: Long,`atS`: Double,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_clone_spiraltokenbucket(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_free_spiraltokenbucket(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_constructor_spiraltokenbucket_new(`capacity`: Int,`refillIntervalS`: Double,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiraltokenbucket_take(`ptr`: Long,`atS`: Double,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
     external fun uniffi_matrix_sdk_ffi_fn_clone_spiraleventobserver(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
     ): Long
     external fun uniffi_matrix_sdk_ffi_fn_free_spiraleventobserver(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
     ): Unit
     external fun uniffi_matrix_sdk_ffi_fn_method_spiraleventobserver_subscribe(`ptr`: Long,`eventTypes`: RustBuffer.ByValue,`listener`: Long,
     ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_clone_spiralcatalog(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_free_spiralcatalog(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralcatalog_introduction(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralcatalog_items(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralcatalog_new_items(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralcatalog_resolve(`ptr`: Long,`id`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralcatalog_search(`ptr`: Long,`query`: RustBuffer.ByValue,`people`: RustBuffer.ByValue,`sectionId`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralcatalog_sections(`ptr`: Long,`people`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralcatalog_titles_json(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_clone_spiralagentscore(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_free_spiralagentscore(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_abandon_requests(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_consent_write_failed(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_consent_written(`ptr`: Long,`writer`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_failure(`ptr`: Long,`resource`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_finish(`ptr`: Long,`ticket`: Long,`outcome`: RustBuffer.ByValue,`hasNeedsAction`: Byte,`writer`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_forget(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_is_reading(`ptr`: Long,`resource`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_is_stale(`ptr`: Long,`resource`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_own_edit(`ptr`: Long,`agent`: RustBuffer.ByValue,`hasCard`: Byte,`writer`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_own_write(`ptr`: Long,`resource`: RustBuffer.ByValue,`writer`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_read_fresh(`ptr`: Long,`resource`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_read_state(`ptr`: Long,`resource`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_refresh(`ptr`: Long,`resource`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_reread(`ptr`: Long,`resource`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_retry_due(`ptr`: Long,`ticket`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_set_rows(`ptr`: Long,`resource`: RustBuffer.ByValue,`rows`: Int,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_show(`ptr`: Long,`resource`: RustBuffer.ByValue,`owner`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_status(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_stop_showing(`ptr`: Long,`resource`: RustBuffer.ByValue,`owner`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_subscribe(`ptr`: Long,`view`: RustBuffer.ByValue,`listener`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_clone_spiralfeedcore(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_free_spiralfeedcore(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_abandon_requests(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_add_new_posts(`ptr`: Long,`ids`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_begin_like(`ptr`: Long,`post`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_clear_new_posts(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_comment(`ptr`: Long,`id`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_discard_comment(`ptr`: Long,`key`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_discard_post(`ptr`: Long,`key`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_end_like(`ptr`: Long,`post`: RustBuffer.ByValue,`outcome`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_finish_badge(`ptr`: Long,`ticket`: Long,`read`: Byte,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_finish_create_comment(`ptr`: Long,`ticket`: Long,`answer`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_finish_create_post(`ptr`: Long,`ticket`: Long,`answer`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_finish_list(`ptr`: Long,`ticket`: Long,`answerer`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_finish_post(`ptr`: Long,`ticket`: Long,`answer`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_forget(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_is_like_in_flight(`ptr`: Long,`post`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_list(`ptr`: Long,`list`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_new_posts_count(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_pending_comments(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_pending_posts(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_post(`ptr`: Long,`id`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_publish(`ptr`: Long,`key`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_remove_comment(`ptr`: Long,`comment`: RustBuffer.ByValue,`post`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_remove_post(`ptr`: Long,`post`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_restore_post(`ptr`: Long,`original`: RustBuffer.ByValue,`from`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_retry_comment(`ptr`: Long,`key`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_retry_post(`ptr`: Long,`key`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_revise_post(`ptr`: Long,`key`: RustBuffer.ByValue,`newKey`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_send_comment(`ptr`: Long,`key`: RustBuffer.ByValue,`post`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_set_hidden(`ptr`: Long,`post`: RustBuffer.ByValue,`hidden`: Byte,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_set_likes(`ptr`: Long,`post`: RustBuffer.ByValue,`likes`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_set_list(`ptr`: Long,`list`: RustBuffer.ByValue,`values`: RustBuffer.ByValue,`posts`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_show_list(`ptr`: Long,`list`: RustBuffer.ByValue,`owner`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_show_post(`ptr`: Long,`post`: RustBuffer.ByValue,`owner`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_status(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_stop_showing_list(`ptr`: Long,`list`: RustBuffer.ByValue,`owner`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_stop_showing_post(`ptr`: Long,`post`: RustBuffer.ByValue,`owner`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_subscribe(`ptr`: Long,`view`: RustBuffer.ByValue,`listener`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_upsert(`ptr`: Long,`posts`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_upsert_comments(`ptr`: Long,`comments`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_clone_spiralplatformsync(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_free_spiralplatformsync(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralplatformsync_agents(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralplatformsync_feed(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralplatformsync_retry_now(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralplatformsync_set_foreground(`ptr`: Long,`foreground`: Byte,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralplatformsync_set_language(`ptr`: Long,`language`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralplatformsync_start(`ptr`: Long,`inBackground`: Byte,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralplatformsync_stop(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralplatformsync_subscribe_state(`ptr`: Long,`listener`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_clone_spiralcalltranslationwrite(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_free_spiralcalltranslationwrite(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_constructor_spiralcalltranslationwrite_new(`wanted`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralcalltranslationwrite_armed(`ptr`: Long,`arm`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralcalltranslationwrite_disabled(`ptr`: Long,`status`: Short,`body`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralcalltranslationwrite_room_read(`ptr`: Long,`roomTools`: RustBuffer.ByValue,`listenLanguage`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiralcalltranslationwrite_start(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_clone_spiraltoolstimelineevent(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_free_spiraltoolstimelineevent(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiraltoolstimelineevent_is_read(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_method_spiraltoolstimelineevent_origin_server_ts(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
     external fun uniffi_matrix_sdk_ffi_fn_clone_sqlitestorebuilder(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
     ): Long
     external fun uniffi_matrix_sdk_ffi_fn_free_sqlitestorebuilder(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
@@ -5248,6 +6133,24 @@ internal object UniffiLib {
     ): Unit
     external fun uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiraleventlistener(`vtable`: UniffiVTableCallbackInterfaceSpiralEventListener,
     ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralagentsanswerwriter(`vtable`: UniffiVTableCallbackInterfaceSpiralAgentsAnswerWriter,
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralagentslistener(`vtable`: UniffiVTableCallbackInterfaceSpiralAgentsListener,
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralconsentwriter(`vtable`: UniffiVTableCallbackInterfaceSpiralConsentWriter,
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralfeedlistanswerer(`vtable`: UniffiVTableCallbackInterfaceSpiralFeedListAnswerer,
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralfeedlistener(`vtable`: UniffiVTableCallbackInterfaceSpiralFeedListener,
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralowneditwriter(`vtable`: UniffiVTableCallbackInterfaceSpiralOwnEditWriter,
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralownwritewriter(`vtable`: UniffiVTableCallbackInterfaceSpiralOwnWriteWriter,
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralplatformeffects(`vtable`: UniffiVTableCallbackInterfaceSpiralPlatformEffects,
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralsyncstatelistener(`vtable`: UniffiVTableCallbackInterfaceSpiralSyncStateListener,
+    ): Unit
     external fun uniffi_matrix_sdk_ffi_fn_init_callback_vtable_syncservicestateobserver(`vtable`: UniffiVTableCallbackInterfaceSyncServiceStateObserver,
     ): Unit
     external fun uniffi_matrix_sdk_ffi_fn_init_callback_vtable_synclistenerv2(`vtable`: UniffiVTableCallbackInterfaceSyncListenerV2,
@@ -5319,6 +6222,182 @@ internal object UniffiLib {
     external fun uniffi_matrix_sdk_ffi_fn_func_message_event_content_new(`msgtype`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
     ): Long
     external fun uniffi_matrix_sdk_ffi_fn_func_parse_matrix_entity_from(`uri`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_action_notification(`rawEvent`: RustBuffer.ByValue,`receiverId`: RustBuffer.ByValue,`language`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_action_post_id(`rawEvent`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_build_action(`postId`: RustBuffer.ByValue,`opJson`: RustBuffer.ByValue,`seq`: Int,`summaryJson`: RustBuffer.ByValue,`mentions`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_is_lost_write_redaction(`rawEvent`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_lost_write_redaction_reason(uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_parse_action(`rawEvent`: RustBuffer.ByValue,`postId`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_artifact_max_bytes(uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_artifact_opens(`byteCount`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_write_bucket(uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_private_state_fits(`stateJson`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_redaction(`rawEvent`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_room_list_move_line(`rawEvent`: RustBuffer.ByValue,`language`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_write_send_bound_s(uniffi_out_err: UniffiRustCallStatus, 
+    ): Double
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_catalog_digest_matches(`bytes`: RustBuffer.ByValue,`expected`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_catalog_max_bytes(uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_catalog_parse(`indexJson`: RustBuffer.ByValue,`languages`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_catalog_template_title(`storedTitlesJson`: RustBuffer.ByValue,`appId`: RustBuffer.ByValue,`languages`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_call_translation_read(`roomTools`: RustBuffer.ByValue,`agentId`: RustBuffer.ByValue,`listenLanguage`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_others_tool_row(`tool`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_own_tool_row(`tool`: RustBuffer.ByValue,`availableToolKinds`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_room_tools_parse(`body`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_arm_body(`params`: RustBuffer.ByValue,`trigger`: RustBuffer.ByValue,`replacesToolId`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_form_can_submit(`form`: RustBuffer.ByValue,`isSubmitting`: Byte,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_form_for_edit(`params`: RustBuffer.ByValue,`trigger`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_form_new(`kind`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_form_offered_scopes(`current`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_form_params(`form`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_form_scope_needs_members(`scope`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_form_trigger(`form`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_is_editable(`params`: RustBuffer.ByValue,`trigger`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_kind_from_wire(`wire`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_kind_moment(`kind`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_kind_needs_instruction(`kind`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_kind_needs_language(`kind`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_kind_wire(`kind`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_kinds(uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_moment_wire(`moment`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_offer(`availableToolKinds`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_own_label(`params`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_params_from_json(`json`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_params_json(`params`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_public_label(`kind`: RustBuffer.ByValue,`targetLanguage`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_scope(`tag`: RustBuffer.ByValue,`members`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_tap(`tool`: RustBuffer.ByValue,`isMine`: Byte,`availableToolKinds`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_trigger_from_json(`json`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_trigger_json(`trigger`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_write_error(`status`: Short,`problemType`: RustBuffer.ByValue,`kind`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tool_write_result(`status`: Short,`body`: RustBuffer.ByValue,`kind`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tools_banner(`events`: RustBuffer.ByValue,`seed`: RustBuffer.ByValue,`seedAtMs`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tools_catalog_parse(`body`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tools_fallback_row(`rawJson`: RustBuffer.ByValue,`sender`: RustBuffer.ByValue,`ownUserId`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tools_newest_server_time(`events`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tools_redacted_membership_event(`eventId`: RustBuffer.ByValue,`userId`: RustBuffer.ByValue,`originServerTsMs`: Long,`memberStateJson`: RustBuffer.ByValue,`ownUserId`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tools_seed(`roomTools`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tools_seed_rejoins(`events`: RustBuffer.ByValue,`ownUserId`: RustBuffer.ByValue,`notBeforeMs`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tools_state_row(`rawJson`: RustBuffer.ByValue,`sender`: RustBuffer.ByValue,`stateKey`: RustBuffer.ByValue,`ownUserId`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_tools_timeline_event(`rawJson`: RustBuffer.ByValue,`ownUserId`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_live_post_marker(`rawEvent`: RustBuffer.ByValue,`ownUserId`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_live_post_marker_body_prefix(uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_live_post_marker_content(`marker`: RustBuffer.ByValue,`action`: RustBuffer.ByValue,`body`: RustBuffer.ByValue,`threadRoot`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_artifact_document(`source`: RustBuffer.ByValue,`isCompiled`: Byte,`origin`: RustBuffer.ByValue,`shellOrigin`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_bridge_failure(`code`: RustBuffer.ByValue,`message`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_bridge_ok(`dataJson`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_bridge_request(`method`: RustBuffer.ByValue,`argsJson`: RustBuffer.ByValue,`granted`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_capabilities(uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_capability_name(`capability`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_change_wording_max_bytes(uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_content_json(`post`: RustBuffer.ByValue,`fileJson`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_content_max_bytes(uniffi_out_err: UniffiRustCallStatus, 
+    ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_digest(`packed`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_display_aspect(`aspect`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Double
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_grant(`requested`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_manifest(`json`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_mount_verdict(`eventRuntime`: RustBuffer.ByValue,`manifest`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_open(`packed`: RustBuffer.ByValue,`claimedSha256`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_origin_check(`origin`: RustBuffer.ByValue,`agentDms`: RustBuffer.ByValue,`rootEvent`: RustBuffer.ByValue,`ownUserId`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_pack(`manifestJson`: RustBuffer.ByValue,`entry`: RustBuffer.ByValue,`source`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_pack_template(`manifestJson`: RustBuffer.ByValue,`module`: RustBuffer.ByValue,`title`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_publish_destination(`hereRoomId`: RustBuffer.ByValue,`livePost`: RustBuffer.ByValue,`publishRoomId`: RustBuffer.ByValue,`draftTargetRoomId`: RustBuffer.ByValue,`draftSender`: RustBuffer.ByValue,`ownUserId`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_request_content(`body`: RustBuffer.ByValue,`targetRoomId`: RustBuffer.ByValue,`targetRoomName`: RustBuffer.ByValue,`members`: RustBuffer.ByValue,`language`: RustBuffer.ByValue,`ownUserId`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_request_room_name(`rootText`: RustBuffer.ByValue,`formats`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_runtime_supported(`runtime`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_seed_body_prefix(uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_seed_check(`body`: RustBuffer.ByValue,`title`: RustBuffer.ByValue,`aspect`: RustBuffer.ByValue,`source`: RustBuffer.ByValue,`asks`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_seed_content(`threadRoot`: RustBuffer.ByValue,`inReplyTo`: RustBuffer.ByValue,`body`: RustBuffer.ByValue,`title`: RustBuffer.ByValue,`aspect`: RustBuffer.ByValue,`source`: RustBuffer.ByValue,`asks`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_shell_csp(`shellOrigin`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_thread_text(`threadRoot`: RustBuffer.ByValue,`inReplyTo`: RustBuffer.ByValue,`text`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_time(`wallMs`: Long,`floorMs`: Long,uniffi_out_err: UniffiRustCallStatus, 
     ): RustBuffer.ByValue
     external fun uniffi_matrix_sdk_ffi_fn_func_create_caption_edit(`caption`: RustBuffer.ByValue,`formattedCaption`: RustBuffer.ByValue,`mentions`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
     ): RustBuffer.ByValue
@@ -5512,6 +6591,270 @@ private fun uniffiCheckApiChecksums(lib: IntegrityCheckingUniffiLib) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_func_parse_matrix_entity_from() and 0xFFFF) != 41615) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_action_notification() and 0xFFFF) != 46305) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_action_post_id() and 0xFFFF) != 45737) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_build_action() and 0xFFFF) != 10075) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_is_lost_write_redaction() and 0xFFFF) != 65298) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_lost_write_redaction_reason() and 0xFFFF) != 21535) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_parse_action() and 0xFFFF) != 58896) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_artifact_max_bytes() and 0xFFFF) != 45803) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_artifact_opens() and 0xFFFF) != 39187) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_write_bucket() and 0xFFFF) != 10565) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_private_state_fits() and 0xFFFF) != 19971) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_redaction() and 0xFFFF) != 21532) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_room_list_move_line() and 0xFFFF) != 6515) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_write_send_bound_s() and 0xFFFF) != 8361) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_catalog_digest_matches() and 0xFFFF) != 9456) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_catalog_max_bytes() and 0xFFFF) != 35094) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_catalog_parse() and 0xFFFF) != 58063) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_catalog_template_title() and 0xFFFF) != 7174) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_call_translation_read() and 0xFFFF) != 44877) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_others_tool_row() and 0xFFFF) != 62645) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_own_tool_row() and 0xFFFF) != 14268) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_room_tools_parse() and 0xFFFF) != 21474) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_arm_body() and 0xFFFF) != 8092) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_form_can_submit() and 0xFFFF) != 62140) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_form_for_edit() and 0xFFFF) != 39076) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_form_new() and 0xFFFF) != 27609) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_form_offered_scopes() and 0xFFFF) != 2498) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_form_params() and 0xFFFF) != 34132) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_form_scope_needs_members() and 0xFFFF) != 20704) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_form_trigger() and 0xFFFF) != 23918) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_is_editable() and 0xFFFF) != 60478) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_kind_from_wire() and 0xFFFF) != 12149) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_kind_moment() and 0xFFFF) != 42903) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_kind_needs_instruction() and 0xFFFF) != 29503) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_kind_needs_language() and 0xFFFF) != 572) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_kind_wire() and 0xFFFF) != 35350) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_kinds() and 0xFFFF) != 15461) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_moment_wire() and 0xFFFF) != 5777) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_offer() and 0xFFFF) != 12293) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_own_label() and 0xFFFF) != 50626) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_params_from_json() and 0xFFFF) != 1803) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_params_json() and 0xFFFF) != 52134) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_public_label() and 0xFFFF) != 16398) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_scope() and 0xFFFF) != 37902) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_tap() and 0xFFFF) != 50276) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_trigger_from_json() and 0xFFFF) != 33004) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_trigger_json() and 0xFFFF) != 54102) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_write_error() and 0xFFFF) != 5601) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tool_write_result() and 0xFFFF) != 45332) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_banner() and 0xFFFF) != 41712) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_catalog_parse() and 0xFFFF) != 36941) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_fallback_row() and 0xFFFF) != 12163) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_newest_server_time() and 0xFFFF) != 40073) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_redacted_membership_event() and 0xFFFF) != 52441) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_seed() and 0xFFFF) != 19427) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_seed_rejoins() and 0xFFFF) != 48201) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_state_row() and 0xFFFF) != 4918) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_tools_timeline_event() and 0xFFFF) != 10443) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_live_post_marker() and 0xFFFF) != 53547) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_live_post_marker_body_prefix() and 0xFFFF) != 5971) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_live_post_marker_content() and 0xFFFF) != 57877) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_artifact_document() and 0xFFFF) != 24975) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_bridge_failure() and 0xFFFF) != 58790) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_bridge_ok() and 0xFFFF) != 10040) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_bridge_request() and 0xFFFF) != 29598) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_capabilities() and 0xFFFF) != 59426) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_capability_name() and 0xFFFF) != 51809) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_change_wording_max_bytes() and 0xFFFF) != 62999) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_content_json() and 0xFFFF) != 41809) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_content_max_bytes() and 0xFFFF) != 47906) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_digest() and 0xFFFF) != 35258) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_display_aspect() and 0xFFFF) != 147) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_grant() and 0xFFFF) != 50637) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_manifest() and 0xFFFF) != 17842) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_mount_verdict() and 0xFFFF) != 30478) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_open() and 0xFFFF) != 18902) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_origin_check() and 0xFFFF) != 64484) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_pack() and 0xFFFF) != 21676) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_pack_template() and 0xFFFF) != 27533) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_publish_destination() and 0xFFFF) != 57597) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_request_content() and 0xFFFF) != 43369) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_request_room_name() and 0xFFFF) != 19664) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_runtime_supported() and 0xFFFF) != 20443) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_seed_body_prefix() and 0xFFFF) != 22380) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_seed_check() and 0xFFFF) != 40240) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_seed_content() and 0xFFFF) != 55229) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_shell_csp() and 0xFFFF) != 11967) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_thread_text() and 0xFFFF) != 43818) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_time() and 0xFFFF) != 10662) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_func_create_caption_edit() and 0xFFFF) != 45966) {
@@ -5967,6 +7310,15 @@ private fun uniffiCheckApiChecksums(lib: IntegrityCheckingUniffiLib) {
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_client_upload_encrypted_media() and 0xFFFF) != 16410) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_client_spiral_newer_access_token() and 0xFFFF) != 27721) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_client_spiral_platform_sync() and 0xFFFF) != 64720) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_client_spiral_post_artifact_fetch() and 0xFFFF) != 8873) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_client_get_user_presence() and 0xFFFF) != 13545) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
@@ -6082,6 +7434,9 @@ private fun uniffiCheckApiChecksums(lib: IntegrityCheckingUniffiLib) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_set_session_delegate() and 0xFFFF) != 12605) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_silent_event_types() and 0xFFFF) != 32952) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_clientbuilder_sliding_sync_version_builder() and 0xFFFF) != 50057) {
@@ -6249,7 +7604,7 @@ private fun uniffiCheckApiChecksums(lib: IntegrityCheckingUniffiLib) {
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_matrixrtcsession_is_joined() and 0xFFFF) != 48644) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
-    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_matrixrtcsession_join() and 0xFFFF) != 35674) {
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_matrixrtcsession_join() and 0xFFFF) != 52558) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_matrixrtcsession_leave() and 0xFFFF) != 28350) {
@@ -6774,10 +8129,13 @@ private fun uniffiCheckApiChecksums(lib: IntegrityCheckingUniffiLib) {
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_allow_state_types_at_default_level() and 0xFFFF) != 22173) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_spiral_latest_move_line() and 0xFFFF) != 65535) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_ignore_device_trust() and 0xFFFF) != 11524) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
-    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_send_raw_returning_event_id() and 0xFFFF) != 30797) {
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_send_raw_returning_event_id() and 0xFFFF) != 15633) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_spiral_event_observer() and 0xFFFF) != 16088) {
@@ -6787,6 +8145,18 @@ private fun uniffiCheckApiChecksums(lib: IntegrityCheckingUniffiLib) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_withdraw_verification() and 0xFFFF) != 37849) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_spiral_latest_tools_row_with_event() and 0xFFFF) != 38888) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_spiral_tools_redacted_membership() and 0xFFFF) != 37354) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_spiral_post_edit_content() and 0xFFFF) != 60866) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_spiral_post_live_post() and 0xFFFF) != 21817) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_roommembersiterator_len() and 0xFFFF) != 36990) {
@@ -7071,7 +8441,298 @@ private fun uniffiCheckApiChecksums(lib: IntegrityCheckingUniffiLib) {
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spaceservice_top_level_joined_spaces() and 0xFFFF) != 25974) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_absorb() and 0xFFFF) != 32954) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_answerable_after_own() and 0xFFFF) != 55116) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_echo_state() and 0xFFFF) != 53309) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_next_read() and 0xFFFF) != 3781) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_prepare_write() and 0xFFFF) != 23427) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_read_verdict() and 0xFFFF) != 35132) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_settle_own_write() and 0xFFFF) != 13684) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_settle_returned_write() and 0xFFFF) != 26889) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_snapshot() and 0xFFFF) != 63613) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralapppoststate_write_summary() and 0xFFFF) != 14979) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralposttouches_allows_haptic() and 0xFFFF) != 46734) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralposttouches_consume_for_expand() and 0xFFFF) != 46799) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralposttouches_is_recent() and 0xFFFF) != 772) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralposttouches_record() and 0xFFFF) != 16088) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralposttouches_revoke() and 0xFFFF) != 18506) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralposttouches_viewer_closed() and 0xFFFF) != 8829) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiraltokenbucket_take() and 0xFFFF) != 17768) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiraleventobserver_subscribe() and 0xFFFF) != 18245) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralcatalog_introduction() and 0xFFFF) != 11087) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralcatalog_items() and 0xFFFF) != 59201) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralcatalog_new_items() and 0xFFFF) != 7347) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralcatalog_resolve() and 0xFFFF) != 19696) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralcatalog_search() and 0xFFFF) != 50674) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralcatalog_sections() and 0xFFFF) != 16539) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralcatalog_titles_json() and 0xFFFF) != 56855) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_abandon_requests() and 0xFFFF) != 39065) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_consent_write_failed() and 0xFFFF) != 6424) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_consent_written() and 0xFFFF) != 23268) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_failure() and 0xFFFF) != 42056) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_finish() and 0xFFFF) != 32345) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_forget() and 0xFFFF) != 1602) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_is_reading() and 0xFFFF) != 27397) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_is_stale() and 0xFFFF) != 34829) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_own_edit() and 0xFFFF) != 12734) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_own_write() and 0xFFFF) != 60544) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_read_fresh() and 0xFFFF) != 44327) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_read_state() and 0xFFFF) != 16605) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_refresh() and 0xFFFF) != 16719) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_reread() and 0xFFFF) != 52251) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_retry_due() and 0xFFFF) != 10907) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_set_rows() and 0xFFFF) != 41454) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_show() and 0xFFFF) != 34401) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_status() and 0xFFFF) != 1647) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_stop_showing() and 0xFFFF) != 2980) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentscore_subscribe() and 0xFFFF) != 31341) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_abandon_requests() and 0xFFFF) != 8585) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_add_new_posts() and 0xFFFF) != 3942) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_begin_like() and 0xFFFF) != 57215) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_clear_new_posts() and 0xFFFF) != 2370) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_comment() and 0xFFFF) != 25295) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_discard_comment() and 0xFFFF) != 9386) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_discard_post() and 0xFFFF) != 37548) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_end_like() and 0xFFFF) != 18073) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_finish_badge() and 0xFFFF) != 25168) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_finish_create_comment() and 0xFFFF) != 60555) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_finish_create_post() and 0xFFFF) != 4102) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_finish_list() and 0xFFFF) != 58346) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_finish_post() and 0xFFFF) != 40145) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_forget() and 0xFFFF) != 57166) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_is_like_in_flight() and 0xFFFF) != 52620) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_list() and 0xFFFF) != 54038) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_new_posts_count() and 0xFFFF) != 29820) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_pending_comments() and 0xFFFF) != 44850) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_pending_posts() and 0xFFFF) != 54250) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_post() and 0xFFFF) != 47635) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_publish() and 0xFFFF) != 11755) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_remove_comment() and 0xFFFF) != 21351) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_remove_post() and 0xFFFF) != 43948) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_restore_post() and 0xFFFF) != 52674) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_retry_comment() and 0xFFFF) != 62563) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_retry_post() and 0xFFFF) != 13920) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_revise_post() and 0xFFFF) != 33011) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_send_comment() and 0xFFFF) != 41767) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_set_hidden() and 0xFFFF) != 37267) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_set_likes() and 0xFFFF) != 50624) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_set_list() and 0xFFFF) != 10595) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_show_list() and 0xFFFF) != 23053) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_show_post() and 0xFFFF) != 28779) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_status() and 0xFFFF) != 53028) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_stop_showing_list() and 0xFFFF) != 44526) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_stop_showing_post() and 0xFFFF) != 3738) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_subscribe() and 0xFFFF) != 54242) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_upsert() and 0xFFFF) != 57681) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedcore_upsert_comments() and 0xFFFF) != 40939) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralplatformsync_agents() and 0xFFFF) != 11723) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralplatformsync_feed() and 0xFFFF) != 40492) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralplatformsync_retry_now() and 0xFFFF) != 4268) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralplatformsync_set_foreground() and 0xFFFF) != 5069) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralplatformsync_set_language() and 0xFFFF) != 22409) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralplatformsync_start() and 0xFFFF) != 18699) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralplatformsync_stop() and 0xFFFF) != 21763) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralplatformsync_subscribe_state() and 0xFFFF) != 11316) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralcalltranslationwrite_armed() and 0xFFFF) != 60599) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralcalltranslationwrite_disabled() and 0xFFFF) != 38547) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralcalltranslationwrite_room_read() and 0xFFFF) != 35040) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralcalltranslationwrite_start() and 0xFFFF) != 59537) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiraltoolstimelineevent_is_read() and 0xFFFF) != 4100) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiraltoolstimelineevent_origin_server_ts() and 0xFFFF) != 63415) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_sqlitestorebuilder_cache_size() and 0xFFFF) != 51603) {
@@ -7374,6 +9035,18 @@ private fun uniffiCheckApiChecksums(lib: IntegrityCheckingUniffiLib) {
     if ((lib.uniffi_matrix_sdk_ffi_checksum_constructor_mediasource_from_url() and 0xFFFF) != 52389) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_constructor_spiralapppoststate_new() and 0xFFFF) != 40222) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_constructor_spiralposttouches_new() and 0xFFFF) != 10423) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_constructor_spiraltokenbucket_new() and 0xFFFF) != 57670) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_constructor_spiralcalltranslationwrite_new() and 0xFFFF) != 38432) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_constructor_sqlitestorebuilder_new() and 0xFFFF) != 54572) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
@@ -7555,6 +9228,36 @@ private fun uniffiCheckApiChecksums(lib: IntegrityCheckingUniffiLib) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiraleventlistener_on_events() and 0xFFFF) != 30653) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentsanswerwriter_write() and 0xFFFF) != 33894) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralagentslistener_on_update() and 0xFFFF) != 34337) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralconsentwriter_write() and 0xFFFF) != 21230) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedlistanswerer_answer() and 0xFFFF) != 2180) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralfeedlistener_on_update() and 0xFFFF) != 14781) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralowneditwriter_write() and 0xFFFF) != 14931) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralownwritewriter_write() and 0xFFFF) != 7453) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralplatformeffects_on_feed_effects() and 0xFFFF) != 43929) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralplatformeffects_on_agents_effects() and 0xFFFF) != 998) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralsyncstatelistener_on_update() and 0xFFFF) != 1380) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_syncservicestateobserver_on_update() and 0xFFFF) != 48158) {
@@ -9640,6 +11343,37 @@ public interface ClientInterface {
      * or a file in the SDK's sense.
      */
     suspend fun `uploadEncryptedMedia`(`data`: kotlin.ByteArray): EncryptedUpload
+    
+    /**
+     * A token that differs from `rejected`, for a request the platform
+     * refused with `401`: the one held now if it differs, else what the SDK
+     * holds after an authenticated Matrix request, one at a time with every
+     * other caller of this session. `None`: no newer token; the `401` stands.
+     */
+    suspend fun `spiralNewerAccessToken`(`rejected`: kotlin.String): kotlin.String?
+    
+    /**
+     * The platform sync of this session. One per session, never for another
+     * account: it reads this client's tokens while the session lives.
+     */
+    fun `spiralPlatformSync`(`config`: SpiralPlatformConfig, `me`: kotlin.String, `effects`: SpiralPlatformEffects): SpiralPlatformSync
+    
+    /**
+     * The bytes of a post's artifact, read with its bound: in place of
+     * `get_media_content` for an artifact. The packed container for a plain
+     * source; for an encrypted one, the ciphertext is counted (it is as long
+     * as the container) and decrypted only within the bound.
+     *
+     * Read through the authenticated download (`/_matrix/client/v1/media/
+     * download`, or MSC3916's unstable path on a server that announces only
+     * that), never the unauthenticated one, within 120 s for the whole call.
+     * The SDK's media cache is neither read nor written: it is keyed by the
+     * URL alone, which anybody can name with bytes of their own. So an
+     * artifact is fetched anew in each app session; the app keeps what it
+     * read in memory, keyed by digest and source. The caller adds no check
+     * of its own on the size: `spiral_post_open` weighs it again.
+     */
+    suspend fun `spiralPostArtifactFetch`(`source`: MediaSource): kotlin.ByteArray
     
     /**
      * `GET /_matrix/client/v3/presence/{userId}/status`.
@@ -13300,6 +15034,91 @@ open class Client: Disposable, AutoCloseable, ClientInterface
 
     
     /**
+     * A token that differs from `rejected`, for a request the platform
+     * refused with `401`: the one held now if it differs, else what the SDK
+     * holds after an authenticated Matrix request, one at a time with every
+     * other caller of this session. `None`: no newer token; the `401` stands.
+     */
+    @Suppress("ASSIGNED_BUT_NEVER_ACCESSED_VARIABLE")
+    override suspend fun `spiralNewerAccessToken`(`rejected`: kotlin.String) : kotlin.String? {
+        return uniffiRustCallAsync(
+        callWithHandle { uniffiHandle ->
+            UniffiLib.uniffi_matrix_sdk_ffi_fn_method_client_spiral_newer_access_token(
+                uniffiHandle,
+                
+        FfiConverterString.lower(`rejected`),
+            )
+        },
+        { future, callback, continuation -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer(future, callback, continuation) },
+        { future, continuation -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer(future, continuation) },
+        { future -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_free_rust_buffer(future) },
+        // lift function
+        { FfiConverterOptionalString.lift(it) },
+        // Error FFI converter
+        UniffiNullRustCallStatusErrorHandler,
+    )
+    }
+
+    
+    /**
+     * The platform sync of this session. One per session, never for another
+     * account: it reads this client's tokens while the session lives.
+     */
+    @Throws(ClientException::class)override fun `spiralPlatformSync`(`config`: SpiralPlatformConfig, `me`: kotlin.String, `effects`: SpiralPlatformEffects): SpiralPlatformSync {
+            return FfiConverterTypeSpiralPlatformSync.lift(
+    callWithHandle {
+    uniffiRustCallWithError(ClientException) { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_client_spiral_platform_sync(
+        it,
+        
+        FfiConverterTypeSpiralPlatformConfig.lower(`config`),
+        FfiConverterString.lower(`me`),
+        FfiConverterTypeSpiralPlatformEffects.lower(`effects`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The bytes of a post's artifact, read with its bound: in place of
+     * `get_media_content` for an artifact. The packed container for a plain
+     * source; for an encrypted one, the ciphertext is counted (it is as long
+     * as the container) and decrypted only within the bound.
+     *
+     * Read through the authenticated download (`/_matrix/client/v1/media/
+     * download`, or MSC3916's unstable path on a server that announces only
+     * that), never the unauthenticated one, within 120 s for the whole call.
+     * The SDK's media cache is neither read nor written: it is keyed by the
+     * URL alone, which anybody can name with bytes of their own. So an
+     * artifact is fetched anew in each app session; the app keeps what it
+     * read in memory, keyed by digest and source. The caller adds no check
+     * of its own on the size: `spiral_post_open` weighs it again.
+     */
+    @Throws(SpiralArtifactFetchException::class)
+    @Suppress("ASSIGNED_BUT_NEVER_ACCESSED_VARIABLE")
+    override suspend fun `spiralPostArtifactFetch`(`source`: MediaSource) : kotlin.ByteArray {
+        return uniffiRustCallAsync(
+        callWithHandle { uniffiHandle ->
+            UniffiLib.uniffi_matrix_sdk_ffi_fn_method_client_spiral_post_artifact_fetch(
+                uniffiHandle,
+                
+        FfiConverterTypeMediaSource.lower(`source`),
+            )
+        },
+        { future, callback, continuation -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer(future, callback, continuation) },
+        { future, continuation -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer(future, continuation) },
+        { future -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_free_rust_buffer(future) },
+        // lift function
+        { FfiConverterByteArray.lift(it) },
+        // Error FFI converter
+        SpiralArtifactFetchException.ErrorHandler,
+    )
+    }
+
+    
+    /**
      * `GET /_matrix/client/v3/presence/{userId}/status`.
      *
      * Synapse answers `403 M_FORBIDDEN` ("You are not allowed to see their
@@ -13757,6 +15576,21 @@ public interface ClientBuilderInterface {
     fun `sessionPaths`(`dataPath`: kotlin.String, `cachePath`: kotlin.String): ClientBuilder
     
     fun `setSessionDelegate`(`sessionDelegate`: ClientSessionDelegate): ClientBuilder
+    
+    /**
+     * Never notify about events of these types: wherever the SDK computes
+     * push actions (sync, decryption, back-pagination, the notification
+     * client), they get none, whatever push rule matches them. They then
+     * count as neither a notification nor a mention, and
+     * `NotificationClient` reports them as filtered out.
+     *
+     * Compared exactly with the event's `type`, after decryption, for
+     * message-like and state events alike. Timelines, the latest event and
+     * unread message counts don't change. Set it on every client builder,
+     * the sign-in one and the notification extension's included. Empty by
+     * default. See `docs/silent-event-types.md` in this crate.
+     */
+    fun `silentEventTypes`(`eventTypes`: List<kotlin.String>): ClientBuilder
     
     fun `slidingSyncVersionBuilder`(`versionBuilder`: SlidingSyncVersionBuilder): ClientBuilder
     
@@ -14368,6 +16202,33 @@ open class ClientBuilder: Disposable, AutoCloseable, ClientBuilderInterface
         it,
         
         FfiConverterTypeClientSessionDelegate.lower(`sessionDelegate`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * Never notify about events of these types: wherever the SDK computes
+     * push actions (sync, decryption, back-pagination, the notification
+     * client), they get none, whatever push rule matches them. They then
+     * count as neither a notification nor a mention, and
+     * `NotificationClient` reports them as filtered out.
+     *
+     * Compared exactly with the event's `type`, after decryption, for
+     * message-like and state events alike. Timelines, the latest event and
+     * unread message counts don't change. Set it on every client builder,
+     * the sign-in one and the notification extension's included. Empty by
+     * default. See `docs/silent-event-types.md` in this crate.
+     */override fun `silentEventTypes`(`eventTypes`: List<kotlin.String>): ClientBuilder {
+            return FfiConverterTypeClientBuilder.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_clientbuilder_silent_event_types(
+        it,
+        
+        FfiConverterSequenceString.lower(`eventTypes`),_status)
 }
     }
     )
@@ -20542,6 +22403,22 @@ public interface MatrixRtcSessionInterface {
      *
      * Calling this twice is a no-op, so a retry cannot produce a duplicate
      * membership.
+     *
+     * The SDK bounds the join itself: a ring's member read at 10 s, the
+     * start of the ring at 20 s from the join's start, the ring request at
+     * 8 s, and the waits for the delayed leave's staging (4 s) and the
+     * first key round (3 s), which carry on in the background. A failed join
+     * answers within 33 s (25 s when it failed before ringing), a
+     * successful one within 35 s. Nothing is published or rung after it
+     * has answered, after a [`Self::leave`] while it joined, or after this
+     * future was cancelled; what it may have published is withdrawn. A
+     * caller that keeps its own bound around this call should only use one
+     * longer than these (40 s), as an outer ceiling.
+     *
+     * When a join cancelled after it joined left its call for this one to
+     * take out, that call's `Ended` arrives while this call runs, before
+     * any update of the new call: don't end the new call on an `Ended`
+     * that arrives during or right after `join()`.
      */
     suspend fun `join`(`configuration`: MatrixRtcJoinConfiguration)
     
@@ -20733,8 +22610,24 @@ open class MatrixRtcSession: Disposable, AutoCloseable, MatrixRtcSessionInterfac
      *
      * Calling this twice is a no-op, so a retry cannot produce a duplicate
      * membership.
+     *
+     * The SDK bounds the join itself: a ring's member read at 10 s, the
+     * start of the ring at 20 s from the join's start, the ring request at
+     * 8 s, and the waits for the delayed leave's staging (4 s) and the
+     * first key round (3 s), which carry on in the background. A failed join
+     * answers within 33 s (25 s when it failed before ringing), a
+     * successful one within 35 s. Nothing is published or rung after it
+     * has answered, after a [`Self::leave`] while it joined, or after this
+     * future was cancelled; what it may have published is withdrawn. A
+     * caller that keeps its own bound around this call should only use one
+     * longer than these (40 s), as an outer ceiling.
+     *
+     * When a join cancelled after it joined left its call for this one to
+     * take out, that call's `Ended` arrives while this call runs, before
+     * any update of the new call: don't end the new call on an `Ended`
+     * that arrives during or right after `join()`.
      */
-    @Throws(ClientException::class)
+    @Throws(MatrixRtcJoinException::class)
     @Suppress("ASSIGNED_BUT_NEVER_ACCESSED_VARIABLE")
     override suspend fun `join`(`configuration`: MatrixRtcJoinConfiguration) {
         return uniffiRustCallAsync(
@@ -20752,7 +22645,7 @@ open class MatrixRtcSession: Disposable, AutoCloseable, MatrixRtcSessionInterfac
         { Unit },
         
         // Error FFI converter
-        ClientException.ErrorHandler,
+        MatrixRtcJoinException.ErrorHandler,
     )
     }
 
@@ -24602,6 +26495,29 @@ public interface RoomInterface {
     suspend fun `allowStateTypesAtDefaultLevel`(`eventTypes`: List<kotlin.String>): kotlin.Boolean
     
     /**
+     * The room list's line when the room's latest event is an Interactive
+     * Post action (`latest_event()` is `Remote` with `MsgLike` content of
+     * kind `Other`, type `com.spiral.app.action`): the move's own
+     * `summary.line` for a reader of `language` (the app's push language),
+     * as `spiral_room_list_move_line` picks it, and the mover. `None` for
+     * any other latest event.
+     *
+     * The mover is named in every room, DMs included, as a message row's
+     * sender is (the operator, 2026-12-08, replacing 2026-12-07's «not in a
+     * DM»): the catalogue's lines no longer name the actor, so in a DM a bare
+     * line would not say whose move it was. The app only draws it, as its
+     * message rows' sender prefix: «You» when `is_own`, the name otherwise,
+     * in their style, then «: » and the line.
+     *
+     * The SDK takes an action as the room's latest event only when it has a
+     * line for some language (`latest_event_message_types`), so a move with
+     * no line never takes the room's last line or place, and a redacted one
+     * gives them back to the event before it. A move lifts the room as a
+     * message does; it never counts as unread.
+     */
+    suspend fun `spiralLatestMoveLine`(`language`: kotlin.String): SpiralMoveLine?
+    
+    /**
      * Set the local trust of the given devices to `LocalTrust::Ignored`, so
      * the next send shares its room key with them despite their owner not
      * having signed them — the user's answer to
@@ -24620,8 +26536,44 @@ public interface RoomInterface {
      * the id — the thread's root is named by it (Brief 0066 step 6: the
      * request for an Interactive Post is the root, the drafts are the
      * replies). `send_raw` throws the id away; this one keeps it.
+     *
+     * With `transaction_id` (a post's write names the one its
+     * `SpiralPendingWrite` carries: `SpiralPreparedWrite`'s for a write the
+     * person made, `SpiralWriteOutcome::Resend`'s for a resend), every try
+     * goes under it, in this
+     * call and in any later one: the server keeps one event however often
+     * it is tried, and a retry after a lost answer returns that event's id.
+     *
+     * How long it is tried depends on the id:
+     * - a write's (`spiral-write-`): the whole call, preparation included,
+     * answers within [`WRITE_SEND_BOUND`] (29 s) of `start`, the host's
+     * start on the write (none: the call's own start), before the shell's
+     * bridge gives up at 30 s. Past it, or when the tries fail and any of
+     * them may have reached the server, [`RawSendError::MaybeSent`]: the
+     * send may still land, and a later try of the app's own under the same
+     * id returns the one event if the server took it. When no try may have
+     * (every one failed to connect, or was refused with a 4xx), the error is
+     * «not sent» (`Generic`, or an encryption refusal). A start already 29 s
+     * back sends nothing and answers `Generic`;
+     * - a resend's (`spiral-resend-`), or any other: network failures are
+     * tried again until the client's own backoff gives up, after 15 minutes
+     * of waits between tries, each try also taking up to the request
+     * timeout. `start` is not used.
+     *
+     * Without it, the send is the client's as before: a fresh transaction
+     * id, the client's retries.
+     *
+     * `may_have_sent`: an earlier call under the same `transaction_id`
+     * answered [`RawSendError::MaybeSent`] (or the app holds the write as
+     * maybe sent). Then this call never answers «not sent»: any failure but
+     * an encryption refusal is `MaybeSent`, as a try of that earlier call may
+     * have made the event; an encryption refusal stops the write, which the
+     * host lets go with nothing said. It is an argument rather than a field
+     * of `start` because a lost write's resend is sent without a start.
+     * Ignored without a `transaction_id`. The host's steps are on
+     * [`RawSendError::MaybeSent`].
      */
-    suspend fun `sendRawReturningEventId`(`eventType`: kotlin.String, `content`: kotlin.String): kotlin.String
+    suspend fun `sendRawReturningEventId`(`eventType`: kotlin.String, `content`: kotlin.String, `transactionId`: kotlin.String? = null, `start`: SpiralWriteStart? = null, `mayHaveSent`: kotlin.Boolean = false): kotlin.String
     
     /**
      * A live view of this room's event cache, for observing event types the
@@ -24660,6 +26612,139 @@ public interface RoomInterface {
      * reason as [`Self::ignore_device_trust`].
      */
     suspend fun `withdrawVerification`(`userIds`: List<kotlin.String>)
+    
+    /**
+     * The room list's line when the room's latest event is a
+     * `com.spiral.tools` state event: the row the timeline draws for it, the
+     * same function as `spiral_tools_state_row`, with the id and time of the
+     * event it was decided for, all from one read of the latest event.
+     *
+     * A second read after `latest_event()` could find a newer event and
+     * show its row under the older event's time. `latest_event()` carries no
+     * event id, so match on `timestamp` and `sender` together: draw the row
+     * only when both equal `latest_event()`'s `Remote` ones, so two tools
+     * changes in one millisecond by different agents never draw one's row
+     * under the other's name. Otherwise, or with `row` `None`, show
+     * `latest_event()` as for any other event (the latest event may have
+     * moved on since `latest_event()`, and the next room list diff brings
+     * it).
+     *
+     * The row is complete: it names its actor («Assistant turned on …»,
+     * «You turned on …»). Show it as the room's last line with no sender
+     * prefix, in group rooms too, where other last lines read «Ann: …».
+     *
+     * The SDK takes a tools event as the room's latest event only when the
+     * timeline draws a row for it (`latest_event_state_types`): one of this
+     * server's agents speaking for itself (keyed by its own sender, an
+     * `agent-` or `assistant-` user of this server), not redacted, and
+     * saying what changed or unreadable («updated its tools», A8a/A11). A
+     * republish that changed nothing (`changes: []`) draws no row, so it
+     * never becomes the latest event: the room keeps its last line and its
+     * place in the list. A person's own `com.spiral.tools` never does.
+     *
+     * Where the two still differ: a redacted tools event. The timeline draws
+     * «updated its tools» for it, while the room list goes back to the
+     * latest event before it.
+     *
+     * After the update that brings this rule, a room keeps the last line it
+     * had until its next event: the SDK works the latest event out again only
+     * when the room's events change, so an earlier tools change doesn't
+     * replace that line by itself.
+     *
+     * `None` when the latest event isn't a remote event with an id, a time
+     * and a sender (none yet, an invite, one of ours still sending). Ask when
+     * `latest_event()` is `Remote` with `State` content of type
+     * `com.spiral.tools`.
+     */
+    fun `spiralLatestToolsRowWithEvent`(): SpiralLatestEventToolsRow?
+    
+    /**
+     * One membership event of the loaded timeline whose original JSON the
+     * timeline no longer holds, because it redacted the event live: a
+     * membership item (`RoomMembership` content) with no `original_json`.
+     * `user_id` is the item's member, `origin_server_ts_ms` its timestamp.
+     *
+     * A redaction keeps the membership and doesn't change the room's state,
+     * so the rules read it from the room's current member state while it is
+     * this event: a leave or kick redacted live still takes the agent's
+     * tools out of the banner. Once the member's membership has moved on,
+     * the banner reads it by the member's next membership in the window.
+     * Make it again when the item changes, as any other.
+     *
+     * A store read that fails is read once more; when that fails too, the
+     * answer is [`SpiralToolsRedactedMembershipError::StoreUnavailable`],
+     * never an event: ask again on the timeline's next diff.
+     */
+    suspend fun `spiralToolsRedactedMembership`(`eventId`: kotlin.String, `userId`: kotlin.String, `originServerTsMs`: kotlin.Long): SpiralToolsTimelineEvent
+    
+    /**
+     * The `m.room.message` content, as JSON text, of an edit replacing the
+     * post `event_id` in this room with `post` and its upload `file_json`:
+     * what Element's `timeline.edit` builds and checks (the SDK's
+     * `make_edit_event`), for the app to send through
+     * `Room::send_raw_returning_event_id`, whose refusals (an identity
+     * change, unverified devices) reach the person, instead of an edit
+     * queued and left wedged. The app says «Updated» only after that send.
+     *
+     * `m.new_content` is the post's content exactly as
+     * `spiral_post_content_json` builds a new post; `m.relates_to` is
+     * `rel_type` `m.replace` of `event_id`; the fallback beside them is that
+     * content with `body` `* ` then the body. No `m.mentions`: a post carries
+     * none, so neither the new content nor the edit names anyone. Written as
+     * `spiral_post_content_json` writes: compact, keys sorted, `/` written
+     * `\/`.
+     *
+     * Refused before anything is read: an `event_id` that is not a Matrix
+     * event ID (`InvalidEventId`); a post and file `spiral_post_content_json`
+     * would refuse other than for its size (`NotAPost`); the post's content
+     * past `spiral_post_content_max_bytes()` (`TooLarge`). Then the event is
+     * read (the event cache, else the server): the server has no such
+     * event (`NotFound`); it could not be read or decrypted now
+     * (`ReadFailed`: try again, never an answer about the post); it was
+     * deleted (`Redacted`, whatever its type); it is a message but no post
+     * (`NotAPost`); someone else sent it (`NotAuthor`); it is no message
+     * (`NotEditable`). Last, the edit past
+     * `spiral_post_content_max_bytes()` (`TooLarge`): an edit carries the
+     * post's content twice, so it reaches the bound first.
+     */
+    suspend fun `spiralPostEditContent`(`post`: InteractivePostContent, `fileJson`: kotlin.String, `eventId`: kotlin.String): kotlin.String
+    
+    /**
+     * The newest live-post marker of the generation thread whose root is
+     * `thread_root`, read from the server when the person taps the draft
+     * `draft_event_id`: the post «Update the post» replaces, `None` when
+     * the thread holds no marker. Pass it to
+     * `spiral_post_publish_destination`; the app orders nothing itself.
+     *
+     * It pages `/relations/{thread_root}/m.thread` backwards (the server's
+     * default, `b`; no `dir` sent), 100 events a page, not recursing, every
+     * time from the server: the SDK's event cache is neither read nor
+     * written. The newest marker is the first of the person's own (by
+     * `sender`, in this room) in the server's order, the room's topological
+     * order; no timestamp is read. The rule, and the events it skips or
+     * fails on, is the posts crate's `LivePostRead`. The read stops once it
+     * holds that marker and the draft (the root as the draft needs none),
+     * so a tap costs about one page per 100 events of the thread newer
+     * than both, the whole thread when it holds no marker: up to 50 pages,
+     * so the app shows that it is checking.
+     *
+     * It fails rather than answer `None` on anything it can't vouch for: a
+     * failed page, an event before the answer that may be the person's own
+     * but can't be read (not decrypted, oversize, unreadable JSON), a read
+     * without the draft, too many pages or too long
+     * ([`SpiralThreadReadError`]).
+     *
+     * A known limit: the server picks the thread's events, so in an
+     * encrypted room it could replay one of the person's own genuine
+     * markers from another thread of the same room.
+     *
+     * It assumes read-after-write: a marker this device sent counts once
+     * its send returned an event ID, because the server's `/relations`
+     * already holds it. That holds for one Synapse process; a homeserver
+     * with workers and replication lag could leave the newest marker out
+     * for a moment, and the draft would then offer the post before it.
+     */
+    suspend fun `spiralPostLivePost`(`threadRoot`: kotlin.String, `draftEventId`: kotlin.String): SpiralLivePostMarker?
     
     companion object
 }
@@ -27707,6 +29792,48 @@ open class Room: Disposable, AutoCloseable, RoomInterface
 
     
     /**
+     * The room list's line when the room's latest event is an Interactive
+     * Post action (`latest_event()` is `Remote` with `MsgLike` content of
+     * kind `Other`, type `com.spiral.app.action`): the move's own
+     * `summary.line` for a reader of `language` (the app's push language),
+     * as `spiral_room_list_move_line` picks it, and the mover. `None` for
+     * any other latest event.
+     *
+     * The mover is named in every room, DMs included, as a message row's
+     * sender is (the operator, 2026-12-08, replacing 2026-12-07's «not in a
+     * DM»): the catalogue's lines no longer name the actor, so in a DM a bare
+     * line would not say whose move it was. The app only draws it, as its
+     * message rows' sender prefix: «You» when `is_own`, the name otherwise,
+     * in their style, then «: » and the line.
+     *
+     * The SDK takes an action as the room's latest event only when it has a
+     * line for some language (`latest_event_message_types`), so a move with
+     * no line never takes the room's last line or place, and a redacted one
+     * gives them back to the event before it. A move lifts the room as a
+     * message does; it never counts as unread.
+     */
+    @Suppress("ASSIGNED_BUT_NEVER_ACCESSED_VARIABLE")
+    override suspend fun `spiralLatestMoveLine`(`language`: kotlin.String) : SpiralMoveLine? {
+        return uniffiRustCallAsync(
+        callWithHandle { uniffiHandle ->
+            UniffiLib.uniffi_matrix_sdk_ffi_fn_method_room_spiral_latest_move_line(
+                uniffiHandle,
+                
+        FfiConverterString.lower(`language`),
+            )
+        },
+        { future, callback, continuation -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer(future, callback, continuation) },
+        { future, continuation -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer(future, continuation) },
+        { future -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_free_rust_buffer(future) },
+        // lift function
+        { FfiConverterOptionalTypeSpiralMoveLine.lift(it) },
+        // Error FFI converter
+        UniffiNullRustCallStatusErrorHandler,
+    )
+    }
+
+    
+    /**
      * Set the local trust of the given devices to `LocalTrust::Ignored`, so
      * the next send shares its room key with them despite their owner not
      * having signed them — the user's answer to
@@ -27746,10 +29873,46 @@ open class Room: Disposable, AutoCloseable, RoomInterface
      * the id — the thread's root is named by it (Brief 0066 step 6: the
      * request for an Interactive Post is the root, the drafts are the
      * replies). `send_raw` throws the id away; this one keeps it.
+     *
+     * With `transaction_id` (a post's write names the one its
+     * `SpiralPendingWrite` carries: `SpiralPreparedWrite`'s for a write the
+     * person made, `SpiralWriteOutcome::Resend`'s for a resend), every try
+     * goes under it, in this
+     * call and in any later one: the server keeps one event however often
+     * it is tried, and a retry after a lost answer returns that event's id.
+     *
+     * How long it is tried depends on the id:
+     * - a write's (`spiral-write-`): the whole call, preparation included,
+     * answers within [`WRITE_SEND_BOUND`] (29 s) of `start`, the host's
+     * start on the write (none: the call's own start), before the shell's
+     * bridge gives up at 30 s. Past it, or when the tries fail and any of
+     * them may have reached the server, [`RawSendError::MaybeSent`]: the
+     * send may still land, and a later try of the app's own under the same
+     * id returns the one event if the server took it. When no try may have
+     * (every one failed to connect, or was refused with a 4xx), the error is
+     * «not sent» (`Generic`, or an encryption refusal). A start already 29 s
+     * back sends nothing and answers `Generic`;
+     * - a resend's (`spiral-resend-`), or any other: network failures are
+     * tried again until the client's own backoff gives up, after 15 minutes
+     * of waits between tries, each try also taking up to the request
+     * timeout. `start` is not used.
+     *
+     * Without it, the send is the client's as before: a fresh transaction
+     * id, the client's retries.
+     *
+     * `may_have_sent`: an earlier call under the same `transaction_id`
+     * answered [`RawSendError::MaybeSent`] (or the app holds the write as
+     * maybe sent). Then this call never answers «not sent»: any failure but
+     * an encryption refusal is `MaybeSent`, as a try of that earlier call may
+     * have made the event; an encryption refusal stops the write, which the
+     * host lets go with nothing said. It is an argument rather than a field
+     * of `start` because a lost write's resend is sent without a start.
+     * Ignored without a `transaction_id`. The host's steps are on
+     * [`RawSendError::MaybeSent`].
      */
     @Throws(RawSendException::class)
     @Suppress("ASSIGNED_BUT_NEVER_ACCESSED_VARIABLE")
-    override suspend fun `sendRawReturningEventId`(`eventType`: kotlin.String, `content`: kotlin.String) : kotlin.String {
+    override suspend fun `sendRawReturningEventId`(`eventType`: kotlin.String, `content`: kotlin.String, `transactionId`: kotlin.String?, `start`: SpiralWriteStart?, `mayHaveSent`: kotlin.Boolean) : kotlin.String {
         return uniffiRustCallAsync(
         callWithHandle { uniffiHandle ->
             UniffiLib.uniffi_matrix_sdk_ffi_fn_method_room_send_raw_returning_event_id(
@@ -27757,6 +29920,9 @@ open class Room: Disposable, AutoCloseable, RoomInterface
                 
         FfiConverterString.lower(`eventType`),
         FfiConverterString.lower(`content`),
+        FfiConverterOptionalString.lower(`transactionId`),
+        FfiConverterOptionalTypeSpiralWriteStart.lower(`start`),
+        FfiConverterBoolean.lower(`mayHaveSent`),
             )
         },
         { future, callback, continuation -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer(future, callback, continuation) },
@@ -27865,6 +30031,215 @@ open class Room: Disposable, AutoCloseable, RoomInterface
         
         // Error FFI converter
         ClientException.ErrorHandler,
+    )
+    }
+
+    
+    /**
+     * The room list's line when the room's latest event is a
+     * `com.spiral.tools` state event: the row the timeline draws for it, the
+     * same function as `spiral_tools_state_row`, with the id and time of the
+     * event it was decided for, all from one read of the latest event.
+     *
+     * A second read after `latest_event()` could find a newer event and
+     * show its row under the older event's time. `latest_event()` carries no
+     * event id, so match on `timestamp` and `sender` together: draw the row
+     * only when both equal `latest_event()`'s `Remote` ones, so two tools
+     * changes in one millisecond by different agents never draw one's row
+     * under the other's name. Otherwise, or with `row` `None`, show
+     * `latest_event()` as for any other event (the latest event may have
+     * moved on since `latest_event()`, and the next room list diff brings
+     * it).
+     *
+     * The row is complete: it names its actor («Assistant turned on …»,
+     * «You turned on …»). Show it as the room's last line with no sender
+     * prefix, in group rooms too, where other last lines read «Ann: …».
+     *
+     * The SDK takes a tools event as the room's latest event only when the
+     * timeline draws a row for it (`latest_event_state_types`): one of this
+     * server's agents speaking for itself (keyed by its own sender, an
+     * `agent-` or `assistant-` user of this server), not redacted, and
+     * saying what changed or unreadable («updated its tools», A8a/A11). A
+     * republish that changed nothing (`changes: []`) draws no row, so it
+     * never becomes the latest event: the room keeps its last line and its
+     * place in the list. A person's own `com.spiral.tools` never does.
+     *
+     * Where the two still differ: a redacted tools event. The timeline draws
+     * «updated its tools» for it, while the room list goes back to the
+     * latest event before it.
+     *
+     * After the update that brings this rule, a room keeps the last line it
+     * had until its next event: the SDK works the latest event out again only
+     * when the room's events change, so an earlier tools change doesn't
+     * replace that line by itself.
+     *
+     * `None` when the latest event isn't a remote event with an id, a time
+     * and a sender (none yet, an invite, one of ours still sending). Ask when
+     * `latest_event()` is `Remote` with `State` content of type
+     * `com.spiral.tools`.
+     */override fun `spiralLatestToolsRowWithEvent`(): SpiralLatestEventToolsRow? {
+            return FfiConverterOptionalTypeSpiralLatestEventToolsRow.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_room_spiral_latest_tools_row_with_event(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * One membership event of the loaded timeline whose original JSON the
+     * timeline no longer holds, because it redacted the event live: a
+     * membership item (`RoomMembership` content) with no `original_json`.
+     * `user_id` is the item's member, `origin_server_ts_ms` its timestamp.
+     *
+     * A redaction keeps the membership and doesn't change the room's state,
+     * so the rules read it from the room's current member state while it is
+     * this event: a leave or kick redacted live still takes the agent's
+     * tools out of the banner. Once the member's membership has moved on,
+     * the banner reads it by the member's next membership in the window.
+     * Make it again when the item changes, as any other.
+     *
+     * A store read that fails is read once more; when that fails too, the
+     * answer is [`SpiralToolsRedactedMembershipError::StoreUnavailable`],
+     * never an event: ask again on the timeline's next diff.
+     */
+    @Throws(SpiralToolsRedactedMembershipException::class)
+    @Suppress("ASSIGNED_BUT_NEVER_ACCESSED_VARIABLE")
+    override suspend fun `spiralToolsRedactedMembership`(`eventId`: kotlin.String, `userId`: kotlin.String, `originServerTsMs`: kotlin.Long) : SpiralToolsTimelineEvent {
+        return uniffiRustCallAsync(
+        callWithHandle { uniffiHandle ->
+            UniffiLib.uniffi_matrix_sdk_ffi_fn_method_room_spiral_tools_redacted_membership(
+                uniffiHandle,
+                
+        FfiConverterString.lower(`eventId`),
+        FfiConverterString.lower(`userId`),
+        FfiConverterLong.lower(`originServerTsMs`),
+            )
+        },
+        { future, callback, continuation -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_poll_u64(future, callback, continuation) },
+        { future, continuation -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_complete_u64(future, continuation) },
+        { future -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_free_u64(future) },
+        // lift function
+        { FfiConverterTypeSpiralToolsTimelineEvent.lift(it) },
+        // Error FFI converter
+        SpiralToolsRedactedMembershipException.ErrorHandler,
+    )
+    }
+
+    
+    /**
+     * The `m.room.message` content, as JSON text, of an edit replacing the
+     * post `event_id` in this room with `post` and its upload `file_json`:
+     * what Element's `timeline.edit` builds and checks (the SDK's
+     * `make_edit_event`), for the app to send through
+     * `Room::send_raw_returning_event_id`, whose refusals (an identity
+     * change, unverified devices) reach the person, instead of an edit
+     * queued and left wedged. The app says «Updated» only after that send.
+     *
+     * `m.new_content` is the post's content exactly as
+     * `spiral_post_content_json` builds a new post; `m.relates_to` is
+     * `rel_type` `m.replace` of `event_id`; the fallback beside them is that
+     * content with `body` `* ` then the body. No `m.mentions`: a post carries
+     * none, so neither the new content nor the edit names anyone. Written as
+     * `spiral_post_content_json` writes: compact, keys sorted, `/` written
+     * `\/`.
+     *
+     * Refused before anything is read: an `event_id` that is not a Matrix
+     * event ID (`InvalidEventId`); a post and file `spiral_post_content_json`
+     * would refuse other than for its size (`NotAPost`); the post's content
+     * past `spiral_post_content_max_bytes()` (`TooLarge`). Then the event is
+     * read (the event cache, else the server): the server has no such
+     * event (`NotFound`); it could not be read or decrypted now
+     * (`ReadFailed`: try again, never an answer about the post); it was
+     * deleted (`Redacted`, whatever its type); it is a message but no post
+     * (`NotAPost`); someone else sent it (`NotAuthor`); it is no message
+     * (`NotEditable`). Last, the edit past
+     * `spiral_post_content_max_bytes()` (`TooLarge`): an edit carries the
+     * post's content twice, so it reaches the bound first.
+     */
+    @Throws(SpiralPostEditRefusal::class)
+    @Suppress("ASSIGNED_BUT_NEVER_ACCESSED_VARIABLE")
+    override suspend fun `spiralPostEditContent`(`post`: InteractivePostContent, `fileJson`: kotlin.String, `eventId`: kotlin.String) : kotlin.String {
+        return uniffiRustCallAsync(
+        callWithHandle { uniffiHandle ->
+            UniffiLib.uniffi_matrix_sdk_ffi_fn_method_room_spiral_post_edit_content(
+                uniffiHandle,
+                
+        FfiConverterTypeInteractivePostContent.lower(`post`),
+        FfiConverterString.lower(`fileJson`),
+        FfiConverterString.lower(`eventId`),
+            )
+        },
+        { future, callback, continuation -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer(future, callback, continuation) },
+        { future, continuation -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer(future, continuation) },
+        { future -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_free_rust_buffer(future) },
+        // lift function
+        { FfiConverterString.lift(it) },
+        // Error FFI converter
+        SpiralPostEditRefusal.ErrorHandler,
+    )
+    }
+
+    
+    /**
+     * The newest live-post marker of the generation thread whose root is
+     * `thread_root`, read from the server when the person taps the draft
+     * `draft_event_id`: the post «Update the post» replaces, `None` when
+     * the thread holds no marker. Pass it to
+     * `spiral_post_publish_destination`; the app orders nothing itself.
+     *
+     * It pages `/relations/{thread_root}/m.thread` backwards (the server's
+     * default, `b`; no `dir` sent), 100 events a page, not recursing, every
+     * time from the server: the SDK's event cache is neither read nor
+     * written. The newest marker is the first of the person's own (by
+     * `sender`, in this room) in the server's order, the room's topological
+     * order; no timestamp is read. The rule, and the events it skips or
+     * fails on, is the posts crate's `LivePostRead`. The read stops once it
+     * holds that marker and the draft (the root as the draft needs none),
+     * so a tap costs about one page per 100 events of the thread newer
+     * than both, the whole thread when it holds no marker: up to 50 pages,
+     * so the app shows that it is checking.
+     *
+     * It fails rather than answer `None` on anything it can't vouch for: a
+     * failed page, an event before the answer that may be the person's own
+     * but can't be read (not decrypted, oversize, unreadable JSON), a read
+     * without the draft, too many pages or too long
+     * ([`SpiralThreadReadError`]).
+     *
+     * A known limit: the server picks the thread's events, so in an
+     * encrypted room it could replay one of the person's own genuine
+     * markers from another thread of the same room.
+     *
+     * It assumes read-after-write: a marker this device sent counts once
+     * its send returned an event ID, because the server's `/relations`
+     * already holds it. That holds for one Synapse process; a homeserver
+     * with workers and replication lag could leave the newest marker out
+     * for a moment, and the draft would then offer the post before it.
+     */
+    @Throws(SpiralThreadReadException::class)
+    @Suppress("ASSIGNED_BUT_NEVER_ACCESSED_VARIABLE")
+    override suspend fun `spiralPostLivePost`(`threadRoot`: kotlin.String, `draftEventId`: kotlin.String) : SpiralLivePostMarker? {
+        return uniffiRustCallAsync(
+        callWithHandle { uniffiHandle ->
+            UniffiLib.uniffi_matrix_sdk_ffi_fn_method_room_spiral_post_live_post(
+                uniffiHandle,
+                
+        FfiConverterString.lower(`threadRoot`),
+        FfiConverterString.lower(`draftEventId`),
+            )
+        },
+        { future, callback, continuation -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_poll_rust_buffer(future, callback, continuation) },
+        { future, continuation -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_complete_rust_buffer(future, continuation) },
+        { future -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_free_rust_buffer(future) },
+        // lift function
+        { FfiConverterOptionalTypeSpiralLivePostMarker.lift(it) },
+        // Error FFI converter
+        SpiralThreadReadException.ErrorHandler,
     )
     }
 
@@ -35659,6 +38034,2333 @@ public object FfiConverterTypeSpan: FfiConverter<Span, Long> {
 
 
 /**
+ * The Agents tab's merge core. Each call is one atomic step.
+ */
+public interface SpiralAgentsCoreInterface {
+    
+    /**
+     * The runner of effects was replaced: nothing it had will be answered and
+     * no wait of it will end. Call once the new runner is ready.
+     */
+    fun `abandonRequests`()
+    
+    /**
+     * The write of the consent failed, and may have landed.
+     */
+    fun `consentWriteFailed`()
+    
+    /**
+     * The server took the person's consent or refusal: written through
+     * `writer` in the same step, so no read that left before can write over
+     * it.
+     */
+    fun `consentWritten`(`writer`: SpiralConsentWriter)
+    
+    /**
+     * Why its last read failed, also beside a value.
+     */
+    fun `failure`(`resource`: SpiralAgentsResource): kotlin.String?
+    
+    /**
+     * The answer to `Read`, and the write of its value through `writer`, in
+     * one step. `has_needs_action`: a hub answer holds what waits too.
+     */
+    fun `finish`(`ticket`: kotlin.ULong, `outcome`: SpiralAgentsOutcome, `hasNeedsAction`: kotlin.Boolean, `writer`: SpiralAgentsAnswerWriter)
+    
+    /**
+     * The session's Agents screens start anew.
+     */
+    fun `forget`()
+    
+    /**
+     * A read of it is on its way.
+     */
+    fun `isReading`(`resource`: SpiralAgentsResource): kotlin.Boolean
+    
+    /**
+     * It is read again when it shows.
+     */
+    fun `isStale`(`resource`: SpiralAgentsResource): kotlin.Boolean
+    
+    /**
+     * The person edited an agent and the server answered with it: written
+     * through `writer` in the same step.
+     */
+    fun `ownEdit`(`agent`: kotlin.String, `hasCard`: kotlin.Boolean, `writer`: SpiralOwnEditWriter)
+    
+    /**
+     * The person's own write answered (the owner DM's re-invite): written
+     * through `writer` in the same step when a value is held, so no read that
+     * left before can write over it. `false` when nothing is held: nothing
+     * is written.
+     */
+    fun `ownWrite`(`resource`: SpiralAgentsResource, `writer`: SpiralOwnWriteWriter): kotlin.Boolean
+    
+    /**
+     * A read made now answers: one on its way answers for it, unless an own
+     * write since drops its answer. Wait while `is_reading`.
+     */
+    fun `readFresh`(`resource`: SpiralAgentsResource)
+    
+    /**
+     * Where the resource stands.
+     */
+    fun `readState`(`resource`: SpiralAgentsResource): SpiralReadState
+    
+    /**
+     * A screen came into view, or the person tapped Retry.
+     */
+    fun `refresh`(`resource`: SpiralAgentsResource)
+    
+    /**
+     * Read by a request that leaves after this call (pull to refresh).
+     */
+    fun `reread`(`resource`: SpiralAgentsResource)
+    
+    /**
+     * The wait of a `Retry` is over.
+     */
+    fun `retryDue`(`ticket`: kotlin.ULong)
+    
+    /**
+     * The app appended a page to what it holds, or took a row out.
+     */
+    fun `setRows`(`resource`: SpiralAgentsResource, `rows`: kotlin.UInt)
+    
+    /**
+     * A screen shows the resource; `owner` is the app's number for it.
+     */
+    fun `show`(`resource`: SpiralAgentsResource, `owner`: kotlin.ULong)
+    
+    /**
+     * The line at the top of the Agents tab's screens.
+     */
+    fun `status`(): SpiralSyncStatus?
+    
+    /**
+     * A screen no longer shows the resource.
+     */
+    fun `stopShowing`(`resource`: SpiralAgentsResource, `owner`: kotlin.ULong)
+    
+    /**
+     * The view now, then each change, until the handle is dropped (a change
+     * already being told when it is dropped may still arrive). Refused from
+     * inside a step (an answerer or a writer).
+     */
+    fun `subscribe`(`view`: SpiralAgentsView, `listener`: SpiralAgentsListener): TaskHandle
+    
+    companion object
+}
+
+/**
+ * The Agents tab's merge core. Each call is one atomic step.
+ */
+open class SpiralAgentsCore: Disposable, AutoCloseable, SpiralAgentsCoreInterface
+{
+
+    @Suppress("UNUSED_PARAMETER")
+    /**
+     * @suppress
+     */
+    constructor(withHandle: UniffiWithHandle, handle: Long) {
+        this.handle = handle
+        this.cleanable = UniffiLib.CLEANER.register(this, UniffiCleanAction(handle))
+    }
+
+    /**
+     * @suppress
+     *
+     * This constructor can be used to instantiate a fake object. Only used for tests. Any
+     * attempt to actually use an object constructed this way will fail as there is no
+     * connected Rust object.
+     */
+    @Suppress("UNUSED_PARAMETER")
+    constructor(noHandle: NoHandle) {
+        this.handle = 0
+        this.cleanable = null
+    }
+
+    protected val handle: Long
+    protected val cleanable: UniffiCleaner.Cleanable?
+
+    private val wasDestroyed = AtomicBoolean(false)
+    private val callCounter = AtomicLong(1)
+
+    /**
+     * Whether the current object has been destroyed and its reference is gone in the Rust side.
+     */
+    val uniffiIsDestroyed: Boolean get() = wasDestroyed.get()
+
+    override fun destroy() {
+        // Only allow a single call to this method.
+        // TODO: maybe we should log a warning if called more than once?
+        if (this.wasDestroyed.compareAndSet(false, true)) {
+            // This decrement always matches the initial count of 1 given at creation time.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    @Synchronized
+    override fun close() {
+        this.destroy()
+    }
+
+    internal inline fun <R> callWithHandle(block: (handle: Long) -> R): R {
+        // Check and increment the call counter, to keep the object alive.
+        // This needs a compare-and-set retry loop in case of concurrent updates.
+        do {
+            val c = this.callCounter.get()
+            if (c == 0L) {
+                throw IllegalStateException("${this.javaClass.simpleName} object has already been destroyed")
+            }
+            if (c == Long.MAX_VALUE) {
+                throw IllegalStateException("${this.javaClass.simpleName} call counter would overflow")
+            }
+        } while (! this.callCounter.compareAndSet(c, c + 1L))
+        // Now we can safely do the method call without the handle being freed concurrently.
+        try {
+            return block(this.uniffiCloneHandle())
+        } finally {
+            // This decrement always matches the increment we performed above.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    // Use a static inner class instead of a closure so as not to accidentally
+    // capture `this` as part of the cleanable's action.
+    private class UniffiCleanAction(private val handle: Long) : Runnable {
+        override fun run() {
+            if (handle == 0.toLong()) {
+                // Fake object created with `NoHandle`, don't try to free.
+                return;
+            }
+            uniffiRustCall { status ->
+                UniffiLib.uniffi_matrix_sdk_ffi_fn_free_spiralagentscore(handle, status)
+            }
+        }
+    }
+
+    /**
+     * @suppress
+     */
+    fun uniffiCloneHandle(): Long {
+        if (handle == 0.toLong()) {
+            throw InternalException("uniffiCloneHandle() called on NoHandle object");
+        }
+        return uniffiRustCall() { status ->
+            UniffiLib.uniffi_matrix_sdk_ffi_fn_clone_spiralagentscore(handle, status)
+        }
+    }
+
+    
+    /**
+     * The runner of effects was replaced: nothing it had will be answered and
+     * no wait of it will end. Call once the new runner is ready.
+     */override fun `abandonRequests`()
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_abandon_requests(
+        it,
+        _status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The write of the consent failed, and may have landed.
+     */override fun `consentWriteFailed`()
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_consent_write_failed(
+        it,
+        _status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The server took the person's consent or refusal: written through
+     * `writer` in the same step, so no read that left before can write over
+     * it.
+     */override fun `consentWritten`(`writer`: SpiralConsentWriter)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_consent_written(
+        it,
+        
+        FfiConverterTypeSpiralConsentWriter.lower(`writer`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * Why its last read failed, also beside a value.
+     */override fun `failure`(`resource`: SpiralAgentsResource): kotlin.String? {
+            return FfiConverterOptionalString.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_failure(
+        it,
+        
+        FfiConverterTypeSpiralAgentsResource.lower(`resource`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The answer to `Read`, and the write of its value through `writer`, in
+     * one step. `has_needs_action`: a hub answer holds what waits too.
+     */override fun `finish`(`ticket`: kotlin.ULong, `outcome`: SpiralAgentsOutcome, `hasNeedsAction`: kotlin.Boolean, `writer`: SpiralAgentsAnswerWriter)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_finish(
+        it,
+        
+        FfiConverterULong.lower(`ticket`),
+        FfiConverterTypeSpiralAgentsOutcome.lower(`outcome`),
+        FfiConverterBoolean.lower(`hasNeedsAction`),
+        FfiConverterTypeSpiralAgentsAnswerWriter.lower(`writer`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The session's Agents screens start anew.
+     */override fun `forget`()
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_forget(
+        it,
+        _status)
+}
+    }
+    
+    
+
+    
+    /**
+     * A read of it is on its way.
+     */override fun `isReading`(`resource`: SpiralAgentsResource): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_is_reading(
+        it,
+        
+        FfiConverterTypeSpiralAgentsResource.lower(`resource`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * It is read again when it shows.
+     */override fun `isStale`(`resource`: SpiralAgentsResource): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_is_stale(
+        it,
+        
+        FfiConverterTypeSpiralAgentsResource.lower(`resource`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The person edited an agent and the server answered with it: written
+     * through `writer` in the same step.
+     */override fun `ownEdit`(`agent`: kotlin.String, `hasCard`: kotlin.Boolean, `writer`: SpiralOwnEditWriter)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_own_edit(
+        it,
+        
+        FfiConverterString.lower(`agent`),
+        FfiConverterBoolean.lower(`hasCard`),
+        FfiConverterTypeSpiralOwnEditWriter.lower(`writer`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The person's own write answered (the owner DM's re-invite): written
+     * through `writer` in the same step when a value is held, so no read that
+     * left before can write over it. `false` when nothing is held: nothing
+     * is written.
+     */override fun `ownWrite`(`resource`: SpiralAgentsResource, `writer`: SpiralOwnWriteWriter): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_own_write(
+        it,
+        
+        FfiConverterTypeSpiralAgentsResource.lower(`resource`),
+        FfiConverterTypeSpiralOwnWriteWriter.lower(`writer`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * A read made now answers: one on its way answers for it, unless an own
+     * write since drops its answer. Wait while `is_reading`.
+     */override fun `readFresh`(`resource`: SpiralAgentsResource)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_read_fresh(
+        it,
+        
+        FfiConverterTypeSpiralAgentsResource.lower(`resource`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * Where the resource stands.
+     */override fun `readState`(`resource`: SpiralAgentsResource): SpiralReadState {
+            return FfiConverterTypeSpiralReadState.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_read_state(
+        it,
+        
+        FfiConverterTypeSpiralAgentsResource.lower(`resource`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * A screen came into view, or the person tapped Retry.
+     */override fun `refresh`(`resource`: SpiralAgentsResource)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_refresh(
+        it,
+        
+        FfiConverterTypeSpiralAgentsResource.lower(`resource`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * Read by a request that leaves after this call (pull to refresh).
+     */override fun `reread`(`resource`: SpiralAgentsResource)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_reread(
+        it,
+        
+        FfiConverterTypeSpiralAgentsResource.lower(`resource`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The wait of a `Retry` is over.
+     */override fun `retryDue`(`ticket`: kotlin.ULong)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_retry_due(
+        it,
+        
+        FfiConverterULong.lower(`ticket`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The app appended a page to what it holds, or took a row out.
+     */override fun `setRows`(`resource`: SpiralAgentsResource, `rows`: kotlin.UInt)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_set_rows(
+        it,
+        
+        FfiConverterTypeSpiralAgentsResource.lower(`resource`),
+        FfiConverterUInt.lower(`rows`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * A screen shows the resource; `owner` is the app's number for it.
+     */override fun `show`(`resource`: SpiralAgentsResource, `owner`: kotlin.ULong)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_show(
+        it,
+        
+        FfiConverterTypeSpiralAgentsResource.lower(`resource`),
+        FfiConverterULong.lower(`owner`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The line at the top of the Agents tab's screens.
+     */override fun `status`(): SpiralSyncStatus? {
+            return FfiConverterOptionalTypeSpiralSyncStatus.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_status(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * A screen no longer shows the resource.
+     */override fun `stopShowing`(`resource`: SpiralAgentsResource, `owner`: kotlin.ULong)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_stop_showing(
+        it,
+        
+        FfiConverterTypeSpiralAgentsResource.lower(`resource`),
+        FfiConverterULong.lower(`owner`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The view now, then each change, until the handle is dropped (a change
+     * already being told when it is dropped may still arrive). Refused from
+     * inside a step (an answerer or a writer).
+     */
+    @Throws(ClientException::class)override fun `subscribe`(`view`: SpiralAgentsView, `listener`: SpiralAgentsListener): TaskHandle {
+            return FfiConverterTypeTaskHandle.lift(
+    callWithHandle {
+    uniffiRustCallWithError(ClientException) { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralagentscore_subscribe(
+        it,
+        
+        FfiConverterTypeSpiralAgentsView.lower(`view`),
+        FfiConverterTypeSpiralAgentsListener.lower(`listener`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+
+    
+
+
+    
+    
+    /**
+     * @suppress
+     */
+    companion object
+    
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAgentsCore: FfiConverter<SpiralAgentsCore, Long> {
+    override fun lower(value: SpiralAgentsCore): Long {
+        return value.uniffiCloneHandle()
+    }
+
+    override fun lift(value: Long): SpiralAgentsCore {
+        return SpiralAgentsCore(UniffiWithHandle, value)
+    }
+
+    override fun read(buf: ByteBuffer): SpiralAgentsCore {
+        return lift(buf.getLong())
+    }
+
+    override fun allocationSize(value: SpiralAgentsCore) = 8UL
+
+    override fun write(value: SpiralAgentsCore, buf: ByteBuffer) {
+        buf.putLong(lower(value))
+    }
+}
+
+
+// This template implements a class for working with a Rust struct via a handle
+// to the live Rust struct on the other side of the FFI.
+//
+// There's some subtlety here, because we have to be careful not to operate on a Rust
+// struct after it has been dropped, and because we must expose a public API for freeing
+// theq Kotlin wrapper object in lieu of reliable finalizers. The core requirements are:
+//
+//   * Each instance holds an opaque handle to the underlying Rust struct.
+//     Method calls need to read this handle from the object's state and pass it in to
+//     the Rust FFI.
+//
+//   * When an instance is no longer needed, its handle should be passed to a
+//     special destructor function provided by the Rust FFI, which will drop the
+//     underlying Rust struct.
+//
+//   * Given an instance, calling code is expected to call the special
+//     `destroy` method in order to free it after use, either by calling it explicitly
+//     or by using a higher-level helper like the `use` method. Failing to do so risks
+//     leaking the underlying Rust struct.
+//
+//   * We can't assume that calling code will do the right thing, and must be prepared
+//     to handle Kotlin method calls executing concurrently with or even after a call to
+//     `destroy`, and to handle multiple (possibly concurrent!) calls to `destroy`.
+//
+//   * We must never allow Rust code to operate on the underlying Rust struct after
+//     the destructor has been called, and must never call the destructor more than once.
+//     Doing so may trigger memory unsafety.
+//
+//   * To mitigate many of the risks of leaking memory and use-after-free unsafety, a `Cleaner`
+//     is implemented to call the destructor when the Kotlin object becomes unreachable.
+//     This is done in a background thread. This is not a panacea, and client code should be aware that
+//      1. the thread may starve if some there are objects that have poorly performing
+//     `drop` methods or do significant work in their `drop` methods.
+//      2. the thread is shared across the whole library. This can be tuned by using `android_cleaner = true`,
+//         or `android = true` in the [`kotlin` section of the `uniffi.toml` file](https://mozilla.github.io/uniffi-rs/kotlin/configuration.html).
+//
+// If we try to implement this with mutual exclusion on access to the handle, there is the
+// possibility of a race between a method call and a concurrent call to `destroy`:
+//
+//    * Thread A starts a method call, reads the value of the handle, but is interrupted
+//      before it can pass the handle over the FFI to Rust.
+//    * Thread B calls `destroy` and frees the underlying Rust struct.
+//    * Thread A resumes, passing the already-read handle value to Rust and triggering
+//      a use-after-free.
+//
+// One possible solution would be to use a `ReadWriteLock`, with each method call taking
+// a read lock (and thus allowed to run concurrently) and the special `destroy` method
+// taking a write lock (and thus blocking on live method calls). However, we aim not to
+// generate methods with any hidden blocking semantics, and a `destroy` method that might
+// block if called incorrectly seems to meet that bar.
+//
+// So, we achieve our goals by giving each instance an associated `AtomicLong` counter to track
+// the number of in-flight method calls, and an `AtomicBoolean` flag to indicate whether `destroy`
+// has been called. These are updated according to the following rules:
+//
+//    * The initial value of the counter is 1, indicating a live object with no in-flight calls.
+//      The initial value for the flag is false.
+//
+//    * At the start of each method call, we atomically check the counter.
+//      If it is 0 then the underlying Rust struct has already been destroyed and the call is aborted.
+//      If it is nonzero them we atomically increment it by 1 and proceed with the method call.
+//
+//    * At the end of each method call, we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+//    * When `destroy` is called, we atomically flip the flag from false to true.
+//      If the flag was already true we silently fail.
+//      Otherwise we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+// Astute readers may observe that this all sounds very similar to the way that Rust's `Arc<T>` works,
+// and indeed it is, with the addition of a flag to guard against multiple calls to `destroy`.
+//
+// The overall effect is that the underlying Rust struct is destroyed only when `destroy` has been
+// called *and* all in-flight method calls have completed, avoiding violating any of the expectations
+// of the underlying Rust code.
+//
+// This makes a cleaner a better alternative to _not_ calling `destroy()` as
+// and when the object is finished with, but the abstraction is not perfect: if the Rust object's `drop`
+// method is slow, and/or there are many objects to cleanup, and it's on a low end Android device, then the cleaner
+// thread may be starved, and the app will leak memory.
+//
+// In this case, `destroy`ing manually may be a better solution.
+//
+// The cleaner can live side by side with the manual calling of `destroy`. In the order of responsiveness, uniffi objects
+// with Rust peers are reclaimed:
+//
+// 1. By calling the `destroy` method of the object, which calls `rustObject.free()`. If that doesn't happen:
+// 2. When the object becomes unreachable, AND the Cleaner thread gets to call `rustObject.free()`. If the thread is starved then:
+// 3. The memory is reclaimed when the process terminates.
+//
+// [1] https://stackoverflow.com/questions/24376768/can-java-finalize-an-object-when-it-is-still-in-scope/24380219
+//
+
+
+/**
+ * What one client knows of one post, and what it may write on it.
+ */
+public interface SpiralAppPostStateInterface {
+    
+    /**
+     * Take raw events, whatever they are, in any order and any number of
+     * times. Whether anything changed, the post becoming cut included
+     * (`SpiralAppPostSnapshot::is_truncated`).
+     */
+    fun `absorb`(`rawEvents`: List<kotlin.String>): kotlin.Boolean
+    
+    /**
+     * Other people's actions after this user's newest one, in room order:
+     * what a write by this user now answers (W9 § 3.5). Only actions the fold
+     * keeps (D18): one whose `seq` an earlier one spent is neither answered
+     * nor where this user stands.
+     */
+    fun `answerableAfterOwn`(): List<SpiralActionRef>
+    
+    /**
+     * The state with this user's writes still on the way applied, as the fold
+     * will apply them: not one whose `seq` a known action already spent,
+     * which lands after it and is dropped (D18). A redacted action spends
+     * nothing, so a write on its `seq` is applied.
+     */
+    fun `echoState`(`pending`: List<SpiralPendingWrite>): kotlin.String
+    
+    /**
+     * When to read the post's relations: what happened at `now_s` seconds of
+     * the post's one monotonic clock (the one `SpiralPostTouches` are stamped
+     * with, which counts the time the phone sleeps; never the wall clock),
+     * and what the app does now. Each answer replaces the one
+     * before, so the app keeps at most one timer for the post:
+     * - `ReadNow`: cancel the timer, read the relations once, absorb what
+     * came, then tell `ReadSucceeded`; tell `ReadFailed` if the read failed.
+     * It comes only when no read is in flight.
+     * - `WakeAt`: at `at_s`, tell `Due`.
+     * - `Idle`: cancel the timer; a read in flight goes on.
+     *
+     * The rules, with the numbers, are the crate's (`ReadSchedule`): a
+     * refresh is up to 5 reads, the next 1 s later while numbers are missing
+     * or the reader wants reading and the known count grows; a post still
+     * partial after a refresh waits 30 s, doubling up to 10 min, before the
+     * next, and a live event's request waits it too; a failed read waits
+     * 2 s, doubling up to 1 min, before the next refresh, and until one read
+     * has succeeded it is read again by itself while a card shows the post;
+     * after a success a failed read keeps the verdict and the next request
+     * reads (the feed's or a live event's after that wait, the person's at
+     * once); one refresh runs and at most one waits; the person's request
+     * reads at once and starts the waits again, and between two reads of a
+     * refresh it makes the next read happen now; while nobody sees the post
+     * (`Hidden`) the feed asks for nothing and a refresh makes no more reads,
+     * and shown again it starts afresh.
+     *
+     * How fresh a post read in full stays is the feed's to say: it isn't
+     * read again until the feed tells `RefreshRequested` (e.g. the post back
+     * in view a minute after its last read), a live event leaves a hole, or
+     * the person asks.
+     */
+    fun `nextRead`(`nowS`: kotlin.Double, `event`: SpiralReadEvent): SpiralReadAction
+    
+    /**
+     * Check a write by this user against everything known and their own
+     * writes still on the way (`pending`, oldest first, each with the `seq`
+     * it was sent with); it is numbered after the highest `seq` known or
+     * pending. Whether the post may be written on at all
+     * (`SpiralAppPostSnapshot::is_ready`, a read that failed) is the app's to
+     * ask first.
+     *
+     * Send the action under the returned `transaction_id`, on the first send
+     * and on every try of the app's own, and keep the ID on the write's
+     * `SpiralPendingWrite`. The write stays pending while the send's tries
+     * run; only a send that still fails takes it back.
+     */
+    fun `prepareWrite`(`opJson`: kotlin.String, `pending`: List<SpiralPendingWrite>): SpiralPreparedWrite
+    
+    /**
+     * What a card may say of the reads: `NotRead` (loading), `Failed` (every
+     * read failed: the failed card with Retry), `Read` (show the snapshot;
+     * a later failed read doesn't change it and isn't read again by itself).
+     */
+    fun `readVerdict`(): SpiralReadVerdict
+    
+    /**
+     * What becomes of this user's `write` now that its own event `event_id`
+     * is back, from the live feed or a relations read alike. Decided here
+     * whole: the app adds no rule of its own about when a write lost.
+     *
+     * The app's part:
+     * - absorb the event first, ask once per event ID, then let the write go;
+     * - pass `pending`: the user's other writes still on the way, oldest
+     * first, without this one;
+     * - keep `is_resend` with each pending write for as long as it keeps it;
+     * - on `Resend`, put `write` in the lost write's place among the pending
+     * writes, redact `redact_event_id` FIRST, then send `content_json`
+     * exactly as it is (the app builds nothing: no mentions, the summary
+     * decided here) under `transaction_id`, through
+     * `Room::send_raw_returning_event_id`, which retries under it; a send
+     * that still fails is the move that didn't count. Redact first: the
+     * send's retries can take minutes, and a redaction queued behind them is
+     * never sent if the post closes meanwhile;
+     * - on `Resend`, `Refused` and `Superseded`, redact `redact_event_id` with
+     * the reason `spiral_lost_write_redaction_reason()` (no other redaction
+     * carries it) through the normal send path (`Room::redact`), retry once
+     * if that send fails, then give up (only that one event can then come
+     * back, if the action that beat it is redacted later);
+     * - on `Refused`, tell the person their move didn't count.
+     *
+     * Pending writes live in memory only: a write lost before the process
+     * died or the post was opened again is never settled, neither sent again
+     * nor redacted (the accepted limit).
+     *
+     * Lost means another action came first at the write's `seq` in room order
+     * (D18). A member of a lost write is overridden when a later write of
+     * this user (pending with a higher `seq`, or kept after it, from any
+     * device) writes on its path, above it or below it, two `incr` or two
+     * `listAppend` on one path excepted. Every member overridden: superseded.
+     * Otherwise the write is sent again once, at the next `seq`, less its
+     * overridden members, when the whole of it means the same on the new
+     * state: every member writes into the user's own `by.<user>` namespace (a
+     * vote keyed by the voter), or is an `incr` of a number or of nothing or a
+     * `listAppend` to a list or to nothing. A write with anything else on a
+     * shared path is a turn (a chess move sets `at`): refused, never sent in
+     * part, even when that member is overridden; so is a resend that loses
+     * again.
+     *
+     * A resend pings nobody, and the lost event is redacted, so whom the lost
+     * write mentioned had their push but no longer shows in `awaiting_reply`:
+     * accepted, so that no one is pinged twice for one move.
+     *
+     * `Landed` can turn out wrong: an action that beat the write may arrive
+     * after the answer (room order is `origin_server_ts`, then the event ID).
+     * The write is then dropped as D18 drops any, and nothing is sent again
+     * or shown.
+     */
+    fun `settleOwnWrite`(`eventId`: kotlin.String, `write`: SpiralPendingWrite, `pending`: List<SpiralPendingWrite>): SpiralWriteOutcome
+    
+    /**
+     * What becomes of this user's `write` if its own event is back, found by
+     * the transaction ID it was sent under (`write.transaction_id`): from the
+     * live feed or a relations read alike. None while no event of it is held:
+     * keep the write as it is.
+     *
+     * Ask it, after absorbing, for every write on the way whose event ID the
+     * app doesn't know: a send still under way (its event came back before
+     * its answer), and one that `Room::send_raw_returning_event_id` said may
+     * have been sent (`RawSendError::MaybeSent`) and is sent again later. A
+     * write whose event ID the app knows is asked about with
+     * `settle_own_write`, which this answers alike; ask once per event ID
+     * either way. A write the app let go (refused, or failed for good) is not
+     * asked about: its event, should one land, counts as the room holds it.
+     *
+     * The event is the first in room order of this user's actions that carry
+     * the ID (`unsigned.transaction_id`, which the server shows only to the
+     * device that sent it: `SpiralParsedAction::transaction_id`). The write
+     * is known by `event_id` from now on: stop sending it again; a send of
+     * it still under way changes nothing when it answers (the same event, or
+     * a copy, which `settle_own_write` answers `Duplicate`). Then do as the
+     * outcome, `settle_own_write`'s for that event, says.
+     */
+    fun `settleReturnedWrite`(`write`: SpiralPendingWrite, `pending`: List<SpiralPendingWrite>): SpiralReturnedWrite?
+    
+    /**
+     * The post as everything absorbed folds it, for a reader of `language`
+     * (a BCP 47 tag; its primary subtag picks the summary's line).
+     */
+    fun `snapshot`(`language`: kotlin.String): SpiralAppPostSnapshot
+    
+    /**
+     * Whom a write by this user pushes, and its summary as it goes out (P6,
+     * W9 § 3.3 step 7, § 3.5, D16), decided here once: the app adds no rule
+     * of its own and sends the action with `spiral_build_action(…,
+     * summary_json, mentions)`.
+     *
+     * `summary_json` is the post's suggestion as it wrote it; `touched`
+     * whether the reader touched the post just now
+     * (`SpiralPostTouches::is_recent`); `joined` the room's joined people as
+     * the app counts them (this user is dropped here); `pending` this user's
+     * writes still on the way, with what each claimed.
+     *
+     * A name is mentioned when the summary's `notify_users` (a list of
+     * strings, else nobody, as every reader reads it) names it, it is
+     * joined, it is not this user, nobody pinged it who is still waiting for
+     * it to act, no write on the way mentions it, it is at most 255 bytes,
+     * once, and among the first 50, whatever `notify` says. Untouched,
+     * `notify_users` keeps only the senders of the moves after this user's
+     * newest that no write on the way answers (with no move of this user's
+     * known, every move so far); left with nobody it goes, and a `ping`
+     * goes as a `badge`. The summary otherwise goes out equal to the one
+     * given, as JSON; its keys are sorted.
+     *
+     * Keep `mentions` and `answers` on the write's `SpiralPendingWrite`:
+     * `answers` are only the moves no write on the way answers yet. A
+     * write that leaves without being resent (refused, superseded, gone)
+     * takes its answers with it: a later untouched write may then ping the
+     * same mover again, whose push the lost event already made. Accepted:
+     * rare, and a push to the mover the post named. Likewise a write that
+     * sorts before the move it answered (clock skew between homeservers)
+     * leaves that move after this user's newest, so later untouched writes
+     * may ping its mover again; with one homeserver today it is not fixed.
+     *
+     * Refused as `spiral_build_action` refuses it: a summary that is not a
+     * JSON object, nests deeper than 32 levels or breaks the number rule.
+     */
+    fun `writeSummary`(`summaryJson`: kotlin.String?, `touched`: kotlin.Boolean, `joined`: List<kotlin.String>, `pending`: List<SpiralPendingWrite>): SpiralWriteSummary
+    
+    companion object
+}
+
+/**
+ * What one client knows of one post, and what it may write on it.
+ */
+open class SpiralAppPostState: Disposable, AutoCloseable, SpiralAppPostStateInterface
+{
+
+    @Suppress("UNUSED_PARAMETER")
+    /**
+     * @suppress
+     */
+    constructor(withHandle: UniffiWithHandle, handle: Long) {
+        this.handle = handle
+        this.cleanable = UniffiLib.CLEANER.register(this, UniffiCleanAction(handle))
+    }
+
+    /**
+     * @suppress
+     *
+     * This constructor can be used to instantiate a fake object. Only used for tests. Any
+     * attempt to actually use an object constructed this way will fail as there is no
+     * connected Rust object.
+     */
+    @Suppress("UNUSED_PARAMETER")
+    constructor(noHandle: NoHandle) {
+        this.handle = 0
+        this.cleanable = null
+    }
+    /**
+     * A reader of the post `post_event_id` that knows nothing yet, for the
+     * user `own_user_id`, who writes on it.
+     */
+    constructor(`postEventId`: kotlin.String, `ownUserId`: kotlin.String) :
+        this(UniffiWithHandle, 
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_constructor_spiralapppoststate_new(
+    
+        
+        FfiConverterString.lower(`postEventId`),
+        FfiConverterString.lower(`ownUserId`),_status)
+}
+    )
+
+    protected val handle: Long
+    protected val cleanable: UniffiCleaner.Cleanable?
+
+    private val wasDestroyed = AtomicBoolean(false)
+    private val callCounter = AtomicLong(1)
+
+    /**
+     * Whether the current object has been destroyed and its reference is gone in the Rust side.
+     */
+    val uniffiIsDestroyed: Boolean get() = wasDestroyed.get()
+
+    override fun destroy() {
+        // Only allow a single call to this method.
+        // TODO: maybe we should log a warning if called more than once?
+        if (this.wasDestroyed.compareAndSet(false, true)) {
+            // This decrement always matches the initial count of 1 given at creation time.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    @Synchronized
+    override fun close() {
+        this.destroy()
+    }
+
+    internal inline fun <R> callWithHandle(block: (handle: Long) -> R): R {
+        // Check and increment the call counter, to keep the object alive.
+        // This needs a compare-and-set retry loop in case of concurrent updates.
+        do {
+            val c = this.callCounter.get()
+            if (c == 0L) {
+                throw IllegalStateException("${this.javaClass.simpleName} object has already been destroyed")
+            }
+            if (c == Long.MAX_VALUE) {
+                throw IllegalStateException("${this.javaClass.simpleName} call counter would overflow")
+            }
+        } while (! this.callCounter.compareAndSet(c, c + 1L))
+        // Now we can safely do the method call without the handle being freed concurrently.
+        try {
+            return block(this.uniffiCloneHandle())
+        } finally {
+            // This decrement always matches the increment we performed above.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    // Use a static inner class instead of a closure so as not to accidentally
+    // capture `this` as part of the cleanable's action.
+    private class UniffiCleanAction(private val handle: Long) : Runnable {
+        override fun run() {
+            if (handle == 0.toLong()) {
+                // Fake object created with `NoHandle`, don't try to free.
+                return;
+            }
+            uniffiRustCall { status ->
+                UniffiLib.uniffi_matrix_sdk_ffi_fn_free_spiralapppoststate(handle, status)
+            }
+        }
+    }
+
+    /**
+     * @suppress
+     */
+    fun uniffiCloneHandle(): Long {
+        if (handle == 0.toLong()) {
+            throw InternalException("uniffiCloneHandle() called on NoHandle object");
+        }
+        return uniffiRustCall() { status ->
+            UniffiLib.uniffi_matrix_sdk_ffi_fn_clone_spiralapppoststate(handle, status)
+        }
+    }
+
+    
+    /**
+     * Take raw events, whatever they are, in any order and any number of
+     * times. Whether anything changed, the post becoming cut included
+     * (`SpiralAppPostSnapshot::is_truncated`).
+     */override fun `absorb`(`rawEvents`: List<kotlin.String>): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_absorb(
+        it,
+        
+        FfiConverterSequenceString.lower(`rawEvents`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * Other people's actions after this user's newest one, in room order:
+     * what a write by this user now answers (W9 § 3.5). Only actions the fold
+     * keeps (D18): one whose `seq` an earlier one spent is neither answered
+     * nor where this user stands.
+     */override fun `answerableAfterOwn`(): List<SpiralActionRef> {
+            return FfiConverterSequenceTypeSpiralActionRef.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_answerable_after_own(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The state with this user's writes still on the way applied, as the fold
+     * will apply them: not one whose `seq` a known action already spent,
+     * which lands after it and is dropped (D18). A redacted action spends
+     * nothing, so a write on its `seq` is applied.
+     */
+    @Throws(SpiralWriteRefusal::class)override fun `echoState`(`pending`: List<SpiralPendingWrite>): kotlin.String {
+            return FfiConverterString.lift(
+    callWithHandle {
+    uniffiRustCallWithError(SpiralWriteRefusal) { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_echo_state(
+        it,
+        
+        FfiConverterSequenceTypeSpiralPendingWrite.lower(`pending`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * When to read the post's relations: what happened at `now_s` seconds of
+     * the post's one monotonic clock (the one `SpiralPostTouches` are stamped
+     * with, which counts the time the phone sleeps; never the wall clock),
+     * and what the app does now. Each answer replaces the one
+     * before, so the app keeps at most one timer for the post:
+     * - `ReadNow`: cancel the timer, read the relations once, absorb what
+     * came, then tell `ReadSucceeded`; tell `ReadFailed` if the read failed.
+     * It comes only when no read is in flight.
+     * - `WakeAt`: at `at_s`, tell `Due`.
+     * - `Idle`: cancel the timer; a read in flight goes on.
+     *
+     * The rules, with the numbers, are the crate's (`ReadSchedule`): a
+     * refresh is up to 5 reads, the next 1 s later while numbers are missing
+     * or the reader wants reading and the known count grows; a post still
+     * partial after a refresh waits 30 s, doubling up to 10 min, before the
+     * next, and a live event's request waits it too; a failed read waits
+     * 2 s, doubling up to 1 min, before the next refresh, and until one read
+     * has succeeded it is read again by itself while a card shows the post;
+     * after a success a failed read keeps the verdict and the next request
+     * reads (the feed's or a live event's after that wait, the person's at
+     * once); one refresh runs and at most one waits; the person's request
+     * reads at once and starts the waits again, and between two reads of a
+     * refresh it makes the next read happen now; while nobody sees the post
+     * (`Hidden`) the feed asks for nothing and a refresh makes no more reads,
+     * and shown again it starts afresh.
+     *
+     * How fresh a post read in full stays is the feed's to say: it isn't
+     * read again until the feed tells `RefreshRequested` (e.g. the post back
+     * in view a minute after its last read), a live event leaves a hole, or
+     * the person asks.
+     */override fun `nextRead`(`nowS`: kotlin.Double, `event`: SpiralReadEvent): SpiralReadAction {
+            return FfiConverterTypeSpiralReadAction.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_next_read(
+        it,
+        
+        FfiConverterDouble.lower(`nowS`),
+        FfiConverterTypeSpiralReadEvent.lower(`event`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * Check a write by this user against everything known and their own
+     * writes still on the way (`pending`, oldest first, each with the `seq`
+     * it was sent with); it is numbered after the highest `seq` known or
+     * pending. Whether the post may be written on at all
+     * (`SpiralAppPostSnapshot::is_ready`, a read that failed) is the app's to
+     * ask first.
+     *
+     * Send the action under the returned `transaction_id`, on the first send
+     * and on every try of the app's own, and keep the ID on the write's
+     * `SpiralPendingWrite`. The write stays pending while the send's tries
+     * run; only a send that still fails takes it back.
+     */
+    @Throws(SpiralWriteRefusal::class)override fun `prepareWrite`(`opJson`: kotlin.String, `pending`: List<SpiralPendingWrite>): SpiralPreparedWrite {
+            return FfiConverterTypeSpiralPreparedWrite.lift(
+    callWithHandle {
+    uniffiRustCallWithError(SpiralWriteRefusal) { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_prepare_write(
+        it,
+        
+        FfiConverterString.lower(`opJson`),
+        FfiConverterSequenceTypeSpiralPendingWrite.lower(`pending`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * What a card may say of the reads: `NotRead` (loading), `Failed` (every
+     * read failed: the failed card with Retry), `Read` (show the snapshot;
+     * a later failed read doesn't change it and isn't read again by itself).
+     */override fun `readVerdict`(): SpiralReadVerdict {
+            return FfiConverterTypeSpiralReadVerdict.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_read_verdict(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * What becomes of this user's `write` now that its own event `event_id`
+     * is back, from the live feed or a relations read alike. Decided here
+     * whole: the app adds no rule of its own about when a write lost.
+     *
+     * The app's part:
+     * - absorb the event first, ask once per event ID, then let the write go;
+     * - pass `pending`: the user's other writes still on the way, oldest
+     * first, without this one;
+     * - keep `is_resend` with each pending write for as long as it keeps it;
+     * - on `Resend`, put `write` in the lost write's place among the pending
+     * writes, redact `redact_event_id` FIRST, then send `content_json`
+     * exactly as it is (the app builds nothing: no mentions, the summary
+     * decided here) under `transaction_id`, through
+     * `Room::send_raw_returning_event_id`, which retries under it; a send
+     * that still fails is the move that didn't count. Redact first: the
+     * send's retries can take minutes, and a redaction queued behind them is
+     * never sent if the post closes meanwhile;
+     * - on `Resend`, `Refused` and `Superseded`, redact `redact_event_id` with
+     * the reason `spiral_lost_write_redaction_reason()` (no other redaction
+     * carries it) through the normal send path (`Room::redact`), retry once
+     * if that send fails, then give up (only that one event can then come
+     * back, if the action that beat it is redacted later);
+     * - on `Refused`, tell the person their move didn't count.
+     *
+     * Pending writes live in memory only: a write lost before the process
+     * died or the post was opened again is never settled, neither sent again
+     * nor redacted (the accepted limit).
+     *
+     * Lost means another action came first at the write's `seq` in room order
+     * (D18). A member of a lost write is overridden when a later write of
+     * this user (pending with a higher `seq`, or kept after it, from any
+     * device) writes on its path, above it or below it, two `incr` or two
+     * `listAppend` on one path excepted. Every member overridden: superseded.
+     * Otherwise the write is sent again once, at the next `seq`, less its
+     * overridden members, when the whole of it means the same on the new
+     * state: every member writes into the user's own `by.<user>` namespace (a
+     * vote keyed by the voter), or is an `incr` of a number or of nothing or a
+     * `listAppend` to a list or to nothing. A write with anything else on a
+     * shared path is a turn (a chess move sets `at`): refused, never sent in
+     * part, even when that member is overridden; so is a resend that loses
+     * again.
+     *
+     * A resend pings nobody, and the lost event is redacted, so whom the lost
+     * write mentioned had their push but no longer shows in `awaiting_reply`:
+     * accepted, so that no one is pinged twice for one move.
+     *
+     * `Landed` can turn out wrong: an action that beat the write may arrive
+     * after the answer (room order is `origin_server_ts`, then the event ID).
+     * The write is then dropped as D18 drops any, and nothing is sent again
+     * or shown.
+     */
+    @Throws(SpiralWriteRefusal::class)override fun `settleOwnWrite`(`eventId`: kotlin.String, `write`: SpiralPendingWrite, `pending`: List<SpiralPendingWrite>): SpiralWriteOutcome {
+            return FfiConverterTypeSpiralWriteOutcome.lift(
+    callWithHandle {
+    uniffiRustCallWithError(SpiralWriteRefusal) { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_settle_own_write(
+        it,
+        
+        FfiConverterString.lower(`eventId`),
+        FfiConverterTypeSpiralPendingWrite.lower(`write`),
+        FfiConverterSequenceTypeSpiralPendingWrite.lower(`pending`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * What becomes of this user's `write` if its own event is back, found by
+     * the transaction ID it was sent under (`write.transaction_id`): from the
+     * live feed or a relations read alike. None while no event of it is held:
+     * keep the write as it is.
+     *
+     * Ask it, after absorbing, for every write on the way whose event ID the
+     * app doesn't know: a send still under way (its event came back before
+     * its answer), and one that `Room::send_raw_returning_event_id` said may
+     * have been sent (`RawSendError::MaybeSent`) and is sent again later. A
+     * write whose event ID the app knows is asked about with
+     * `settle_own_write`, which this answers alike; ask once per event ID
+     * either way. A write the app let go (refused, or failed for good) is not
+     * asked about: its event, should one land, counts as the room holds it.
+     *
+     * The event is the first in room order of this user's actions that carry
+     * the ID (`unsigned.transaction_id`, which the server shows only to the
+     * device that sent it: `SpiralParsedAction::transaction_id`). The write
+     * is known by `event_id` from now on: stop sending it again; a send of
+     * it still under way changes nothing when it answers (the same event, or
+     * a copy, which `settle_own_write` answers `Duplicate`). Then do as the
+     * outcome, `settle_own_write`'s for that event, says.
+     */
+    @Throws(SpiralWriteRefusal::class)override fun `settleReturnedWrite`(`write`: SpiralPendingWrite, `pending`: List<SpiralPendingWrite>): SpiralReturnedWrite? {
+            return FfiConverterOptionalTypeSpiralReturnedWrite.lift(
+    callWithHandle {
+    uniffiRustCallWithError(SpiralWriteRefusal) { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_settle_returned_write(
+        it,
+        
+        FfiConverterTypeSpiralPendingWrite.lower(`write`),
+        FfiConverterSequenceTypeSpiralPendingWrite.lower(`pending`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The post as everything absorbed folds it, for a reader of `language`
+     * (a BCP 47 tag; its primary subtag picks the summary's line).
+     */override fun `snapshot`(`language`: kotlin.String): SpiralAppPostSnapshot {
+            return FfiConverterTypeSpiralAppPostSnapshot.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_snapshot(
+        it,
+        
+        FfiConverterString.lower(`language`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * Whom a write by this user pushes, and its summary as it goes out (P6,
+     * W9 § 3.3 step 7, § 3.5, D16), decided here once: the app adds no rule
+     * of its own and sends the action with `spiral_build_action(…,
+     * summary_json, mentions)`.
+     *
+     * `summary_json` is the post's suggestion as it wrote it; `touched`
+     * whether the reader touched the post just now
+     * (`SpiralPostTouches::is_recent`); `joined` the room's joined people as
+     * the app counts them (this user is dropped here); `pending` this user's
+     * writes still on the way, with what each claimed.
+     *
+     * A name is mentioned when the summary's `notify_users` (a list of
+     * strings, else nobody, as every reader reads it) names it, it is
+     * joined, it is not this user, nobody pinged it who is still waiting for
+     * it to act, no write on the way mentions it, it is at most 255 bytes,
+     * once, and among the first 50, whatever `notify` says. Untouched,
+     * `notify_users` keeps only the senders of the moves after this user's
+     * newest that no write on the way answers (with no move of this user's
+     * known, every move so far); left with nobody it goes, and a `ping`
+     * goes as a `badge`. The summary otherwise goes out equal to the one
+     * given, as JSON; its keys are sorted.
+     *
+     * Keep `mentions` and `answers` on the write's `SpiralPendingWrite`:
+     * `answers` are only the moves no write on the way answers yet. A
+     * write that leaves without being resent (refused, superseded, gone)
+     * takes its answers with it: a later untouched write may then ping the
+     * same mover again, whose push the lost event already made. Accepted:
+     * rare, and a push to the mover the post named. Likewise a write that
+     * sorts before the move it answered (clock skew between homeservers)
+     * leaves that move after this user's newest, so later untouched writes
+     * may ping its mover again; with one homeserver today it is not fixed.
+     *
+     * Refused as `spiral_build_action` refuses it: a summary that is not a
+     * JSON object, nests deeper than 32 levels or breaks the number rule.
+     */
+    @Throws(SpiralWriteRefusal::class)override fun `writeSummary`(`summaryJson`: kotlin.String?, `touched`: kotlin.Boolean, `joined`: List<kotlin.String>, `pending`: List<SpiralPendingWrite>): SpiralWriteSummary {
+            return FfiConverterTypeSpiralWriteSummary.lift(
+    callWithHandle {
+    uniffiRustCallWithError(SpiralWriteRefusal) { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralapppoststate_write_summary(
+        it,
+        
+        FfiConverterOptionalString.lower(`summaryJson`),
+        FfiConverterBoolean.lower(`touched`),
+        FfiConverterSequenceString.lower(`joined`),
+        FfiConverterSequenceTypeSpiralPendingWrite.lower(`pending`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+
+    
+
+
+    
+    
+    /**
+     * @suppress
+     */
+    companion object
+    
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAppPostState: FfiConverter<SpiralAppPostState, Long> {
+    override fun lower(value: SpiralAppPostState): Long {
+        return value.uniffiCloneHandle()
+    }
+
+    override fun lift(value: Long): SpiralAppPostState {
+        return SpiralAppPostState(UniffiWithHandle, value)
+    }
+
+    override fun read(buf: ByteBuffer): SpiralAppPostState {
+        return lift(buf.getLong())
+    }
+
+    override fun allocationSize(value: SpiralAppPostState) = 8UL
+
+    override fun write(value: SpiralAppPostState, buf: ByteBuffer) {
+        buf.putLong(lower(value))
+    }
+}
+
+
+// This template implements a class for working with a Rust struct via a handle
+// to the live Rust struct on the other side of the FFI.
+//
+// There's some subtlety here, because we have to be careful not to operate on a Rust
+// struct after it has been dropped, and because we must expose a public API for freeing
+// theq Kotlin wrapper object in lieu of reliable finalizers. The core requirements are:
+//
+//   * Each instance holds an opaque handle to the underlying Rust struct.
+//     Method calls need to read this handle from the object's state and pass it in to
+//     the Rust FFI.
+//
+//   * When an instance is no longer needed, its handle should be passed to a
+//     special destructor function provided by the Rust FFI, which will drop the
+//     underlying Rust struct.
+//
+//   * Given an instance, calling code is expected to call the special
+//     `destroy` method in order to free it after use, either by calling it explicitly
+//     or by using a higher-level helper like the `use` method. Failing to do so risks
+//     leaking the underlying Rust struct.
+//
+//   * We can't assume that calling code will do the right thing, and must be prepared
+//     to handle Kotlin method calls executing concurrently with or even after a call to
+//     `destroy`, and to handle multiple (possibly concurrent!) calls to `destroy`.
+//
+//   * We must never allow Rust code to operate on the underlying Rust struct after
+//     the destructor has been called, and must never call the destructor more than once.
+//     Doing so may trigger memory unsafety.
+//
+//   * To mitigate many of the risks of leaking memory and use-after-free unsafety, a `Cleaner`
+//     is implemented to call the destructor when the Kotlin object becomes unreachable.
+//     This is done in a background thread. This is not a panacea, and client code should be aware that
+//      1. the thread may starve if some there are objects that have poorly performing
+//     `drop` methods or do significant work in their `drop` methods.
+//      2. the thread is shared across the whole library. This can be tuned by using `android_cleaner = true`,
+//         or `android = true` in the [`kotlin` section of the `uniffi.toml` file](https://mozilla.github.io/uniffi-rs/kotlin/configuration.html).
+//
+// If we try to implement this with mutual exclusion on access to the handle, there is the
+// possibility of a race between a method call and a concurrent call to `destroy`:
+//
+//    * Thread A starts a method call, reads the value of the handle, but is interrupted
+//      before it can pass the handle over the FFI to Rust.
+//    * Thread B calls `destroy` and frees the underlying Rust struct.
+//    * Thread A resumes, passing the already-read handle value to Rust and triggering
+//      a use-after-free.
+//
+// One possible solution would be to use a `ReadWriteLock`, with each method call taking
+// a read lock (and thus allowed to run concurrently) and the special `destroy` method
+// taking a write lock (and thus blocking on live method calls). However, we aim not to
+// generate methods with any hidden blocking semantics, and a `destroy` method that might
+// block if called incorrectly seems to meet that bar.
+//
+// So, we achieve our goals by giving each instance an associated `AtomicLong` counter to track
+// the number of in-flight method calls, and an `AtomicBoolean` flag to indicate whether `destroy`
+// has been called. These are updated according to the following rules:
+//
+//    * The initial value of the counter is 1, indicating a live object with no in-flight calls.
+//      The initial value for the flag is false.
+//
+//    * At the start of each method call, we atomically check the counter.
+//      If it is 0 then the underlying Rust struct has already been destroyed and the call is aborted.
+//      If it is nonzero them we atomically increment it by 1 and proceed with the method call.
+//
+//    * At the end of each method call, we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+//    * When `destroy` is called, we atomically flip the flag from false to true.
+//      If the flag was already true we silently fail.
+//      Otherwise we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+// Astute readers may observe that this all sounds very similar to the way that Rust's `Arc<T>` works,
+// and indeed it is, with the addition of a flag to guard against multiple calls to `destroy`.
+//
+// The overall effect is that the underlying Rust struct is destroyed only when `destroy` has been
+// called *and* all in-flight method calls have completed, avoiding violating any of the expectations
+// of the underlying Rust code.
+//
+// This makes a cleaner a better alternative to _not_ calling `destroy()` as
+// and when the object is finished with, but the abstraction is not perfect: if the Rust object's `drop`
+// method is slow, and/or there are many objects to cleanup, and it's on a low end Android device, then the cleaner
+// thread may be starved, and the app will leak memory.
+//
+// In this case, `destroy`ing manually may be a better solution.
+//
+// The cleaner can live side by side with the manual calling of `destroy`. In the order of responsiveness, uniffi objects
+// with Rust peers are reclaimed:
+//
+// 1. By calling the `destroy` method of the object, which calls `rustObject.free()`. If that doesn't happen:
+// 2. When the object becomes unreachable, AND the Cleaner thread gets to call `rustObject.free()`. If the thread is starved then:
+// 3. The memory is reclaimed when the process terminates.
+//
+// [1] https://stackoverflow.com/questions/24376768/can-java-finalize-an-object-when-it-is-still-in-scope/24380219
+//
+
+
+/**
+ * One store of the chat's call translation, step by step, as iOS does it: a
+ * new tool answered `Duplicate` is an edit of the one armed meanwhile, an
+ * edit answered `ReplacedGone` arms a new one. Translation off reads the
+ * room again once its tools are off: one armed or edited meanwhile on
+ * another device is turned off too, and if a last read still shows one the
+ * store fails, so the device never says off while a tool runs. A failed
+ * read, a failed turn-off, or an own one that can't be turned off (no id,
+ * or params this build can't read) fails it too.
+ *
+ * How to use it: `start()`, then perform each step and give its answer to
+ * the method the step names, until `Store`, `AiNotAllowed` or `Failed`. One
+ * store at a time per chat; an answer out of turn fails the store.
+ */
+public interface SpiralCallTranslationWriteInterface {
+    
+    /**
+     * How the arm went.
+     */
+    fun `armed`(`arm`: SpiralCallTranslationArm): SpiralCallTranslationStep
+    
+    /**
+     * The answer to the `Disable` (`DELETE …/tools/{tool_id}`), as it came:
+     * `status` is the HTTP status, `0` when none came, and `body` what came
+     * with it, empty if nothing. Rust reads it: only `{"status": "applied",
+     * "action_log_id": …}` is off (the backend's turn-off is idempotent, so a
+     * tool already off answers that too); anything else, `202
+     * awaiting_consent`, any `404`, `403`, `422`, `5xx` or no answer, is not.
+     *
+     * The next step is the next `Disable`, the arm or the store. When
+     * turning translation off, a turn-off that isn't off fails the store and
+     * nothing is written to the device: the tools turned off before stay
+     * off, the rest stay armed, and the next read shows them; a retry reads
+     * the room again. Turning it on first turns off own tools with a blank
+     * language, best effort: one that isn't off is skipped.
+     */
+    fun `disabled`(`status`: kotlin.UShort, `body`: kotlin.String): SpiralCallTranslationStep
+    
+    /**
+     * The room's read, `None` when it failed, and the device's listening
+     * language for the chat.
+     */
+    fun `roomRead`(`roomTools`: SpiralRoomTools?, `listenLanguage`: kotlin.String?): SpiralCallTranslationStep
+    
+    /**
+     * The first step: always `ReadRoom`.
+     */
+    fun `start`(): SpiralCallTranslationStep
+    
+    companion object
+}
+
+/**
+ * One store of the chat's call translation, step by step, as iOS does it: a
+ * new tool answered `Duplicate` is an edit of the one armed meanwhile, an
+ * edit answered `ReplacedGone` arms a new one. Translation off reads the
+ * room again once its tools are off: one armed or edited meanwhile on
+ * another device is turned off too, and if a last read still shows one the
+ * store fails, so the device never says off while a tool runs. A failed
+ * read, a failed turn-off, or an own one that can't be turned off (no id,
+ * or params this build can't read) fails it too.
+ *
+ * How to use it: `start()`, then perform each step and give its answer to
+ * the method the step names, until `Store`, `AiNotAllowed` or `Failed`. One
+ * store at a time per chat; an answer out of turn fails the store.
+ */
+open class SpiralCallTranslationWrite: Disposable, AutoCloseable, SpiralCallTranslationWriteInterface
+{
+
+    @Suppress("UNUSED_PARAMETER")
+    /**
+     * @suppress
+     */
+    constructor(withHandle: UniffiWithHandle, handle: Long) {
+        this.handle = handle
+        this.cleanable = UniffiLib.CLEANER.register(this, UniffiCleanAction(handle))
+    }
+
+    /**
+     * @suppress
+     *
+     * This constructor can be used to instantiate a fake object. Only used for tests. Any
+     * attempt to actually use an object constructed this way will fail as there is no
+     * connected Rust object.
+     */
+    @Suppress("UNUSED_PARAMETER")
+    constructor(noHandle: NoHandle) {
+        this.handle = 0
+        this.cleanable = null
+    }
+    /**
+     * A store of `wanted`. Its `agent_id` is the picked own agent, if any:
+     * the room's read decides, and a pick that isn't among the room's own
+     * agents, or none, is the first own agent in the room. Its language is
+     * trimmed; a blank one with translation on fails.
+     */
+    constructor(`wanted`: SpiralCallTranslationTool) :
+        this(UniffiWithHandle, 
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_constructor_spiralcalltranslationwrite_new(
+    
+        
+        FfiConverterTypeSpiralCallTranslationTool.lower(`wanted`),_status)
+}
+    )
+
+    protected val handle: Long
+    protected val cleanable: UniffiCleaner.Cleanable?
+
+    private val wasDestroyed = AtomicBoolean(false)
+    private val callCounter = AtomicLong(1)
+
+    /**
+     * Whether the current object has been destroyed and its reference is gone in the Rust side.
+     */
+    val uniffiIsDestroyed: Boolean get() = wasDestroyed.get()
+
+    override fun destroy() {
+        // Only allow a single call to this method.
+        // TODO: maybe we should log a warning if called more than once?
+        if (this.wasDestroyed.compareAndSet(false, true)) {
+            // This decrement always matches the initial count of 1 given at creation time.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    @Synchronized
+    override fun close() {
+        this.destroy()
+    }
+
+    internal inline fun <R> callWithHandle(block: (handle: Long) -> R): R {
+        // Check and increment the call counter, to keep the object alive.
+        // This needs a compare-and-set retry loop in case of concurrent updates.
+        do {
+            val c = this.callCounter.get()
+            if (c == 0L) {
+                throw IllegalStateException("${this.javaClass.simpleName} object has already been destroyed")
+            }
+            if (c == Long.MAX_VALUE) {
+                throw IllegalStateException("${this.javaClass.simpleName} call counter would overflow")
+            }
+        } while (! this.callCounter.compareAndSet(c, c + 1L))
+        // Now we can safely do the method call without the handle being freed concurrently.
+        try {
+            return block(this.uniffiCloneHandle())
+        } finally {
+            // This decrement always matches the increment we performed above.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    // Use a static inner class instead of a closure so as not to accidentally
+    // capture `this` as part of the cleanable's action.
+    private class UniffiCleanAction(private val handle: Long) : Runnable {
+        override fun run() {
+            if (handle == 0.toLong()) {
+                // Fake object created with `NoHandle`, don't try to free.
+                return;
+            }
+            uniffiRustCall { status ->
+                UniffiLib.uniffi_matrix_sdk_ffi_fn_free_spiralcalltranslationwrite(handle, status)
+            }
+        }
+    }
+
+    /**
+     * @suppress
+     */
+    fun uniffiCloneHandle(): Long {
+        if (handle == 0.toLong()) {
+            throw InternalException("uniffiCloneHandle() called on NoHandle object");
+        }
+        return uniffiRustCall() { status ->
+            UniffiLib.uniffi_matrix_sdk_ffi_fn_clone_spiralcalltranslationwrite(handle, status)
+        }
+    }
+
+    
+    /**
+     * How the arm went.
+     */override fun `armed`(`arm`: SpiralCallTranslationArm): SpiralCallTranslationStep {
+            return FfiConverterTypeSpiralCallTranslationStep.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralcalltranslationwrite_armed(
+        it,
+        
+        FfiConverterTypeSpiralCallTranslationArm.lower(`arm`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The answer to the `Disable` (`DELETE …/tools/{tool_id}`), as it came:
+     * `status` is the HTTP status, `0` when none came, and `body` what came
+     * with it, empty if nothing. Rust reads it: only `{"status": "applied",
+     * "action_log_id": …}` is off (the backend's turn-off is idempotent, so a
+     * tool already off answers that too); anything else, `202
+     * awaiting_consent`, any `404`, `403`, `422`, `5xx` or no answer, is not.
+     *
+     * The next step is the next `Disable`, the arm or the store. When
+     * turning translation off, a turn-off that isn't off fails the store and
+     * nothing is written to the device: the tools turned off before stay
+     * off, the rest stay armed, and the next read shows them; a retry reads
+     * the room again. Turning it on first turns off own tools with a blank
+     * language, best effort: one that isn't off is skipped.
+     */override fun `disabled`(`status`: kotlin.UShort, `body`: kotlin.String): SpiralCallTranslationStep {
+            return FfiConverterTypeSpiralCallTranslationStep.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralcalltranslationwrite_disabled(
+        it,
+        
+        FfiConverterUShort.lower(`status`),
+        FfiConverterString.lower(`body`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The room's read, `None` when it failed, and the device's listening
+     * language for the chat.
+     */override fun `roomRead`(`roomTools`: SpiralRoomTools?, `listenLanguage`: kotlin.String?): SpiralCallTranslationStep {
+            return FfiConverterTypeSpiralCallTranslationStep.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralcalltranslationwrite_room_read(
+        it,
+        
+        FfiConverterOptionalTypeSpiralRoomTools.lower(`roomTools`),
+        FfiConverterOptionalString.lower(`listenLanguage`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The first step: always `ReadRoom`.
+     */override fun `start`(): SpiralCallTranslationStep {
+            return FfiConverterTypeSpiralCallTranslationStep.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralcalltranslationwrite_start(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
+
+    
+
+    
+
+
+    
+    
+    /**
+     * @suppress
+     */
+    companion object
+    
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralCallTranslationWrite: FfiConverter<SpiralCallTranslationWrite, Long> {
+    override fun lower(value: SpiralCallTranslationWrite): Long {
+        return value.uniffiCloneHandle()
+    }
+
+    override fun lift(value: Long): SpiralCallTranslationWrite {
+        return SpiralCallTranslationWrite(UniffiWithHandle, value)
+    }
+
+    override fun read(buf: ByteBuffer): SpiralCallTranslationWrite {
+        return lift(buf.getLong())
+    }
+
+    override fun allocationSize(value: SpiralCallTranslationWrite) = 8UL
+
+    override fun write(value: SpiralCallTranslationWrite, buf: ByteBuffer) {
+        buf.putLong(lower(value))
+    }
+}
+
+
+// This template implements a class for working with a Rust struct via a handle
+// to the live Rust struct on the other side of the FFI.
+//
+// There's some subtlety here, because we have to be careful not to operate on a Rust
+// struct after it has been dropped, and because we must expose a public API for freeing
+// theq Kotlin wrapper object in lieu of reliable finalizers. The core requirements are:
+//
+//   * Each instance holds an opaque handle to the underlying Rust struct.
+//     Method calls need to read this handle from the object's state and pass it in to
+//     the Rust FFI.
+//
+//   * When an instance is no longer needed, its handle should be passed to a
+//     special destructor function provided by the Rust FFI, which will drop the
+//     underlying Rust struct.
+//
+//   * Given an instance, calling code is expected to call the special
+//     `destroy` method in order to free it after use, either by calling it explicitly
+//     or by using a higher-level helper like the `use` method. Failing to do so risks
+//     leaking the underlying Rust struct.
+//
+//   * We can't assume that calling code will do the right thing, and must be prepared
+//     to handle Kotlin method calls executing concurrently with or even after a call to
+//     `destroy`, and to handle multiple (possibly concurrent!) calls to `destroy`.
+//
+//   * We must never allow Rust code to operate on the underlying Rust struct after
+//     the destructor has been called, and must never call the destructor more than once.
+//     Doing so may trigger memory unsafety.
+//
+//   * To mitigate many of the risks of leaking memory and use-after-free unsafety, a `Cleaner`
+//     is implemented to call the destructor when the Kotlin object becomes unreachable.
+//     This is done in a background thread. This is not a panacea, and client code should be aware that
+//      1. the thread may starve if some there are objects that have poorly performing
+//     `drop` methods or do significant work in their `drop` methods.
+//      2. the thread is shared across the whole library. This can be tuned by using `android_cleaner = true`,
+//         or `android = true` in the [`kotlin` section of the `uniffi.toml` file](https://mozilla.github.io/uniffi-rs/kotlin/configuration.html).
+//
+// If we try to implement this with mutual exclusion on access to the handle, there is the
+// possibility of a race between a method call and a concurrent call to `destroy`:
+//
+//    * Thread A starts a method call, reads the value of the handle, but is interrupted
+//      before it can pass the handle over the FFI to Rust.
+//    * Thread B calls `destroy` and frees the underlying Rust struct.
+//    * Thread A resumes, passing the already-read handle value to Rust and triggering
+//      a use-after-free.
+//
+// One possible solution would be to use a `ReadWriteLock`, with each method call taking
+// a read lock (and thus allowed to run concurrently) and the special `destroy` method
+// taking a write lock (and thus blocking on live method calls). However, we aim not to
+// generate methods with any hidden blocking semantics, and a `destroy` method that might
+// block if called incorrectly seems to meet that bar.
+//
+// So, we achieve our goals by giving each instance an associated `AtomicLong` counter to track
+// the number of in-flight method calls, and an `AtomicBoolean` flag to indicate whether `destroy`
+// has been called. These are updated according to the following rules:
+//
+//    * The initial value of the counter is 1, indicating a live object with no in-flight calls.
+//      The initial value for the flag is false.
+//
+//    * At the start of each method call, we atomically check the counter.
+//      If it is 0 then the underlying Rust struct has already been destroyed and the call is aborted.
+//      If it is nonzero them we atomically increment it by 1 and proceed with the method call.
+//
+//    * At the end of each method call, we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+//    * When `destroy` is called, we atomically flip the flag from false to true.
+//      If the flag was already true we silently fail.
+//      Otherwise we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+// Astute readers may observe that this all sounds very similar to the way that Rust's `Arc<T>` works,
+// and indeed it is, with the addition of a flag to guard against multiple calls to `destroy`.
+//
+// The overall effect is that the underlying Rust struct is destroyed only when `destroy` has been
+// called *and* all in-flight method calls have completed, avoiding violating any of the expectations
+// of the underlying Rust code.
+//
+// This makes a cleaner a better alternative to _not_ calling `destroy()` as
+// and when the object is finished with, but the abstraction is not perfect: if the Rust object's `drop`
+// method is slow, and/or there are many objects to cleanup, and it's on a low end Android device, then the cleaner
+// thread may be starved, and the app will leak memory.
+//
+// In this case, `destroy`ing manually may be a better solution.
+//
+// The cleaner can live side by side with the manual calling of `destroy`. In the order of responsiveness, uniffi objects
+// with Rust peers are reclaimed:
+//
+// 1. By calling the `destroy` method of the object, which calls `rustObject.free()`. If that doesn't happen:
+// 2. When the object becomes unreachable, AND the Cleaner thread gets to call `rustObject.free()`. If the thread is starved then:
+// 3. The memory is reclaimed when the process terminates.
+//
+// [1] https://stackoverflow.com/questions/24376768/can-java-finalize-an-object-when-it-is-still-in-scope/24380219
+//
+
+
+/**
+ * A catalogue read in the reader's languages. It never changes: a new
+ * `index.json` is a new one.
+ */
+public interface SpiralCatalogInterface {
+    
+    /**
+     * The introduction's three, left, middle, right: dots, the who's-it
+     * wheel and sea battle, each a shelf doesn't hold replaced by the next
+     * template the shelves hold.
+     */
+    fun `introduction`(): List<SpiralCatalogItem>
+    
+    /**
+     * Every template this build runs, in the catalogue's order.
+     */
+    fun `items`(): List<SpiralCatalogItem>
+    
+    /**
+     * The «New» slider: what the catalogue lists as new, in its order, only
+     * templates a shelf holds. Shown over the shelves only, not over a
+     * chosen shelf or a search.
+     */
+    fun `newItems`(): List<SpiralCatalogItem>
+    
+    /**
+     * What a catalogue link's template id is to this build.
+     */
+    fun `resolve`(`id`: kotlin.String): SpiralCatalogResolution
+    
+    /**
+     * What a search finds: templates whose title or description, or the
+     * title of a shelf they are on, holds `query`, case and diacritics
+     * aside; only on the shelf `section_id` (the chosen chip) when it names
+     * one, else on every shelf in the order `sections(people)` gives; each
+     * template once. `None` when the query is no search (blank): show the
+     * shelves, or the chosen one. An empty list found nothing.
+     */
+    fun `search`(`query`: kotlin.String, `people`: kotlin.UInt?, `sectionId`: kotlin.String?): List<SpiralCatalogItem>?
+    
+    /**
+     * The shelves, as a room of `people` (joined people, agents aside) sees
+     * them: in a room of two the «two» shelf first, in any other the
+     * «decide» one, the rest in the catalogue's order. `None` or `0` is an
+     * unknown count: the catalogue's order. Order them once per open, so
+     * shelves never move under a reader.
+     */
+    fun `sections`(`people`: kotlin.UInt?): List<SpiralCatalogSection>
+    
+    /**
+     * The titles to keep, in every language, of every template the
+     * catalogue lists (those this build can't run too): store this text
+     * after each catalogue read and give it to
+     * `spiral_catalog_template_title`.
+     */
+    fun `titlesJson`(): kotlin.String
+    
+    companion object
+}
+
+/**
+ * A catalogue read in the reader's languages. It never changes: a new
+ * `index.json` is a new one.
+ */
+open class SpiralCatalog: Disposable, AutoCloseable, SpiralCatalogInterface
+{
+
+    @Suppress("UNUSED_PARAMETER")
+    /**
+     * @suppress
+     */
+    constructor(withHandle: UniffiWithHandle, handle: Long) {
+        this.handle = handle
+        this.cleanable = UniffiLib.CLEANER.register(this, UniffiCleanAction(handle))
+    }
+
+    /**
+     * @suppress
+     *
+     * This constructor can be used to instantiate a fake object. Only used for tests. Any
+     * attempt to actually use an object constructed this way will fail as there is no
+     * connected Rust object.
+     */
+    @Suppress("UNUSED_PARAMETER")
+    constructor(noHandle: NoHandle) {
+        this.handle = 0
+        this.cleanable = null
+    }
+
+    protected val handle: Long
+    protected val cleanable: UniffiCleaner.Cleanable?
+
+    private val wasDestroyed = AtomicBoolean(false)
+    private val callCounter = AtomicLong(1)
+
+    /**
+     * Whether the current object has been destroyed and its reference is gone in the Rust side.
+     */
+    val uniffiIsDestroyed: Boolean get() = wasDestroyed.get()
+
+    override fun destroy() {
+        // Only allow a single call to this method.
+        // TODO: maybe we should log a warning if called more than once?
+        if (this.wasDestroyed.compareAndSet(false, true)) {
+            // This decrement always matches the initial count of 1 given at creation time.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    @Synchronized
+    override fun close() {
+        this.destroy()
+    }
+
+    internal inline fun <R> callWithHandle(block: (handle: Long) -> R): R {
+        // Check and increment the call counter, to keep the object alive.
+        // This needs a compare-and-set retry loop in case of concurrent updates.
+        do {
+            val c = this.callCounter.get()
+            if (c == 0L) {
+                throw IllegalStateException("${this.javaClass.simpleName} object has already been destroyed")
+            }
+            if (c == Long.MAX_VALUE) {
+                throw IllegalStateException("${this.javaClass.simpleName} call counter would overflow")
+            }
+        } while (! this.callCounter.compareAndSet(c, c + 1L))
+        // Now we can safely do the method call without the handle being freed concurrently.
+        try {
+            return block(this.uniffiCloneHandle())
+        } finally {
+            // This decrement always matches the increment we performed above.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    // Use a static inner class instead of a closure so as not to accidentally
+    // capture `this` as part of the cleanable's action.
+    private class UniffiCleanAction(private val handle: Long) : Runnable {
+        override fun run() {
+            if (handle == 0.toLong()) {
+                // Fake object created with `NoHandle`, don't try to free.
+                return;
+            }
+            uniffiRustCall { status ->
+                UniffiLib.uniffi_matrix_sdk_ffi_fn_free_spiralcatalog(handle, status)
+            }
+        }
+    }
+
+    /**
+     * @suppress
+     */
+    fun uniffiCloneHandle(): Long {
+        if (handle == 0.toLong()) {
+            throw InternalException("uniffiCloneHandle() called on NoHandle object");
+        }
+        return uniffiRustCall() { status ->
+            UniffiLib.uniffi_matrix_sdk_ffi_fn_clone_spiralcatalog(handle, status)
+        }
+    }
+
+    
+    /**
+     * The introduction's three, left, middle, right: dots, the who's-it
+     * wheel and sea battle, each a shelf doesn't hold replaced by the next
+     * template the shelves hold.
+     */override fun `introduction`(): List<SpiralCatalogItem> {
+            return FfiConverterSequenceTypeSpiralCatalogItem.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralcatalog_introduction(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * Every template this build runs, in the catalogue's order.
+     */override fun `items`(): List<SpiralCatalogItem> {
+            return FfiConverterSequenceTypeSpiralCatalogItem.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralcatalog_items(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The «New» slider: what the catalogue lists as new, in its order, only
+     * templates a shelf holds. Shown over the shelves only, not over a
+     * chosen shelf or a search.
+     */override fun `newItems`(): List<SpiralCatalogItem> {
+            return FfiConverterSequenceTypeSpiralCatalogItem.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralcatalog_new_items(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * What a catalogue link's template id is to this build.
+     */override fun `resolve`(`id`: kotlin.String): SpiralCatalogResolution {
+            return FfiConverterTypeSpiralCatalogResolution.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralcatalog_resolve(
+        it,
+        
+        FfiConverterString.lower(`id`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * What a search finds: templates whose title or description, or the
+     * title of a shelf they are on, holds `query`, case and diacritics
+     * aside; only on the shelf `section_id` (the chosen chip) when it names
+     * one, else on every shelf in the order `sections(people)` gives; each
+     * template once. `None` when the query is no search (blank): show the
+     * shelves, or the chosen one. An empty list found nothing.
+     */override fun `search`(`query`: kotlin.String, `people`: kotlin.UInt?, `sectionId`: kotlin.String?): List<SpiralCatalogItem>? {
+            return FfiConverterOptionalSequenceTypeSpiralCatalogItem.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralcatalog_search(
+        it,
+        
+        FfiConverterString.lower(`query`),
+        FfiConverterOptionalUInt.lower(`people`),
+        FfiConverterOptionalString.lower(`sectionId`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The shelves, as a room of `people` (joined people, agents aside) sees
+     * them: in a room of two the «two» shelf first, in any other the
+     * «decide» one, the rest in the catalogue's order. `None` or `0` is an
+     * unknown count: the catalogue's order. Order them once per open, so
+     * shelves never move under a reader.
+     */override fun `sections`(`people`: kotlin.UInt?): List<SpiralCatalogSection> {
+            return FfiConverterSequenceTypeSpiralCatalogSection.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralcatalog_sections(
+        it,
+        
+        FfiConverterOptionalUInt.lower(`people`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The titles to keep, in every language, of every template the
+     * catalogue lists (those this build can't run too): store this text
+     * after each catalogue read and give it to
+     * `spiral_catalog_template_title`.
+     */override fun `titlesJson`(): kotlin.String {
+            return FfiConverterString.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralcatalog_titles_json(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
+
+    
+
+    
+
+
+    
+    
+    /**
+     * @suppress
+     */
+    companion object
+    
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralCatalog: FfiConverter<SpiralCatalog, Long> {
+    override fun lower(value: SpiralCatalog): Long {
+        return value.uniffiCloneHandle()
+    }
+
+    override fun lift(value: Long): SpiralCatalog {
+        return SpiralCatalog(UniffiWithHandle, value)
+    }
+
+    override fun read(buf: ByteBuffer): SpiralCatalog {
+        return lift(buf.getLong())
+    }
+
+    override fun allocationSize(value: SpiralCatalog) = 8UL
+
+    override fun write(value: SpiralCatalog, buf: ByteBuffer) {
+        buf.putLong(lower(value))
+    }
+}
+
+
+// This template implements a class for working with a Rust struct via a handle
+// to the live Rust struct on the other side of the FFI.
+//
+// There's some subtlety here, because we have to be careful not to operate on a Rust
+// struct after it has been dropped, and because we must expose a public API for freeing
+// theq Kotlin wrapper object in lieu of reliable finalizers. The core requirements are:
+//
+//   * Each instance holds an opaque handle to the underlying Rust struct.
+//     Method calls need to read this handle from the object's state and pass it in to
+//     the Rust FFI.
+//
+//   * When an instance is no longer needed, its handle should be passed to a
+//     special destructor function provided by the Rust FFI, which will drop the
+//     underlying Rust struct.
+//
+//   * Given an instance, calling code is expected to call the special
+//     `destroy` method in order to free it after use, either by calling it explicitly
+//     or by using a higher-level helper like the `use` method. Failing to do so risks
+//     leaking the underlying Rust struct.
+//
+//   * We can't assume that calling code will do the right thing, and must be prepared
+//     to handle Kotlin method calls executing concurrently with or even after a call to
+//     `destroy`, and to handle multiple (possibly concurrent!) calls to `destroy`.
+//
+//   * We must never allow Rust code to operate on the underlying Rust struct after
+//     the destructor has been called, and must never call the destructor more than once.
+//     Doing so may trigger memory unsafety.
+//
+//   * To mitigate many of the risks of leaking memory and use-after-free unsafety, a `Cleaner`
+//     is implemented to call the destructor when the Kotlin object becomes unreachable.
+//     This is done in a background thread. This is not a panacea, and client code should be aware that
+//      1. the thread may starve if some there are objects that have poorly performing
+//     `drop` methods or do significant work in their `drop` methods.
+//      2. the thread is shared across the whole library. This can be tuned by using `android_cleaner = true`,
+//         or `android = true` in the [`kotlin` section of the `uniffi.toml` file](https://mozilla.github.io/uniffi-rs/kotlin/configuration.html).
+//
+// If we try to implement this with mutual exclusion on access to the handle, there is the
+// possibility of a race between a method call and a concurrent call to `destroy`:
+//
+//    * Thread A starts a method call, reads the value of the handle, but is interrupted
+//      before it can pass the handle over the FFI to Rust.
+//    * Thread B calls `destroy` and frees the underlying Rust struct.
+//    * Thread A resumes, passing the already-read handle value to Rust and triggering
+//      a use-after-free.
+//
+// One possible solution would be to use a `ReadWriteLock`, with each method call taking
+// a read lock (and thus allowed to run concurrently) and the special `destroy` method
+// taking a write lock (and thus blocking on live method calls). However, we aim not to
+// generate methods with any hidden blocking semantics, and a `destroy` method that might
+// block if called incorrectly seems to meet that bar.
+//
+// So, we achieve our goals by giving each instance an associated `AtomicLong` counter to track
+// the number of in-flight method calls, and an `AtomicBoolean` flag to indicate whether `destroy`
+// has been called. These are updated according to the following rules:
+//
+//    * The initial value of the counter is 1, indicating a live object with no in-flight calls.
+//      The initial value for the flag is false.
+//
+//    * At the start of each method call, we atomically check the counter.
+//      If it is 0 then the underlying Rust struct has already been destroyed and the call is aborted.
+//      If it is nonzero them we atomically increment it by 1 and proceed with the method call.
+//
+//    * At the end of each method call, we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+//    * When `destroy` is called, we atomically flip the flag from false to true.
+//      If the flag was already true we silently fail.
+//      Otherwise we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+// Astute readers may observe that this all sounds very similar to the way that Rust's `Arc<T>` works,
+// and indeed it is, with the addition of a flag to guard against multiple calls to `destroy`.
+//
+// The overall effect is that the underlying Rust struct is destroyed only when `destroy` has been
+// called *and* all in-flight method calls have completed, avoiding violating any of the expectations
+// of the underlying Rust code.
+//
+// This makes a cleaner a better alternative to _not_ calling `destroy()` as
+// and when the object is finished with, but the abstraction is not perfect: if the Rust object's `drop`
+// method is slow, and/or there are many objects to cleanup, and it's on a low end Android device, then the cleaner
+// thread may be starved, and the app will leak memory.
+//
+// In this case, `destroy`ing manually may be a better solution.
+//
+// The cleaner can live side by side with the manual calling of `destroy`. In the order of responsiveness, uniffi objects
+// with Rust peers are reclaimed:
+//
+// 1. By calling the `destroy` method of the object, which calls `rustObject.free()`. If that doesn't happen:
+// 2. When the object becomes unreachable, AND the Cleaner thread gets to call `rustObject.free()`. If the thread is starved then:
+// 3. The memory is reclaimed when the process terminates.
+//
+// [1] https://stackoverflow.com/questions/24376768/can-java-finalize-an-object-when-it-is-still-in-scope/24380219
+//
+
+
+/**
  * A type-filtered view over one room's event cache.
  */
 public interface SpiralEventObserverInterface {
@@ -35841,6 +40543,2611 @@ public object FfiConverterTypeSpiralEventObserver: FfiConverter<SpiralEventObser
     override fun allocationSize(value: SpiralEventObserver) = 8UL
 
     override fun write(value: SpiralEventObserver, buf: ByteBuffer) {
+        buf.putLong(lower(value))
+    }
+}
+
+
+// This template implements a class for working with a Rust struct via a handle
+// to the live Rust struct on the other side of the FFI.
+//
+// There's some subtlety here, because we have to be careful not to operate on a Rust
+// struct after it has been dropped, and because we must expose a public API for freeing
+// theq Kotlin wrapper object in lieu of reliable finalizers. The core requirements are:
+//
+//   * Each instance holds an opaque handle to the underlying Rust struct.
+//     Method calls need to read this handle from the object's state and pass it in to
+//     the Rust FFI.
+//
+//   * When an instance is no longer needed, its handle should be passed to a
+//     special destructor function provided by the Rust FFI, which will drop the
+//     underlying Rust struct.
+//
+//   * Given an instance, calling code is expected to call the special
+//     `destroy` method in order to free it after use, either by calling it explicitly
+//     or by using a higher-level helper like the `use` method. Failing to do so risks
+//     leaking the underlying Rust struct.
+//
+//   * We can't assume that calling code will do the right thing, and must be prepared
+//     to handle Kotlin method calls executing concurrently with or even after a call to
+//     `destroy`, and to handle multiple (possibly concurrent!) calls to `destroy`.
+//
+//   * We must never allow Rust code to operate on the underlying Rust struct after
+//     the destructor has been called, and must never call the destructor more than once.
+//     Doing so may trigger memory unsafety.
+//
+//   * To mitigate many of the risks of leaking memory and use-after-free unsafety, a `Cleaner`
+//     is implemented to call the destructor when the Kotlin object becomes unreachable.
+//     This is done in a background thread. This is not a panacea, and client code should be aware that
+//      1. the thread may starve if some there are objects that have poorly performing
+//     `drop` methods or do significant work in their `drop` methods.
+//      2. the thread is shared across the whole library. This can be tuned by using `android_cleaner = true`,
+//         or `android = true` in the [`kotlin` section of the `uniffi.toml` file](https://mozilla.github.io/uniffi-rs/kotlin/configuration.html).
+//
+// If we try to implement this with mutual exclusion on access to the handle, there is the
+// possibility of a race between a method call and a concurrent call to `destroy`:
+//
+//    * Thread A starts a method call, reads the value of the handle, but is interrupted
+//      before it can pass the handle over the FFI to Rust.
+//    * Thread B calls `destroy` and frees the underlying Rust struct.
+//    * Thread A resumes, passing the already-read handle value to Rust and triggering
+//      a use-after-free.
+//
+// One possible solution would be to use a `ReadWriteLock`, with each method call taking
+// a read lock (and thus allowed to run concurrently) and the special `destroy` method
+// taking a write lock (and thus blocking on live method calls). However, we aim not to
+// generate methods with any hidden blocking semantics, and a `destroy` method that might
+// block if called incorrectly seems to meet that bar.
+//
+// So, we achieve our goals by giving each instance an associated `AtomicLong` counter to track
+// the number of in-flight method calls, and an `AtomicBoolean` flag to indicate whether `destroy`
+// has been called. These are updated according to the following rules:
+//
+//    * The initial value of the counter is 1, indicating a live object with no in-flight calls.
+//      The initial value for the flag is false.
+//
+//    * At the start of each method call, we atomically check the counter.
+//      If it is 0 then the underlying Rust struct has already been destroyed and the call is aborted.
+//      If it is nonzero them we atomically increment it by 1 and proceed with the method call.
+//
+//    * At the end of each method call, we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+//    * When `destroy` is called, we atomically flip the flag from false to true.
+//      If the flag was already true we silently fail.
+//      Otherwise we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+// Astute readers may observe that this all sounds very similar to the way that Rust's `Arc<T>` works,
+// and indeed it is, with the addition of a flag to guard against multiple calls to `destroy`.
+//
+// The overall effect is that the underlying Rust struct is destroyed only when `destroy` has been
+// called *and* all in-flight method calls have completed, avoiding violating any of the expectations
+// of the underlying Rust code.
+//
+// This makes a cleaner a better alternative to _not_ calling `destroy()` as
+// and when the object is finished with, but the abstraction is not perfect: if the Rust object's `drop`
+// method is slow, and/or there are many objects to cleanup, and it's on a low end Android device, then the cleaner
+// thread may be starved, and the app will leak memory.
+//
+// In this case, `destroy`ing manually may be a better solution.
+//
+// The cleaner can live side by side with the manual calling of `destroy`. In the order of responsiveness, uniffi objects
+// with Rust peers are reclaimed:
+//
+// 1. By calling the `destroy` method of the object, which calls `rustObject.free()`. If that doesn't happen:
+// 2. When the object becomes unreachable, AND the Cleaner thread gets to call `rustObject.free()`. If the thread is starved then:
+// 3. The memory is reclaimed when the process terminates.
+//
+// [1] https://stackoverflow.com/questions/24376768/can-java-finalize-an-object-when-it-is-still-in-scope/24380219
+//
+
+
+/**
+ * The feed's merge core. Each call is one atomic step.
+ */
+public interface SpiralFeedCoreInterface {
+    
+    /**
+     * The runner of effects was replaced: nothing it had will be answered.
+     * Call once the new runner is ready.
+     */
+    fun `abandonRequests`()
+    
+    /**
+     * Posts read above the top of Latest that don't move it: for the pill.
+     */
+    fun `addNewPosts`(`ids`: List<kotlin.String>)
+    
+    /**
+     * `false` when a like of the post is on its way already.
+     */
+    fun `beginLike`(`post`: kotlin.String): kotlin.Boolean
+    
+    /**
+     * The pill was tapped, or Latest was read from its top.
+     */
+    fun `clearNewPosts`()
+    
+    /**
+     * A comment's values.
+     */
+    fun `comment`(`id`: kotlin.String): SpiralCommentValues?
+    
+    /**
+     * The person gave up on a failed comment. `false` when it isn't a failed
+     * one.
+     */
+    fun `discardComment`(`key`: kotlin.String): kotlin.Boolean
+    
+    /**
+     * The person gave up on a failed post. `false` when it isn't a failed
+     * one.
+     */
+    fun `discardPost`(`key`: kotlin.String): kotlin.Boolean
+    
+    /**
+     * The like ended.
+     */
+    fun `endLike`(`post`: kotlin.String, `outcome`: SpiralLikeOutcome)
+    
+    /**
+     * The answer to `ReadBadge`: `read` when the count was read.
+     */
+    fun `finishBadge`(`ticket`: kotlin.ULong, `read`: kotlin.Boolean)
+    
+    /**
+     * The answer to `CreateComment`.
+     */
+    fun `finishCreateComment`(`ticket`: kotlin.ULong, `answer`: SpiralCreateCommentAnswer)
+    
+    /**
+     * The answer to `CreatePost`.
+     */
+    fun `finishCreatePost`(`ticket`: kotlin.ULong, `answer`: SpiralCreatePostAnswer)
+    
+    /**
+     * The end of `ReadList`: `answerer` turns the read into the answer with
+     * what the list holds, and it is written, all in one step. A ticket
+     * answered already, or of before `forget`, calls nothing and writes
+     * nothing. A `Read` answer is written as `set_list` writes a page, so it
+     * may ask for the list's badge again (`ReadBadge`) in the same step.
+     */
+    fun `finishList`(`ticket`: kotlin.ULong, `answerer`: SpiralFeedListAnswerer)
+    
+    /**
+     * The answer to `ReadPost`.
+     */
+    fun `finishPost`(`ticket`: kotlin.ULong, `answer`: SpiralPostAnswer)
+    
+    /**
+     * The session's feed screens start anew: nothing of before is held, and
+     * nothing it asked for that wasn't delivered will be.
+     */
+    fun `forget`()
+    
+    /**
+     * A like of the post is on its way.
+     */
+    fun `isLikeInFlight`(`post`: kotlin.String): kotlin.Boolean
+    
+    /**
+     * A list as read; `None` before it was.
+     */
+    fun `list`(`list`: SpiralFeedList): SpiralFeedListView?
+    
+    /**
+     * What the pill shows, at most 99.
+     */
+    fun `newPostsCount`(): kotlin.UInt
+    
+    /**
+     * The comments on their way, of every post, oldest first.
+     */
+    fun `pendingComments`(): List<SpiralPendingComment>
+    
+    /**
+     * The posts on their way, newest first.
+     */
+    fun `pendingPosts`(): List<SpiralPendingPost>
+    
+    /**
+     * A post's values.
+     */
+    fun `post`(`id`: kotlin.String): SpiralPostValues?
+    
+    /**
+     * The person publishes the draft with this key.
+     */
+    fun `publish`(`key`: kotlin.String)
+    
+    /**
+     * The person deleted a comment.
+     */
+    fun `removeComment`(`comment`: kotlin.String, `post`: kotlin.String)
+    
+    /**
+     * The person deleted their post.
+     */
+    fun `removePost`(`post`: kotlin.String)
+    
+    /**
+     * The edit of a failed post was given up: the row under `from` goes back
+     * under `original`. `false` when the row is gone or on its way.
+     */
+    fun `restorePost`(`original`: kotlin.String, `from`: kotlin.String): kotlin.Boolean
+    
+    /**
+     * Retry a failed comment: the same key. `false` when it isn't a failed
+     * one.
+     */
+    fun `retryComment`(`key`: kotlin.String): kotlin.Boolean
+    
+    /**
+     * Retry a failed post: the same key. `false` when it isn't a failed one.
+     */
+    fun `retryPost`(`key`: kotlin.String): kotlin.Boolean
+    
+    /**
+     * The person changed the text of a failed post: the key the text is
+     * under from now on, `new_key` (a fresh one) when the old one was sent.
+     * Then `publish` with it, or keep the draft under it: if the draft holds
+     * `key`, save the new text under the returned key yourself, at once (no
+     * effect moves it). A call from inside a sink or a
+     * view's refresh changes nothing and returns `key`: never send an edited
+     * text under it then.
+     */
+    fun `revisePost`(`key`: kotlin.String, `newKey`: kotlin.String): kotlin.String
+    
+    /**
+     * The person sends a comment.
+     */
+    fun `sendComment`(`key`: kotlin.String, `post`: kotlin.String)
+    
+    /**
+     * The person hid the post or shows it again, and the server said yes.
+     */
+    fun `setHidden`(`post`: kotlin.String, `hidden`: kotlin.Boolean)
+    
+    /**
+     * The like as the app shows it before the server's answer.
+     */
+    fun `setLikes`(`post`: kotlin.String, `likes`: SpiralLikes)
+    
+    /**
+     * A list the app read on its own (the first page, or one appended),
+     * with its posts, in one step. A change while the list was off screen
+     * stays marked: the page may be from before it, and only a read the core
+     * starts clears the mark. Such a page set its badge from before the
+     * change, so the core may ask for the badge again (`ReadBadge`): the
+     * step's effects go to the sink like any other step's.
+     */
+    fun `setList`(`list`: SpiralFeedList, `values`: SpiralFeedListValues, `posts`: List<SpiralPostValues>)
+    
+    /**
+     * A screen shows the list; `owner` is the app's number for the screen.
+     */
+    fun `showList`(`list`: SpiralFeedList, `owner`: kotlin.ULong)
+    
+    /**
+     * A screen shows the post on its own.
+     */
+    fun `showPost`(`post`: kotlin.String, `owner`: kotlin.ULong)
+    
+    /**
+     * The line at the top of the feed's screens.
+     */
+    fun `status`(): SpiralSyncStatus?
+    
+    /**
+     * A screen no longer shows the list.
+     */
+    fun `stopShowingList`(`list`: SpiralFeedList, `owner`: kotlin.ULong)
+    
+    /**
+     * A screen no longer shows the post.
+     */
+    fun `stopShowingPost`(`post`: kotlin.String, `owner`: kotlin.ULong)
+    
+    /**
+     * The view now, then each change, until the handle is dropped (a change
+     * already being told when it is dropped may still arrive). Refused from
+     * inside a step (an answerer or a writer).
+     */
+    fun `subscribe`(`view`: SpiralFeedView, `listener`: SpiralFeedListener): TaskHandle
+    
+    /**
+     * Posts as a read gave them; their content goes into the app's map
+     * first. What the stream said since wins.
+     */
+    fun `upsert`(`posts`: List<SpiralPostValues>)
+    
+    /**
+     * Comments as a read gave them.
+     */
+    fun `upsertComments`(`comments`: List<SpiralCommentValues>)
+    
+    companion object
+}
+
+/**
+ * The feed's merge core. Each call is one atomic step.
+ */
+open class SpiralFeedCore: Disposable, AutoCloseable, SpiralFeedCoreInterface
+{
+
+    @Suppress("UNUSED_PARAMETER")
+    /**
+     * @suppress
+     */
+    constructor(withHandle: UniffiWithHandle, handle: Long) {
+        this.handle = handle
+        this.cleanable = UniffiLib.CLEANER.register(this, UniffiCleanAction(handle))
+    }
+
+    /**
+     * @suppress
+     *
+     * This constructor can be used to instantiate a fake object. Only used for tests. Any
+     * attempt to actually use an object constructed this way will fail as there is no
+     * connected Rust object.
+     */
+    @Suppress("UNUSED_PARAMETER")
+    constructor(noHandle: NoHandle) {
+        this.handle = 0
+        this.cleanable = null
+    }
+
+    protected val handle: Long
+    protected val cleanable: UniffiCleaner.Cleanable?
+
+    private val wasDestroyed = AtomicBoolean(false)
+    private val callCounter = AtomicLong(1)
+
+    /**
+     * Whether the current object has been destroyed and its reference is gone in the Rust side.
+     */
+    val uniffiIsDestroyed: Boolean get() = wasDestroyed.get()
+
+    override fun destroy() {
+        // Only allow a single call to this method.
+        // TODO: maybe we should log a warning if called more than once?
+        if (this.wasDestroyed.compareAndSet(false, true)) {
+            // This decrement always matches the initial count of 1 given at creation time.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    @Synchronized
+    override fun close() {
+        this.destroy()
+    }
+
+    internal inline fun <R> callWithHandle(block: (handle: Long) -> R): R {
+        // Check and increment the call counter, to keep the object alive.
+        // This needs a compare-and-set retry loop in case of concurrent updates.
+        do {
+            val c = this.callCounter.get()
+            if (c == 0L) {
+                throw IllegalStateException("${this.javaClass.simpleName} object has already been destroyed")
+            }
+            if (c == Long.MAX_VALUE) {
+                throw IllegalStateException("${this.javaClass.simpleName} call counter would overflow")
+            }
+        } while (! this.callCounter.compareAndSet(c, c + 1L))
+        // Now we can safely do the method call without the handle being freed concurrently.
+        try {
+            return block(this.uniffiCloneHandle())
+        } finally {
+            // This decrement always matches the increment we performed above.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    // Use a static inner class instead of a closure so as not to accidentally
+    // capture `this` as part of the cleanable's action.
+    private class UniffiCleanAction(private val handle: Long) : Runnable {
+        override fun run() {
+            if (handle == 0.toLong()) {
+                // Fake object created with `NoHandle`, don't try to free.
+                return;
+            }
+            uniffiRustCall { status ->
+                UniffiLib.uniffi_matrix_sdk_ffi_fn_free_spiralfeedcore(handle, status)
+            }
+        }
+    }
+
+    /**
+     * @suppress
+     */
+    fun uniffiCloneHandle(): Long {
+        if (handle == 0.toLong()) {
+            throw InternalException("uniffiCloneHandle() called on NoHandle object");
+        }
+        return uniffiRustCall() { status ->
+            UniffiLib.uniffi_matrix_sdk_ffi_fn_clone_spiralfeedcore(handle, status)
+        }
+    }
+
+    
+    /**
+     * The runner of effects was replaced: nothing it had will be answered.
+     * Call once the new runner is ready.
+     */override fun `abandonRequests`()
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_abandon_requests(
+        it,
+        _status)
+}
+    }
+    
+    
+
+    
+    /**
+     * Posts read above the top of Latest that don't move it: for the pill.
+     */override fun `addNewPosts`(`ids`: List<kotlin.String>)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_add_new_posts(
+        it,
+        
+        FfiConverterSequenceString.lower(`ids`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * `false` when a like of the post is on its way already.
+     */override fun `beginLike`(`post`: kotlin.String): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_begin_like(
+        it,
+        
+        FfiConverterString.lower(`post`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The pill was tapped, or Latest was read from its top.
+     */override fun `clearNewPosts`()
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_clear_new_posts(
+        it,
+        _status)
+}
+    }
+    
+    
+
+    
+    /**
+     * A comment's values.
+     */override fun `comment`(`id`: kotlin.String): SpiralCommentValues? {
+            return FfiConverterOptionalTypeSpiralCommentValues.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_comment(
+        it,
+        
+        FfiConverterString.lower(`id`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The person gave up on a failed comment. `false` when it isn't a failed
+     * one.
+     */override fun `discardComment`(`key`: kotlin.String): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_discard_comment(
+        it,
+        
+        FfiConverterString.lower(`key`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The person gave up on a failed post. `false` when it isn't a failed
+     * one.
+     */override fun `discardPost`(`key`: kotlin.String): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_discard_post(
+        it,
+        
+        FfiConverterString.lower(`key`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The like ended.
+     */override fun `endLike`(`post`: kotlin.String, `outcome`: SpiralLikeOutcome)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_end_like(
+        it,
+        
+        FfiConverterString.lower(`post`),
+        FfiConverterTypeSpiralLikeOutcome.lower(`outcome`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The answer to `ReadBadge`: `read` when the count was read.
+     */override fun `finishBadge`(`ticket`: kotlin.ULong, `read`: kotlin.Boolean)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_finish_badge(
+        it,
+        
+        FfiConverterULong.lower(`ticket`),
+        FfiConverterBoolean.lower(`read`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The answer to `CreateComment`.
+     */override fun `finishCreateComment`(`ticket`: kotlin.ULong, `answer`: SpiralCreateCommentAnswer)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_finish_create_comment(
+        it,
+        
+        FfiConverterULong.lower(`ticket`),
+        FfiConverterTypeSpiralCreateCommentAnswer.lower(`answer`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The answer to `CreatePost`.
+     */override fun `finishCreatePost`(`ticket`: kotlin.ULong, `answer`: SpiralCreatePostAnswer)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_finish_create_post(
+        it,
+        
+        FfiConverterULong.lower(`ticket`),
+        FfiConverterTypeSpiralCreatePostAnswer.lower(`answer`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The end of `ReadList`: `answerer` turns the read into the answer with
+     * what the list holds, and it is written, all in one step. A ticket
+     * answered already, or of before `forget`, calls nothing and writes
+     * nothing. A `Read` answer is written as `set_list` writes a page, so it
+     * may ask for the list's badge again (`ReadBadge`) in the same step.
+     */override fun `finishList`(`ticket`: kotlin.ULong, `answerer`: SpiralFeedListAnswerer)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_finish_list(
+        it,
+        
+        FfiConverterULong.lower(`ticket`),
+        FfiConverterTypeSpiralFeedListAnswerer.lower(`answerer`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The answer to `ReadPost`.
+     */override fun `finishPost`(`ticket`: kotlin.ULong, `answer`: SpiralPostAnswer)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_finish_post(
+        it,
+        
+        FfiConverterULong.lower(`ticket`),
+        FfiConverterTypeSpiralPostAnswer.lower(`answer`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The session's feed screens start anew: nothing of before is held, and
+     * nothing it asked for that wasn't delivered will be.
+     */override fun `forget`()
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_forget(
+        it,
+        _status)
+}
+    }
+    
+    
+
+    
+    /**
+     * A like of the post is on its way.
+     */override fun `isLikeInFlight`(`post`: kotlin.String): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_is_like_in_flight(
+        it,
+        
+        FfiConverterString.lower(`post`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * A list as read; `None` before it was.
+     */override fun `list`(`list`: SpiralFeedList): SpiralFeedListView? {
+            return FfiConverterOptionalTypeSpiralFeedListView.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_list(
+        it,
+        
+        FfiConverterTypeSpiralFeedList.lower(`list`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * What the pill shows, at most 99.
+     */override fun `newPostsCount`(): kotlin.UInt {
+            return FfiConverterUInt.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_new_posts_count(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The comments on their way, of every post, oldest first.
+     */override fun `pendingComments`(): List<SpiralPendingComment> {
+            return FfiConverterSequenceTypeSpiralPendingComment.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_pending_comments(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The posts on their way, newest first.
+     */override fun `pendingPosts`(): List<SpiralPendingPost> {
+            return FfiConverterSequenceTypeSpiralPendingPost.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_pending_posts(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * A post's values.
+     */override fun `post`(`id`: kotlin.String): SpiralPostValues? {
+            return FfiConverterOptionalTypeSpiralPostValues.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_post(
+        it,
+        
+        FfiConverterString.lower(`id`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The person publishes the draft with this key.
+     */override fun `publish`(`key`: kotlin.String)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_publish(
+        it,
+        
+        FfiConverterString.lower(`key`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The person deleted a comment.
+     */override fun `removeComment`(`comment`: kotlin.String, `post`: kotlin.String)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_remove_comment(
+        it,
+        
+        FfiConverterString.lower(`comment`),
+        FfiConverterString.lower(`post`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The person deleted their post.
+     */override fun `removePost`(`post`: kotlin.String)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_remove_post(
+        it,
+        
+        FfiConverterString.lower(`post`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The edit of a failed post was given up: the row under `from` goes back
+     * under `original`. `false` when the row is gone or on its way.
+     */override fun `restorePost`(`original`: kotlin.String, `from`: kotlin.String): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_restore_post(
+        it,
+        
+        FfiConverterString.lower(`original`),
+        FfiConverterString.lower(`from`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * Retry a failed comment: the same key. `false` when it isn't a failed
+     * one.
+     */override fun `retryComment`(`key`: kotlin.String): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_retry_comment(
+        it,
+        
+        FfiConverterString.lower(`key`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * Retry a failed post: the same key. `false` when it isn't a failed one.
+     */override fun `retryPost`(`key`: kotlin.String): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_retry_post(
+        it,
+        
+        FfiConverterString.lower(`key`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The person changed the text of a failed post: the key the text is
+     * under from now on, `new_key` (a fresh one) when the old one was sent.
+     * Then `publish` with it, or keep the draft under it: if the draft holds
+     * `key`, save the new text under the returned key yourself, at once (no
+     * effect moves it). A call from inside a sink or a
+     * view's refresh changes nothing and returns `key`: never send an edited
+     * text under it then.
+     */override fun `revisePost`(`key`: kotlin.String, `newKey`: kotlin.String): kotlin.String {
+            return FfiConverterString.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_revise_post(
+        it,
+        
+        FfiConverterString.lower(`key`),
+        FfiConverterString.lower(`newKey`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The person sends a comment.
+     */override fun `sendComment`(`key`: kotlin.String, `post`: kotlin.String)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_send_comment(
+        it,
+        
+        FfiConverterString.lower(`key`),
+        FfiConverterString.lower(`post`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The person hid the post or shows it again, and the server said yes.
+     */override fun `setHidden`(`post`: kotlin.String, `hidden`: kotlin.Boolean)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_set_hidden(
+        it,
+        
+        FfiConverterString.lower(`post`),
+        FfiConverterBoolean.lower(`hidden`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The like as the app shows it before the server's answer.
+     */override fun `setLikes`(`post`: kotlin.String, `likes`: SpiralLikes)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_set_likes(
+        it,
+        
+        FfiConverterString.lower(`post`),
+        FfiConverterTypeSpiralLikes.lower(`likes`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * A list the app read on its own (the first page, or one appended),
+     * with its posts, in one step. A change while the list was off screen
+     * stays marked: the page may be from before it, and only a read the core
+     * starts clears the mark. Such a page set its badge from before the
+     * change, so the core may ask for the badge again (`ReadBadge`): the
+     * step's effects go to the sink like any other step's.
+     */override fun `setList`(`list`: SpiralFeedList, `values`: SpiralFeedListValues, `posts`: List<SpiralPostValues>)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_set_list(
+        it,
+        
+        FfiConverterTypeSpiralFeedList.lower(`list`),
+        FfiConverterTypeSpiralFeedListValues.lower(`values`),
+        FfiConverterSequenceTypeSpiralPostValues.lower(`posts`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * A screen shows the list; `owner` is the app's number for the screen.
+     */override fun `showList`(`list`: SpiralFeedList, `owner`: kotlin.ULong)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_show_list(
+        it,
+        
+        FfiConverterTypeSpiralFeedList.lower(`list`),
+        FfiConverterULong.lower(`owner`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * A screen shows the post on its own.
+     */override fun `showPost`(`post`: kotlin.String, `owner`: kotlin.ULong)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_show_post(
+        it,
+        
+        FfiConverterString.lower(`post`),
+        FfiConverterULong.lower(`owner`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The line at the top of the feed's screens.
+     */override fun `status`(): SpiralSyncStatus? {
+            return FfiConverterOptionalTypeSpiralSyncStatus.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_status(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * A screen no longer shows the list.
+     */override fun `stopShowingList`(`list`: SpiralFeedList, `owner`: kotlin.ULong)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_stop_showing_list(
+        it,
+        
+        FfiConverterTypeSpiralFeedList.lower(`list`),
+        FfiConverterULong.lower(`owner`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * A screen no longer shows the post.
+     */override fun `stopShowingPost`(`post`: kotlin.String, `owner`: kotlin.ULong)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_stop_showing_post(
+        it,
+        
+        FfiConverterString.lower(`post`),
+        FfiConverterULong.lower(`owner`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The view now, then each change, until the handle is dropped (a change
+     * already being told when it is dropped may still arrive). Refused from
+     * inside a step (an answerer or a writer).
+     */
+    @Throws(ClientException::class)override fun `subscribe`(`view`: SpiralFeedView, `listener`: SpiralFeedListener): TaskHandle {
+            return FfiConverterTypeTaskHandle.lift(
+    callWithHandle {
+    uniffiRustCallWithError(ClientException) { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_subscribe(
+        it,
+        
+        FfiConverterTypeSpiralFeedView.lower(`view`),
+        FfiConverterTypeSpiralFeedListener.lower(`listener`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * Posts as a read gave them; their content goes into the app's map
+     * first. What the stream said since wins.
+     */override fun `upsert`(`posts`: List<SpiralPostValues>)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_upsert(
+        it,
+        
+        FfiConverterSequenceTypeSpiralPostValues.lower(`posts`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * Comments as a read gave them.
+     */override fun `upsertComments`(`comments`: List<SpiralCommentValues>)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralfeedcore_upsert_comments(
+        it,
+        
+        FfiConverterSequenceTypeSpiralCommentValues.lower(`comments`),_status)
+}
+    }
+    
+    
+
+    
+
+    
+
+
+    
+    
+    /**
+     * @suppress
+     */
+    companion object
+    
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralFeedCore: FfiConverter<SpiralFeedCore, Long> {
+    override fun lower(value: SpiralFeedCore): Long {
+        return value.uniffiCloneHandle()
+    }
+
+    override fun lift(value: Long): SpiralFeedCore {
+        return SpiralFeedCore(UniffiWithHandle, value)
+    }
+
+    override fun read(buf: ByteBuffer): SpiralFeedCore {
+        return lift(buf.getLong())
+    }
+
+    override fun allocationSize(value: SpiralFeedCore) = 8UL
+
+    override fun write(value: SpiralFeedCore, buf: ByteBuffer) {
+        buf.putLong(lower(value))
+    }
+}
+
+
+// This template implements a class for working with a Rust struct via a handle
+// to the live Rust struct on the other side of the FFI.
+//
+// There's some subtlety here, because we have to be careful not to operate on a Rust
+// struct after it has been dropped, and because we must expose a public API for freeing
+// theq Kotlin wrapper object in lieu of reliable finalizers. The core requirements are:
+//
+//   * Each instance holds an opaque handle to the underlying Rust struct.
+//     Method calls need to read this handle from the object's state and pass it in to
+//     the Rust FFI.
+//
+//   * When an instance is no longer needed, its handle should be passed to a
+//     special destructor function provided by the Rust FFI, which will drop the
+//     underlying Rust struct.
+//
+//   * Given an instance, calling code is expected to call the special
+//     `destroy` method in order to free it after use, either by calling it explicitly
+//     or by using a higher-level helper like the `use` method. Failing to do so risks
+//     leaking the underlying Rust struct.
+//
+//   * We can't assume that calling code will do the right thing, and must be prepared
+//     to handle Kotlin method calls executing concurrently with or even after a call to
+//     `destroy`, and to handle multiple (possibly concurrent!) calls to `destroy`.
+//
+//   * We must never allow Rust code to operate on the underlying Rust struct after
+//     the destructor has been called, and must never call the destructor more than once.
+//     Doing so may trigger memory unsafety.
+//
+//   * To mitigate many of the risks of leaking memory and use-after-free unsafety, a `Cleaner`
+//     is implemented to call the destructor when the Kotlin object becomes unreachable.
+//     This is done in a background thread. This is not a panacea, and client code should be aware that
+//      1. the thread may starve if some there are objects that have poorly performing
+//     `drop` methods or do significant work in their `drop` methods.
+//      2. the thread is shared across the whole library. This can be tuned by using `android_cleaner = true`,
+//         or `android = true` in the [`kotlin` section of the `uniffi.toml` file](https://mozilla.github.io/uniffi-rs/kotlin/configuration.html).
+//
+// If we try to implement this with mutual exclusion on access to the handle, there is the
+// possibility of a race between a method call and a concurrent call to `destroy`:
+//
+//    * Thread A starts a method call, reads the value of the handle, but is interrupted
+//      before it can pass the handle over the FFI to Rust.
+//    * Thread B calls `destroy` and frees the underlying Rust struct.
+//    * Thread A resumes, passing the already-read handle value to Rust and triggering
+//      a use-after-free.
+//
+// One possible solution would be to use a `ReadWriteLock`, with each method call taking
+// a read lock (and thus allowed to run concurrently) and the special `destroy` method
+// taking a write lock (and thus blocking on live method calls). However, we aim not to
+// generate methods with any hidden blocking semantics, and a `destroy` method that might
+// block if called incorrectly seems to meet that bar.
+//
+// So, we achieve our goals by giving each instance an associated `AtomicLong` counter to track
+// the number of in-flight method calls, and an `AtomicBoolean` flag to indicate whether `destroy`
+// has been called. These are updated according to the following rules:
+//
+//    * The initial value of the counter is 1, indicating a live object with no in-flight calls.
+//      The initial value for the flag is false.
+//
+//    * At the start of each method call, we atomically check the counter.
+//      If it is 0 then the underlying Rust struct has already been destroyed and the call is aborted.
+//      If it is nonzero them we atomically increment it by 1 and proceed with the method call.
+//
+//    * At the end of each method call, we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+//    * When `destroy` is called, we atomically flip the flag from false to true.
+//      If the flag was already true we silently fail.
+//      Otherwise we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+// Astute readers may observe that this all sounds very similar to the way that Rust's `Arc<T>` works,
+// and indeed it is, with the addition of a flag to guard against multiple calls to `destroy`.
+//
+// The overall effect is that the underlying Rust struct is destroyed only when `destroy` has been
+// called *and* all in-flight method calls have completed, avoiding violating any of the expectations
+// of the underlying Rust code.
+//
+// This makes a cleaner a better alternative to _not_ calling `destroy()` as
+// and when the object is finished with, but the abstraction is not perfect: if the Rust object's `drop`
+// method is slow, and/or there are many objects to cleanup, and it's on a low end Android device, then the cleaner
+// thread may be starved, and the app will leak memory.
+//
+// In this case, `destroy`ing manually may be a better solution.
+//
+// The cleaner can live side by side with the manual calling of `destroy`. In the order of responsiveness, uniffi objects
+// with Rust peers are reclaimed:
+//
+// 1. By calling the `destroy` method of the object, which calls `rustObject.free()`. If that doesn't happen:
+// 2. When the object becomes unreachable, AND the Cleaner thread gets to call `rustObject.free()`. If the thread is starved then:
+// 3. The memory is reclaimed when the process terminates.
+//
+// [1] https://stackoverflow.com/questions/24376768/can-java-finalize-an-object-when-it-is-still-in-scope/24380219
+//
+
+
+/**
+ * The platform sync of one session.
+ */
+public interface SpiralPlatformSyncInterface {
+    
+    /**
+     * The Agents tab's core.
+     */
+    fun `agents`(): SpiralAgentsCore
+    
+    /**
+     * The feed's core.
+     */
+    fun `feed`(): SpiralFeedCore
+    
+    /**
+     * The network came back: a wait for it ends now. Safe on every callback.
+     */
+    fun `retryNow`()
+    
+    /**
+     * The app came to the foreground, or left it.
+     */
+    fun `setForeground`(`foreground`: kotlin.Boolean)
+    
+    /**
+     * The app's language changed: the stream is opened anew in it.
+     */
+    fun `setLanguage`(`language`: kotlin.String?)
+    
+    /**
+     * The session starts, after its stores; `in_background` opens nothing yet.
+     * A second start does nothing.
+     */
+    fun `start`(`inBackground`: kotlin.Boolean)
+    
+    /**
+     * The session's screens are gone (a sign-out, or an activity made
+     * anew): the stream closes. The position is kept, so a later `start`
+     * resumes.
+     *
+     * **On a sign-out this call is required**, before the logout request,
+     * then drop the object. The SDK keeps the tokens in memory after a
+     * logout, so the sync can't see a local sign-out by itself: without
+     * `stop()` its stream would go on telling that account's changes until
+     * the server ends it. (It does see a client that is gone, and a token
+     * the server rejected that no refresh mended.)
+     */
+    fun `stop`()
+    
+    /**
+     * The state now, then each change, until the handle is dropped (a change
+     * already being told when it is dropped may still arrive).
+     */
+    fun `subscribeState`(`listener`: SpiralSyncStateListener): TaskHandle
+    
+    companion object
+}
+
+/**
+ * The platform sync of one session.
+ */
+open class SpiralPlatformSync: Disposable, AutoCloseable, SpiralPlatformSyncInterface
+{
+
+    @Suppress("UNUSED_PARAMETER")
+    /**
+     * @suppress
+     */
+    constructor(withHandle: UniffiWithHandle, handle: Long) {
+        this.handle = handle
+        this.cleanable = UniffiLib.CLEANER.register(this, UniffiCleanAction(handle))
+    }
+
+    /**
+     * @suppress
+     *
+     * This constructor can be used to instantiate a fake object. Only used for tests. Any
+     * attempt to actually use an object constructed this way will fail as there is no
+     * connected Rust object.
+     */
+    @Suppress("UNUSED_PARAMETER")
+    constructor(noHandle: NoHandle) {
+        this.handle = 0
+        this.cleanable = null
+    }
+
+    protected val handle: Long
+    protected val cleanable: UniffiCleaner.Cleanable?
+
+    private val wasDestroyed = AtomicBoolean(false)
+    private val callCounter = AtomicLong(1)
+
+    /**
+     * Whether the current object has been destroyed and its reference is gone in the Rust side.
+     */
+    val uniffiIsDestroyed: Boolean get() = wasDestroyed.get()
+
+    override fun destroy() {
+        // Only allow a single call to this method.
+        // TODO: maybe we should log a warning if called more than once?
+        if (this.wasDestroyed.compareAndSet(false, true)) {
+            // This decrement always matches the initial count of 1 given at creation time.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    @Synchronized
+    override fun close() {
+        this.destroy()
+    }
+
+    internal inline fun <R> callWithHandle(block: (handle: Long) -> R): R {
+        // Check and increment the call counter, to keep the object alive.
+        // This needs a compare-and-set retry loop in case of concurrent updates.
+        do {
+            val c = this.callCounter.get()
+            if (c == 0L) {
+                throw IllegalStateException("${this.javaClass.simpleName} object has already been destroyed")
+            }
+            if (c == Long.MAX_VALUE) {
+                throw IllegalStateException("${this.javaClass.simpleName} call counter would overflow")
+            }
+        } while (! this.callCounter.compareAndSet(c, c + 1L))
+        // Now we can safely do the method call without the handle being freed concurrently.
+        try {
+            return block(this.uniffiCloneHandle())
+        } finally {
+            // This decrement always matches the increment we performed above.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    // Use a static inner class instead of a closure so as not to accidentally
+    // capture `this` as part of the cleanable's action.
+    private class UniffiCleanAction(private val handle: Long) : Runnable {
+        override fun run() {
+            if (handle == 0.toLong()) {
+                // Fake object created with `NoHandle`, don't try to free.
+                return;
+            }
+            uniffiRustCall { status ->
+                UniffiLib.uniffi_matrix_sdk_ffi_fn_free_spiralplatformsync(handle, status)
+            }
+        }
+    }
+
+    /**
+     * @suppress
+     */
+    fun uniffiCloneHandle(): Long {
+        if (handle == 0.toLong()) {
+            throw InternalException("uniffiCloneHandle() called on NoHandle object");
+        }
+        return uniffiRustCall() { status ->
+            UniffiLib.uniffi_matrix_sdk_ffi_fn_clone_spiralplatformsync(handle, status)
+        }
+    }
+
+    
+    /**
+     * The Agents tab's core.
+     */override fun `agents`(): SpiralAgentsCore {
+            return FfiConverterTypeSpiralAgentsCore.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralplatformsync_agents(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The feed's core.
+     */override fun `feed`(): SpiralFeedCore {
+            return FfiConverterTypeSpiralFeedCore.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralplatformsync_feed(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The network came back: a wait for it ends now. Safe on every callback.
+     */override fun `retryNow`()
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralplatformsync_retry_now(
+        it,
+        _status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The app came to the foreground, or left it.
+     */override fun `setForeground`(`foreground`: kotlin.Boolean)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralplatformsync_set_foreground(
+        it,
+        
+        FfiConverterBoolean.lower(`foreground`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The app's language changed: the stream is opened anew in it.
+     */override fun `setLanguage`(`language`: kotlin.String?)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralplatformsync_set_language(
+        it,
+        
+        FfiConverterOptionalString.lower(`language`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The session starts, after its stores; `in_background` opens nothing yet.
+     * A second start does nothing.
+     */override fun `start`(`inBackground`: kotlin.Boolean)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralplatformsync_start(
+        it,
+        
+        FfiConverterBoolean.lower(`inBackground`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The session's screens are gone (a sign-out, or an activity made
+     * anew): the stream closes. The position is kept, so a later `start`
+     * resumes.
+     *
+     * **On a sign-out this call is required**, before the logout request,
+     * then drop the object. The SDK keeps the tokens in memory after a
+     * logout, so the sync can't see a local sign-out by itself: without
+     * `stop()` its stream would go on telling that account's changes until
+     * the server ends it. (It does see a client that is gone, and a token
+     * the server rejected that no refresh mended.)
+     */override fun `stop`()
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralplatformsync_stop(
+        it,
+        _status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The state now, then each change, until the handle is dropped (a change
+     * already being told when it is dropped may still arrive).
+     */override fun `subscribeState`(`listener`: SpiralSyncStateListener): TaskHandle {
+            return FfiConverterTypeTaskHandle.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralplatformsync_subscribe_state(
+        it,
+        
+        FfiConverterTypeSpiralSyncStateListener.lower(`listener`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+
+    
+
+
+    
+    
+    /**
+     * @suppress
+     */
+    companion object
+    
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPlatformSync: FfiConverter<SpiralPlatformSync, Long> {
+    override fun lower(value: SpiralPlatformSync): Long {
+        return value.uniffiCloneHandle()
+    }
+
+    override fun lift(value: Long): SpiralPlatformSync {
+        return SpiralPlatformSync(UniffiWithHandle, value)
+    }
+
+    override fun read(buf: ByteBuffer): SpiralPlatformSync {
+        return lift(buf.getLong())
+    }
+
+    override fun allocationSize(value: SpiralPlatformSync) = 8UL
+
+    override fun write(value: SpiralPlatformSync, buf: ByteBuffer) {
+        buf.putLong(lower(value))
+    }
+}
+
+
+// This template implements a class for working with a Rust struct via a handle
+// to the live Rust struct on the other side of the FFI.
+//
+// There's some subtlety here, because we have to be careful not to operate on a Rust
+// struct after it has been dropped, and because we must expose a public API for freeing
+// theq Kotlin wrapper object in lieu of reliable finalizers. The core requirements are:
+//
+//   * Each instance holds an opaque handle to the underlying Rust struct.
+//     Method calls need to read this handle from the object's state and pass it in to
+//     the Rust FFI.
+//
+//   * When an instance is no longer needed, its handle should be passed to a
+//     special destructor function provided by the Rust FFI, which will drop the
+//     underlying Rust struct.
+//
+//   * Given an instance, calling code is expected to call the special
+//     `destroy` method in order to free it after use, either by calling it explicitly
+//     or by using a higher-level helper like the `use` method. Failing to do so risks
+//     leaking the underlying Rust struct.
+//
+//   * We can't assume that calling code will do the right thing, and must be prepared
+//     to handle Kotlin method calls executing concurrently with or even after a call to
+//     `destroy`, and to handle multiple (possibly concurrent!) calls to `destroy`.
+//
+//   * We must never allow Rust code to operate on the underlying Rust struct after
+//     the destructor has been called, and must never call the destructor more than once.
+//     Doing so may trigger memory unsafety.
+//
+//   * To mitigate many of the risks of leaking memory and use-after-free unsafety, a `Cleaner`
+//     is implemented to call the destructor when the Kotlin object becomes unreachable.
+//     This is done in a background thread. This is not a panacea, and client code should be aware that
+//      1. the thread may starve if some there are objects that have poorly performing
+//     `drop` methods or do significant work in their `drop` methods.
+//      2. the thread is shared across the whole library. This can be tuned by using `android_cleaner = true`,
+//         or `android = true` in the [`kotlin` section of the `uniffi.toml` file](https://mozilla.github.io/uniffi-rs/kotlin/configuration.html).
+//
+// If we try to implement this with mutual exclusion on access to the handle, there is the
+// possibility of a race between a method call and a concurrent call to `destroy`:
+//
+//    * Thread A starts a method call, reads the value of the handle, but is interrupted
+//      before it can pass the handle over the FFI to Rust.
+//    * Thread B calls `destroy` and frees the underlying Rust struct.
+//    * Thread A resumes, passing the already-read handle value to Rust and triggering
+//      a use-after-free.
+//
+// One possible solution would be to use a `ReadWriteLock`, with each method call taking
+// a read lock (and thus allowed to run concurrently) and the special `destroy` method
+// taking a write lock (and thus blocking on live method calls). However, we aim not to
+// generate methods with any hidden blocking semantics, and a `destroy` method that might
+// block if called incorrectly seems to meet that bar.
+//
+// So, we achieve our goals by giving each instance an associated `AtomicLong` counter to track
+// the number of in-flight method calls, and an `AtomicBoolean` flag to indicate whether `destroy`
+// has been called. These are updated according to the following rules:
+//
+//    * The initial value of the counter is 1, indicating a live object with no in-flight calls.
+//      The initial value for the flag is false.
+//
+//    * At the start of each method call, we atomically check the counter.
+//      If it is 0 then the underlying Rust struct has already been destroyed and the call is aborted.
+//      If it is nonzero them we atomically increment it by 1 and proceed with the method call.
+//
+//    * At the end of each method call, we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+//    * When `destroy` is called, we atomically flip the flag from false to true.
+//      If the flag was already true we silently fail.
+//      Otherwise we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+// Astute readers may observe that this all sounds very similar to the way that Rust's `Arc<T>` works,
+// and indeed it is, with the addition of a flag to guard against multiple calls to `destroy`.
+//
+// The overall effect is that the underlying Rust struct is destroyed only when `destroy` has been
+// called *and* all in-flight method calls have completed, avoiding violating any of the expectations
+// of the underlying Rust code.
+//
+// This makes a cleaner a better alternative to _not_ calling `destroy()` as
+// and when the object is finished with, but the abstraction is not perfect: if the Rust object's `drop`
+// method is slow, and/or there are many objects to cleanup, and it's on a low end Android device, then the cleaner
+// thread may be starved, and the app will leak memory.
+//
+// In this case, `destroy`ing manually may be a better solution.
+//
+// The cleaner can live side by side with the manual calling of `destroy`. In the order of responsiveness, uniffi objects
+// with Rust peers are reclaimed:
+//
+// 1. By calling the `destroy` method of the object, which calls `rustObject.free()`. If that doesn't happen:
+// 2. When the object becomes unreachable, AND the Cleaner thread gets to call `rustObject.free()`. If the thread is starved then:
+// 3. The memory is reclaimed when the process terminates.
+//
+// [1] https://stackoverflow.com/questions/24376768/can-java-finalize-an-object-when-it-is-still-in-scope/24380219
+//
+
+
+/**
+ * Whether the reader asked (P6): the touches the host saw on one post's own
+ * view, and the post's haptics. One per post instance, so a pooled view's
+ * last touch never counts for the next post. The app's gesture recogniser
+ * records; the rules are the crate's.
+ *
+ * Times are seconds of a monotonic clock that counts the time the phone
+ * sleeps (on iOS `CLOCK_MONOTONIC`, the clock of `ContinuousClock`, in
+ * seconds since one fixed instant of it; on Android
+ * `SystemClock.elapsedRealtime()`; never the wall clock), the one touches are
+ * stamped with. A time that is not a finite
+ * number at or above zero is no time, and a clock that went back fails
+ * closed: a touch later than the time asked about is not recent.
+ */
+public interface SpiralPostTouchesInterface {
+    
+    /**
+     * A buzz (`ui.haptic`) at `at_s`, within the crate's haptics bucket.
+     * Feel, not data: no touch needed.
+     */
+    fun `allowsHaptic`(`atS`: kotlin.Double): kotlin.Boolean
+    
+    /**
+     * Take the screen (`ui.expand`) once for a recent touch newer than the
+     * last expand and the viewer's close; the next expand needs a new touch.
+     */
+    fun `consumeForExpand`(`atS`: kotlin.Double): kotlin.Boolean
+    
+    /**
+     * Whether the reader touched the post in the 5 s up to and including
+     * `at_s`: what a write's `touched` is
+     * (`SpiralAppPostState::write_summary`).
+     */
+    fun `isRecent`(`atS`: kotlin.Double): kotlin.Boolean
+    
+    /**
+     * The reader touched the post at `at_s`. Ignored at a time that is no
+     * time.
+     */
+    fun `record`(`atS`: kotlin.Double)
+    
+    /**
+     * The touch turned out to scroll the list, not the post.
+     */
+    fun `revoke`()
+    
+    /**
+     * The viewer closed at `at_s`: nothing touched at or before then opens
+     * the screen again. At a time that is no time, every touch so far.
+     */
+    fun `viewerClosed`(`atS`: kotlin.Double)
+    
+    companion object
+}
+
+/**
+ * Whether the reader asked (P6): the touches the host saw on one post's own
+ * view, and the post's haptics. One per post instance, so a pooled view's
+ * last touch never counts for the next post. The app's gesture recogniser
+ * records; the rules are the crate's.
+ *
+ * Times are seconds of a monotonic clock that counts the time the phone
+ * sleeps (on iOS `CLOCK_MONOTONIC`, the clock of `ContinuousClock`, in
+ * seconds since one fixed instant of it; on Android
+ * `SystemClock.elapsedRealtime()`; never the wall clock), the one touches are
+ * stamped with. A time that is not a finite
+ * number at or above zero is no time, and a clock that went back fails
+ * closed: a touch later than the time asked about is not recent.
+ */
+open class SpiralPostTouches: Disposable, AutoCloseable, SpiralPostTouchesInterface
+{
+
+    @Suppress("UNUSED_PARAMETER")
+    /**
+     * @suppress
+     */
+    constructor(withHandle: UniffiWithHandle, handle: Long) {
+        this.handle = handle
+        this.cleanable = UniffiLib.CLEANER.register(this, UniffiCleanAction(handle))
+    }
+
+    /**
+     * @suppress
+     *
+     * This constructor can be used to instantiate a fake object. Only used for tests. Any
+     * attempt to actually use an object constructed this way will fail as there is no
+     * connected Rust object.
+     */
+    @Suppress("UNUSED_PARAMETER")
+    constructor(noHandle: NoHandle) {
+        this.handle = 0
+        this.cleanable = null
+    }
+    /**
+     * No touch yet, and a full haptics bucket (ten at once, then one per
+     * 100 ms).
+     */
+    constructor() :
+        this(UniffiWithHandle, 
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_constructor_spiralposttouches_new(
+    
+        _status)
+}
+    )
+
+    protected val handle: Long
+    protected val cleanable: UniffiCleaner.Cleanable?
+
+    private val wasDestroyed = AtomicBoolean(false)
+    private val callCounter = AtomicLong(1)
+
+    /**
+     * Whether the current object has been destroyed and its reference is gone in the Rust side.
+     */
+    val uniffiIsDestroyed: Boolean get() = wasDestroyed.get()
+
+    override fun destroy() {
+        // Only allow a single call to this method.
+        // TODO: maybe we should log a warning if called more than once?
+        if (this.wasDestroyed.compareAndSet(false, true)) {
+            // This decrement always matches the initial count of 1 given at creation time.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    @Synchronized
+    override fun close() {
+        this.destroy()
+    }
+
+    internal inline fun <R> callWithHandle(block: (handle: Long) -> R): R {
+        // Check and increment the call counter, to keep the object alive.
+        // This needs a compare-and-set retry loop in case of concurrent updates.
+        do {
+            val c = this.callCounter.get()
+            if (c == 0L) {
+                throw IllegalStateException("${this.javaClass.simpleName} object has already been destroyed")
+            }
+            if (c == Long.MAX_VALUE) {
+                throw IllegalStateException("${this.javaClass.simpleName} call counter would overflow")
+            }
+        } while (! this.callCounter.compareAndSet(c, c + 1L))
+        // Now we can safely do the method call without the handle being freed concurrently.
+        try {
+            return block(this.uniffiCloneHandle())
+        } finally {
+            // This decrement always matches the increment we performed above.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    // Use a static inner class instead of a closure so as not to accidentally
+    // capture `this` as part of the cleanable's action.
+    private class UniffiCleanAction(private val handle: Long) : Runnable {
+        override fun run() {
+            if (handle == 0.toLong()) {
+                // Fake object created with `NoHandle`, don't try to free.
+                return;
+            }
+            uniffiRustCall { status ->
+                UniffiLib.uniffi_matrix_sdk_ffi_fn_free_spiralposttouches(handle, status)
+            }
+        }
+    }
+
+    /**
+     * @suppress
+     */
+    fun uniffiCloneHandle(): Long {
+        if (handle == 0.toLong()) {
+            throw InternalException("uniffiCloneHandle() called on NoHandle object");
+        }
+        return uniffiRustCall() { status ->
+            UniffiLib.uniffi_matrix_sdk_ffi_fn_clone_spiralposttouches(handle, status)
+        }
+    }
+
+    
+    /**
+     * A buzz (`ui.haptic`) at `at_s`, within the crate's haptics bucket.
+     * Feel, not data: no touch needed.
+     */override fun `allowsHaptic`(`atS`: kotlin.Double): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralposttouches_allows_haptic(
+        it,
+        
+        FfiConverterDouble.lower(`atS`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * Take the screen (`ui.expand`) once for a recent touch newer than the
+     * last expand and the viewer's close; the next expand needs a new touch.
+     */override fun `consumeForExpand`(`atS`: kotlin.Double): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralposttouches_consume_for_expand(
+        it,
+        
+        FfiConverterDouble.lower(`atS`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * Whether the reader touched the post in the 5 s up to and including
+     * `at_s`: what a write's `touched` is
+     * (`SpiralAppPostState::write_summary`).
+     */override fun `isRecent`(`atS`: kotlin.Double): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralposttouches_is_recent(
+        it,
+        
+        FfiConverterDouble.lower(`atS`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The reader touched the post at `at_s`. Ignored at a time that is no
+     * time.
+     */override fun `record`(`atS`: kotlin.Double)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralposttouches_record(
+        it,
+        
+        FfiConverterDouble.lower(`atS`),_status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The touch turned out to scroll the list, not the post.
+     */override fun `revoke`()
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralposttouches_revoke(
+        it,
+        _status)
+}
+    }
+    
+    
+
+    
+    /**
+     * The viewer closed at `at_s`: nothing touched at or before then opens
+     * the screen again. At a time that is no time, every touch so far.
+     */override fun `viewerClosed`(`atS`: kotlin.Double)
+        = 
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiralposttouches_viewer_closed(
+        it,
+        
+        FfiConverterDouble.lower(`atS`),_status)
+}
+    }
+    
+    
+
+    
+
+    
+
+
+    
+    
+    /**
+     * @suppress
+     */
+    companion object
+    
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPostTouches: FfiConverter<SpiralPostTouches, Long> {
+    override fun lower(value: SpiralPostTouches): Long {
+        return value.uniffiCloneHandle()
+    }
+
+    override fun lift(value: Long): SpiralPostTouches {
+        return SpiralPostTouches(UniffiWithHandle, value)
+    }
+
+    override fun read(buf: ByteBuffer): SpiralPostTouches {
+        return lift(buf.getLong())
+    }
+
+    override fun allocationSize(value: SpiralPostTouches) = 8UL
+
+    override fun write(value: SpiralPostTouches, buf: ByteBuffer) {
+        buf.putLong(lower(value))
+    }
+}
+
+
+// This template implements a class for working with a Rust struct via a handle
+// to the live Rust struct on the other side of the FFI.
+//
+// There's some subtlety here, because we have to be careful not to operate on a Rust
+// struct after it has been dropped, and because we must expose a public API for freeing
+// theq Kotlin wrapper object in lieu of reliable finalizers. The core requirements are:
+//
+//   * Each instance holds an opaque handle to the underlying Rust struct.
+//     Method calls need to read this handle from the object's state and pass it in to
+//     the Rust FFI.
+//
+//   * When an instance is no longer needed, its handle should be passed to a
+//     special destructor function provided by the Rust FFI, which will drop the
+//     underlying Rust struct.
+//
+//   * Given an instance, calling code is expected to call the special
+//     `destroy` method in order to free it after use, either by calling it explicitly
+//     or by using a higher-level helper like the `use` method. Failing to do so risks
+//     leaking the underlying Rust struct.
+//
+//   * We can't assume that calling code will do the right thing, and must be prepared
+//     to handle Kotlin method calls executing concurrently with or even after a call to
+//     `destroy`, and to handle multiple (possibly concurrent!) calls to `destroy`.
+//
+//   * We must never allow Rust code to operate on the underlying Rust struct after
+//     the destructor has been called, and must never call the destructor more than once.
+//     Doing so may trigger memory unsafety.
+//
+//   * To mitigate many of the risks of leaking memory and use-after-free unsafety, a `Cleaner`
+//     is implemented to call the destructor when the Kotlin object becomes unreachable.
+//     This is done in a background thread. This is not a panacea, and client code should be aware that
+//      1. the thread may starve if some there are objects that have poorly performing
+//     `drop` methods or do significant work in their `drop` methods.
+//      2. the thread is shared across the whole library. This can be tuned by using `android_cleaner = true`,
+//         or `android = true` in the [`kotlin` section of the `uniffi.toml` file](https://mozilla.github.io/uniffi-rs/kotlin/configuration.html).
+//
+// If we try to implement this with mutual exclusion on access to the handle, there is the
+// possibility of a race between a method call and a concurrent call to `destroy`:
+//
+//    * Thread A starts a method call, reads the value of the handle, but is interrupted
+//      before it can pass the handle over the FFI to Rust.
+//    * Thread B calls `destroy` and frees the underlying Rust struct.
+//    * Thread A resumes, passing the already-read handle value to Rust and triggering
+//      a use-after-free.
+//
+// One possible solution would be to use a `ReadWriteLock`, with each method call taking
+// a read lock (and thus allowed to run concurrently) and the special `destroy` method
+// taking a write lock (and thus blocking on live method calls). However, we aim not to
+// generate methods with any hidden blocking semantics, and a `destroy` method that might
+// block if called incorrectly seems to meet that bar.
+//
+// So, we achieve our goals by giving each instance an associated `AtomicLong` counter to track
+// the number of in-flight method calls, and an `AtomicBoolean` flag to indicate whether `destroy`
+// has been called. These are updated according to the following rules:
+//
+//    * The initial value of the counter is 1, indicating a live object with no in-flight calls.
+//      The initial value for the flag is false.
+//
+//    * At the start of each method call, we atomically check the counter.
+//      If it is 0 then the underlying Rust struct has already been destroyed and the call is aborted.
+//      If it is nonzero them we atomically increment it by 1 and proceed with the method call.
+//
+//    * At the end of each method call, we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+//    * When `destroy` is called, we atomically flip the flag from false to true.
+//      If the flag was already true we silently fail.
+//      Otherwise we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+// Astute readers may observe that this all sounds very similar to the way that Rust's `Arc<T>` works,
+// and indeed it is, with the addition of a flag to guard against multiple calls to `destroy`.
+//
+// The overall effect is that the underlying Rust struct is destroyed only when `destroy` has been
+// called *and* all in-flight method calls have completed, avoiding violating any of the expectations
+// of the underlying Rust code.
+//
+// This makes a cleaner a better alternative to _not_ calling `destroy()` as
+// and when the object is finished with, but the abstraction is not perfect: if the Rust object's `drop`
+// method is slow, and/or there are many objects to cleanup, and it's on a low end Android device, then the cleaner
+// thread may be starved, and the app will leak memory.
+//
+// In this case, `destroy`ing manually may be a better solution.
+//
+// The cleaner can live side by side with the manual calling of `destroy`. In the order of responsiveness, uniffi objects
+// with Rust peers are reclaimed:
+//
+// 1. By calling the `destroy` method of the object, which calls `rustObject.free()`. If that doesn't happen:
+// 2. When the object becomes unreachable, AND the Cleaner thread gets to call `rustObject.free()`. If the thread is starved then:
+// 3. The memory is reclaimed when the process terminates.
+//
+// [1] https://stackoverflow.com/questions/24376768/can-java-finalize-an-object-when-it-is-still-in-scope/24380219
+//
+
+
+/**
+ * So many at once, then one per interval: how fast a post may write. The
+ * app asks before each write, with the time of a monotonic clock; the rule
+ * is the crate's (W9 vectors `bucket`). A post's buzzes have their bucket in
+ * `SpiralPostTouches::allows_haptic`.
+ */
+public interface SpiralTokenBucketInterface {
+    
+    /**
+     * Take a token if there is one, at `at_s` seconds of the post's one
+     * monotonic clock (the one `SpiralPostTouches` are stamped with, which
+     * counts the time the phone sleeps; never the wall clock). None at a time
+     * that is negative or not a number, and a clock that went back earns
+     * nothing for coming forward again.
+     */
+    fun `take`(`atS`: kotlin.Double): kotlin.Boolean
+    
+    companion object
+}
+
+/**
+ * So many at once, then one per interval: how fast a post may write. The
+ * app asks before each write, with the time of a monotonic clock; the rule
+ * is the crate's (W9 vectors `bucket`). A post's buzzes have their bucket in
+ * `SpiralPostTouches::allows_haptic`.
+ */
+open class SpiralTokenBucket: Disposable, AutoCloseable, SpiralTokenBucketInterface
+{
+
+    @Suppress("UNUSED_PARAMETER")
+    /**
+     * @suppress
+     */
+    constructor(withHandle: UniffiWithHandle, handle: Long) {
+        this.handle = handle
+        this.cleanable = UniffiLib.CLEANER.register(this, UniffiCleanAction(handle))
+    }
+
+    /**
+     * @suppress
+     *
+     * This constructor can be used to instantiate a fake object. Only used for tests. Any
+     * attempt to actually use an object constructed this way will fail as there is no
+     * connected Rust object.
+     */
+    @Suppress("UNUSED_PARAMETER")
+    constructor(noHandle: NoHandle) {
+        this.handle = 0
+        this.cleanable = null
+    }
+    /**
+     * A full bucket of `capacity` that gains one token every
+     * `refill_interval_s` seconds. The apps take the preset
+     * (`spiral_post_write_bucket`); this is for anything else. Refused unless
+     * the interval is a positive, finite time.
+     */
+    constructor(`capacity`: kotlin.UInt, `refillIntervalS`: kotlin.Double) :
+        this(UniffiWithHandle, 
+    uniffiRustCallWithError(SpiralTokenBucketException) { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_constructor_spiraltokenbucket_new(
+    
+        
+        FfiConverterUInt.lower(`capacity`),
+        FfiConverterDouble.lower(`refillIntervalS`),_status)
+}
+    )
+
+    protected val handle: Long
+    protected val cleanable: UniffiCleaner.Cleanable?
+
+    private val wasDestroyed = AtomicBoolean(false)
+    private val callCounter = AtomicLong(1)
+
+    /**
+     * Whether the current object has been destroyed and its reference is gone in the Rust side.
+     */
+    val uniffiIsDestroyed: Boolean get() = wasDestroyed.get()
+
+    override fun destroy() {
+        // Only allow a single call to this method.
+        // TODO: maybe we should log a warning if called more than once?
+        if (this.wasDestroyed.compareAndSet(false, true)) {
+            // This decrement always matches the initial count of 1 given at creation time.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    @Synchronized
+    override fun close() {
+        this.destroy()
+    }
+
+    internal inline fun <R> callWithHandle(block: (handle: Long) -> R): R {
+        // Check and increment the call counter, to keep the object alive.
+        // This needs a compare-and-set retry loop in case of concurrent updates.
+        do {
+            val c = this.callCounter.get()
+            if (c == 0L) {
+                throw IllegalStateException("${this.javaClass.simpleName} object has already been destroyed")
+            }
+            if (c == Long.MAX_VALUE) {
+                throw IllegalStateException("${this.javaClass.simpleName} call counter would overflow")
+            }
+        } while (! this.callCounter.compareAndSet(c, c + 1L))
+        // Now we can safely do the method call without the handle being freed concurrently.
+        try {
+            return block(this.uniffiCloneHandle())
+        } finally {
+            // This decrement always matches the increment we performed above.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    // Use a static inner class instead of a closure so as not to accidentally
+    // capture `this` as part of the cleanable's action.
+    private class UniffiCleanAction(private val handle: Long) : Runnable {
+        override fun run() {
+            if (handle == 0.toLong()) {
+                // Fake object created with `NoHandle`, don't try to free.
+                return;
+            }
+            uniffiRustCall { status ->
+                UniffiLib.uniffi_matrix_sdk_ffi_fn_free_spiraltokenbucket(handle, status)
+            }
+        }
+    }
+
+    /**
+     * @suppress
+     */
+    fun uniffiCloneHandle(): Long {
+        if (handle == 0.toLong()) {
+            throw InternalException("uniffiCloneHandle() called on NoHandle object");
+        }
+        return uniffiRustCall() { status ->
+            UniffiLib.uniffi_matrix_sdk_ffi_fn_clone_spiraltokenbucket(handle, status)
+        }
+    }
+
+    
+    /**
+     * Take a token if there is one, at `at_s` seconds of the post's one
+     * monotonic clock (the one `SpiralPostTouches` are stamped with, which
+     * counts the time the phone sleeps; never the wall clock). None at a time
+     * that is negative or not a number, and a clock that went back earns
+     * nothing for coming forward again.
+     */override fun `take`(`atS`: kotlin.Double): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiraltokenbucket_take(
+        it,
+        
+        FfiConverterDouble.lower(`atS`),_status)
+}
+    }
+    )
+    }
+    
+
+    
+
+    
+
+
+    
+    
+    /**
+     * @suppress
+     */
+    companion object
+    
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralTokenBucket: FfiConverter<SpiralTokenBucket, Long> {
+    override fun lower(value: SpiralTokenBucket): Long {
+        return value.uniffiCloneHandle()
+    }
+
+    override fun lift(value: Long): SpiralTokenBucket {
+        return SpiralTokenBucket(UniffiWithHandle, value)
+    }
+
+    override fun read(buf: ByteBuffer): SpiralTokenBucket {
+        return lift(buf.getLong())
+    }
+
+    override fun allocationSize(value: SpiralTokenBucket) = 8UL
+
+    override fun write(value: SpiralTokenBucket, buf: ByteBuffer) {
+        buf.putLong(lower(value))
+    }
+}
+
+
+// This template implements a class for working with a Rust struct via a handle
+// to the live Rust struct on the other side of the FFI.
+//
+// There's some subtlety here, because we have to be careful not to operate on a Rust
+// struct after it has been dropped, and because we must expose a public API for freeing
+// theq Kotlin wrapper object in lieu of reliable finalizers. The core requirements are:
+//
+//   * Each instance holds an opaque handle to the underlying Rust struct.
+//     Method calls need to read this handle from the object's state and pass it in to
+//     the Rust FFI.
+//
+//   * When an instance is no longer needed, its handle should be passed to a
+//     special destructor function provided by the Rust FFI, which will drop the
+//     underlying Rust struct.
+//
+//   * Given an instance, calling code is expected to call the special
+//     `destroy` method in order to free it after use, either by calling it explicitly
+//     or by using a higher-level helper like the `use` method. Failing to do so risks
+//     leaking the underlying Rust struct.
+//
+//   * We can't assume that calling code will do the right thing, and must be prepared
+//     to handle Kotlin method calls executing concurrently with or even after a call to
+//     `destroy`, and to handle multiple (possibly concurrent!) calls to `destroy`.
+//
+//   * We must never allow Rust code to operate on the underlying Rust struct after
+//     the destructor has been called, and must never call the destructor more than once.
+//     Doing so may trigger memory unsafety.
+//
+//   * To mitigate many of the risks of leaking memory and use-after-free unsafety, a `Cleaner`
+//     is implemented to call the destructor when the Kotlin object becomes unreachable.
+//     This is done in a background thread. This is not a panacea, and client code should be aware that
+//      1. the thread may starve if some there are objects that have poorly performing
+//     `drop` methods or do significant work in their `drop` methods.
+//      2. the thread is shared across the whole library. This can be tuned by using `android_cleaner = true`,
+//         or `android = true` in the [`kotlin` section of the `uniffi.toml` file](https://mozilla.github.io/uniffi-rs/kotlin/configuration.html).
+//
+// If we try to implement this with mutual exclusion on access to the handle, there is the
+// possibility of a race between a method call and a concurrent call to `destroy`:
+//
+//    * Thread A starts a method call, reads the value of the handle, but is interrupted
+//      before it can pass the handle over the FFI to Rust.
+//    * Thread B calls `destroy` and frees the underlying Rust struct.
+//    * Thread A resumes, passing the already-read handle value to Rust and triggering
+//      a use-after-free.
+//
+// One possible solution would be to use a `ReadWriteLock`, with each method call taking
+// a read lock (and thus allowed to run concurrently) and the special `destroy` method
+// taking a write lock (and thus blocking on live method calls). However, we aim not to
+// generate methods with any hidden blocking semantics, and a `destroy` method that might
+// block if called incorrectly seems to meet that bar.
+//
+// So, we achieve our goals by giving each instance an associated `AtomicLong` counter to track
+// the number of in-flight method calls, and an `AtomicBoolean` flag to indicate whether `destroy`
+// has been called. These are updated according to the following rules:
+//
+//    * The initial value of the counter is 1, indicating a live object with no in-flight calls.
+//      The initial value for the flag is false.
+//
+//    * At the start of each method call, we atomically check the counter.
+//      If it is 0 then the underlying Rust struct has already been destroyed and the call is aborted.
+//      If it is nonzero them we atomically increment it by 1 and proceed with the method call.
+//
+//    * At the end of each method call, we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+//    * When `destroy` is called, we atomically flip the flag from false to true.
+//      If the flag was already true we silently fail.
+//      Otherwise we atomically decrement and check the counter.
+//      If it has reached zero then we destroy the underlying Rust struct.
+//
+// Astute readers may observe that this all sounds very similar to the way that Rust's `Arc<T>` works,
+// and indeed it is, with the addition of a flag to guard against multiple calls to `destroy`.
+//
+// The overall effect is that the underlying Rust struct is destroyed only when `destroy` has been
+// called *and* all in-flight method calls have completed, avoiding violating any of the expectations
+// of the underlying Rust code.
+//
+// This makes a cleaner a better alternative to _not_ calling `destroy()` as
+// and when the object is finished with, but the abstraction is not perfect: if the Rust object's `drop`
+// method is slow, and/or there are many objects to cleanup, and it's on a low end Android device, then the cleaner
+// thread may be starved, and the app will leak memory.
+//
+// In this case, `destroy`ing manually may be a better solution.
+//
+// The cleaner can live side by side with the manual calling of `destroy`. In the order of responsiveness, uniffi objects
+// with Rust peers are reclaimed:
+//
+// 1. By calling the `destroy` method of the object, which calls `rustObject.free()`. If that doesn't happen:
+// 2. When the object becomes unreachable, AND the Cleaner thread gets to call `rustObject.free()`. If the thread is starved then:
+// 3. The memory is reclaimed when the process terminates.
+//
+// [1] https://stackoverflow.com/questions/24376768/can-java-finalize-an-object-when-it-is-still-in-scope/24380219
+//
+
+
+/**
+ * One event of the loaded timeline, read once for the tools rules.
+ *
+ * Make one per event with [`spiral_tools_timeline_event`] when the event
+ * enters the window (or changes: an edit, a redaction), keep it by event,
+ * and pass the window's in timeline order to [`spiral_tools_banner`],
+ * [`spiral_tools_seed_rejoins`] and [`spiral_tools_newest_server_time`].
+ * A membership item without its original JSON (the timeline redacted it
+ * live) is made with `Room::spiral_tools_redacted_membership` instead, or
+ * with [`spiral_tools_redacted_membership_event`] given the member state.
+ * It is read for one account: make it again for another.
+ */
+public interface SpiralToolsTimelineEventInterface {
+    
+    /**
+     * Whether the tools rules read anything of it: an agent's tools or a
+     * membership. The others still count for
+     * [`spiral_tools_newest_server_time`].
+     */
+    fun `isRead`(): kotlin.Boolean
+    
+    /**
+     * The server's time of the event (ms), if it says one.
+     */
+    fun `originServerTs`(): kotlin.Long?
+    
+    companion object
+}
+
+/**
+ * One event of the loaded timeline, read once for the tools rules.
+ *
+ * Make one per event with [`spiral_tools_timeline_event`] when the event
+ * enters the window (or changes: an edit, a redaction), keep it by event,
+ * and pass the window's in timeline order to [`spiral_tools_banner`],
+ * [`spiral_tools_seed_rejoins`] and [`spiral_tools_newest_server_time`].
+ * A membership item without its original JSON (the timeline redacted it
+ * live) is made with `Room::spiral_tools_redacted_membership` instead, or
+ * with [`spiral_tools_redacted_membership_event`] given the member state.
+ * It is read for one account: make it again for another.
+ */
+open class SpiralToolsTimelineEvent: Disposable, AutoCloseable, SpiralToolsTimelineEventInterface
+{
+
+    @Suppress("UNUSED_PARAMETER")
+    /**
+     * @suppress
+     */
+    constructor(withHandle: UniffiWithHandle, handle: Long) {
+        this.handle = handle
+        this.cleanable = UniffiLib.CLEANER.register(this, UniffiCleanAction(handle))
+    }
+
+    /**
+     * @suppress
+     *
+     * This constructor can be used to instantiate a fake object. Only used for tests. Any
+     * attempt to actually use an object constructed this way will fail as there is no
+     * connected Rust object.
+     */
+    @Suppress("UNUSED_PARAMETER")
+    constructor(noHandle: NoHandle) {
+        this.handle = 0
+        this.cleanable = null
+    }
+
+    protected val handle: Long
+    protected val cleanable: UniffiCleaner.Cleanable?
+
+    private val wasDestroyed = AtomicBoolean(false)
+    private val callCounter = AtomicLong(1)
+
+    /**
+     * Whether the current object has been destroyed and its reference is gone in the Rust side.
+     */
+    val uniffiIsDestroyed: Boolean get() = wasDestroyed.get()
+
+    override fun destroy() {
+        // Only allow a single call to this method.
+        // TODO: maybe we should log a warning if called more than once?
+        if (this.wasDestroyed.compareAndSet(false, true)) {
+            // This decrement always matches the initial count of 1 given at creation time.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    @Synchronized
+    override fun close() {
+        this.destroy()
+    }
+
+    internal inline fun <R> callWithHandle(block: (handle: Long) -> R): R {
+        // Check and increment the call counter, to keep the object alive.
+        // This needs a compare-and-set retry loop in case of concurrent updates.
+        do {
+            val c = this.callCounter.get()
+            if (c == 0L) {
+                throw IllegalStateException("${this.javaClass.simpleName} object has already been destroyed")
+            }
+            if (c == Long.MAX_VALUE) {
+                throw IllegalStateException("${this.javaClass.simpleName} call counter would overflow")
+            }
+        } while (! this.callCounter.compareAndSet(c, c + 1L))
+        // Now we can safely do the method call without the handle being freed concurrently.
+        try {
+            return block(this.uniffiCloneHandle())
+        } finally {
+            // This decrement always matches the increment we performed above.
+            if (this.callCounter.decrementAndGet() == 0L) {
+                cleanable?.clean()
+            }
+        }
+    }
+
+    // Use a static inner class instead of a closure so as not to accidentally
+    // capture `this` as part of the cleanable's action.
+    private class UniffiCleanAction(private val handle: Long) : Runnable {
+        override fun run() {
+            if (handle == 0.toLong()) {
+                // Fake object created with `NoHandle`, don't try to free.
+                return;
+            }
+            uniffiRustCall { status ->
+                UniffiLib.uniffi_matrix_sdk_ffi_fn_free_spiraltoolstimelineevent(handle, status)
+            }
+        }
+    }
+
+    /**
+     * @suppress
+     */
+    fun uniffiCloneHandle(): Long {
+        if (handle == 0.toLong()) {
+            throw InternalException("uniffiCloneHandle() called on NoHandle object");
+        }
+        return uniffiRustCall() { status ->
+            UniffiLib.uniffi_matrix_sdk_ffi_fn_clone_spiraltoolstimelineevent(handle, status)
+        }
+    }
+
+    
+    /**
+     * Whether the tools rules read anything of it: an agent's tools or a
+     * membership. The others still count for
+     * [`spiral_tools_newest_server_time`].
+     */override fun `isRead`(): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiraltoolstimelineevent_is_read(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
+
+    
+    /**
+     * The server's time of the event (ms), if it says one.
+     */override fun `originServerTs`(): kotlin.Long? {
+            return FfiConverterOptionalLong.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_spiraltoolstimelineevent_origin_server_ts(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
+
+    
+
+    
+
+
+    
+    
+    /**
+     * @suppress
+     */
+    companion object
+    
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolsTimelineEvent: FfiConverter<SpiralToolsTimelineEvent, Long> {
+    override fun lower(value: SpiralToolsTimelineEvent): Long {
+        return value.uniffiCloneHandle()
+    }
+
+    override fun lift(value: Long): SpiralToolsTimelineEvent {
+        return SpiralToolsTimelineEvent(UniffiWithHandle, value)
+    }
+
+    override fun read(buf: ByteBuffer): SpiralToolsTimelineEvent {
+        return lift(buf.getLong())
+    }
+
+    override fun allocationSize(value: SpiralToolsTimelineEvent) = 8UL
+
+    override fun write(value: SpiralToolsTimelineEvent, buf: ByteBuffer) {
         buf.putLong(lower(value))
     }
 }
@@ -48436,6 +55743,800 @@ public object FfiConverterTypeSpaceRoom: FfiConverterRustBuffer<SpaceRoom> {
 
 
 /**
+ * An action, by its event and its sender.
+ */
+data class SpiralActionRef (
+    var `eventId`: kotlin.String
+    , 
+    var `sender`: kotlin.String
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralActionRef: FfiConverterRustBuffer<SpiralActionRef> {
+    override fun read(buf: ByteBuffer): SpiralActionRef {
+        return SpiralActionRef(
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralActionRef) = (
+            FfiConverterString.allocationSize(value.`eventId`) +
+            FfiConverterString.allocationSize(value.`sender`)
+    )
+
+    override fun write(value: SpiralActionRef, buf: ByteBuffer) {
+            FfiConverterString.write(value.`eventId`, buf)
+            FfiConverterString.write(value.`sender`, buf)
+    }
+}
+
+
+
+/**
+ * What the push of an action shows (W9 § 4.9): the app writes
+ * `<kind> · <line>`, the kind alone without a line, the line alone for a
+ * mention.
+ */
+data class SpiralAppActionNotification (
+    var `kind`: SpiralNotifyKind
+    , 
+    /**
+     * The summary's line in the receiver's language; none if blank.
+     */
+    var `line`: kotlin.String?
+    , 
+    /**
+     * The post a tap opens.
+     */
+    var `postEventId`: kotlin.String
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAppActionNotification: FfiConverterRustBuffer<SpiralAppActionNotification> {
+    override fun read(buf: ByteBuffer): SpiralAppActionNotification {
+        return SpiralAppActionNotification(
+            FfiConverterTypeSpiralNotifyKind.read(buf),
+            FfiConverterOptionalString.read(buf),
+            FfiConverterString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralAppActionNotification) = (
+            FfiConverterTypeSpiralNotifyKind.allocationSize(value.`kind`) +
+            FfiConverterOptionalString.allocationSize(value.`line`) +
+            FfiConverterString.allocationSize(value.`postEventId`)
+    )
+
+    override fun write(value: SpiralAppActionNotification, buf: ByteBuffer) {
+            FfiConverterTypeSpiralNotifyKind.write(value.`kind`, buf)
+            FfiConverterOptionalString.write(value.`line`, buf)
+            FfiConverterString.write(value.`postEventId`, buf)
+    }
+}
+
+
+
+/**
+ * A post as one client folds it.
+ */
+data class SpiralAppPostSnapshot (
+    /**
+     * The state, compact JSON.
+     */
+    var `stateJson`: kotlin.String
+    , 
+    /**
+     * The highest `seq` known, 0 if none.
+     */
+    var `highestSeq`: kotlin.UInt
+    , 
+    /**
+     * The first 64 numbers missing below the highest that no redaction
+     * explains; empty when nothing is missing. Not empty: read the relations
+     * again.
+     */
+    var `missingSeqs`: List<kotlin.UInt>
+    , 
+    /**
+     * Nothing is missing, cut or over the budget: the state may be shown and
+     * written on as it is. Otherwise it is partial, and still vouched for.
+     */
+    var `isReady`: kotlin.Boolean
+    , 
+    /**
+     * How many actions are kept: at most 2,000.
+     */
+    var `knownCount`: kotlin.UInt
+    , 
+    /**
+     * How many redacted actions are counted: at most 2,000. A redaction still
+     * typed `com.spiral.app.action` names no post, so it counts for every
+     * post of the room; a redacted `m.room.encrypted` counts once it is
+     * known as one of this post's actions. For showing and logging only:
+     * what they explain is already in `missing_seqs`.
+     */
+    var `redactedCount`: kotlin.UInt
+    , 
+    /**
+     * The post has more actions than are kept.
+     */
+    var `isTruncated`: kotlin.Boolean
+    , 
+    /**
+     * A redaction made room for an action that was not kept: read the
+     * relations again.
+     */
+    var `wantsReading`: kotlin.Boolean
+    , 
+    /**
+     * The fold stopped at the budget.
+     */
+    var `isOverBudget`: kotlin.Boolean
+    , 
+    /**
+     * Actions whose operation could not be read, by event ID, in room order.
+     */
+    var `skipped`: List<kotlin.String>
+    , 
+    /**
+     * Actions that wrote into somebody else's namespace, by event ID.
+     */
+    var `refused`: List<kotlin.String>
+    , 
+    /**
+     * People pinged who have done nothing in the post since.
+     */
+    var `awaitingReply`: List<kotlin.String>
+    , 
+    /**
+     * The newest `origin_server_ts` known, 0 if none.
+     */
+    var `newestTs`: kotlin.ULong
+    , 
+    /**
+     * The newest action's summary; none if that one has none.
+     */
+    var `summary`: SpiralAppPostSummary?
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAppPostSnapshot: FfiConverterRustBuffer<SpiralAppPostSnapshot> {
+    override fun read(buf: ByteBuffer): SpiralAppPostSnapshot {
+        return SpiralAppPostSnapshot(
+            FfiConverterString.read(buf),
+            FfiConverterUInt.read(buf),
+            FfiConverterSequenceUInt.read(buf),
+            FfiConverterBoolean.read(buf),
+            FfiConverterUInt.read(buf),
+            FfiConverterUInt.read(buf),
+            FfiConverterBoolean.read(buf),
+            FfiConverterBoolean.read(buf),
+            FfiConverterBoolean.read(buf),
+            FfiConverterSequenceString.read(buf),
+            FfiConverterSequenceString.read(buf),
+            FfiConverterSequenceString.read(buf),
+            FfiConverterULong.read(buf),
+            FfiConverterOptionalTypeSpiralAppPostSummary.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralAppPostSnapshot) = (
+            FfiConverterString.allocationSize(value.`stateJson`) +
+            FfiConverterUInt.allocationSize(value.`highestSeq`) +
+            FfiConverterSequenceUInt.allocationSize(value.`missingSeqs`) +
+            FfiConverterBoolean.allocationSize(value.`isReady`) +
+            FfiConverterUInt.allocationSize(value.`knownCount`) +
+            FfiConverterUInt.allocationSize(value.`redactedCount`) +
+            FfiConverterBoolean.allocationSize(value.`isTruncated`) +
+            FfiConverterBoolean.allocationSize(value.`wantsReading`) +
+            FfiConverterBoolean.allocationSize(value.`isOverBudget`) +
+            FfiConverterSequenceString.allocationSize(value.`skipped`) +
+            FfiConverterSequenceString.allocationSize(value.`refused`) +
+            FfiConverterSequenceString.allocationSize(value.`awaitingReply`) +
+            FfiConverterULong.allocationSize(value.`newestTs`) +
+            FfiConverterOptionalTypeSpiralAppPostSummary.allocationSize(value.`summary`)
+    )
+
+    override fun write(value: SpiralAppPostSnapshot, buf: ByteBuffer) {
+            FfiConverterString.write(value.`stateJson`, buf)
+            FfiConverterUInt.write(value.`highestSeq`, buf)
+            FfiConverterSequenceUInt.write(value.`missingSeqs`, buf)
+            FfiConverterBoolean.write(value.`isReady`, buf)
+            FfiConverterUInt.write(value.`knownCount`, buf)
+            FfiConverterUInt.write(value.`redactedCount`, buf)
+            FfiConverterBoolean.write(value.`isTruncated`, buf)
+            FfiConverterBoolean.write(value.`wantsReading`, buf)
+            FfiConverterBoolean.write(value.`isOverBudget`, buf)
+            FfiConverterSequenceString.write(value.`skipped`, buf)
+            FfiConverterSequenceString.write(value.`refused`, buf)
+            FfiConverterSequenceString.write(value.`awaitingReply`, buf)
+            FfiConverterULong.write(value.`newestTs`, buf)
+            FfiConverterOptionalTypeSpiralAppPostSummary.write(value.`summary`, buf)
+    }
+}
+
+
+
+/**
+ * The newest action's summary, as a card shows it.
+ */
+data class SpiralAppPostSummary (
+    /**
+     * The line for the reader's language, cleaned and cut.
+     */
+    var `line`: kotlin.String?
+    , 
+    /**
+     * Counted down to natively, in milliseconds of Unix time.
+     */
+    var `countdownToMs`: kotlin.Long?
+    , 
+    /**
+     * `none`, `badge` or `ping`, as the app suggests it.
+     */
+    var `notify`: kotlin.String?
+    , 
+    /**
+     * Whom the app suggests to notify.
+     */
+    var `notifyUsers`: List<kotlin.String>
+    , 
+    /**
+     * `turn`, `challenge`, `record`, `result` or `mention`.
+     */
+    var `notifyKind`: kotlin.String?
+    , 
+    /**
+     * Who wrote the action the summary is of.
+     */
+    var `writer`: kotlin.String
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAppPostSummary: FfiConverterRustBuffer<SpiralAppPostSummary> {
+    override fun read(buf: ByteBuffer): SpiralAppPostSummary {
+        return SpiralAppPostSummary(
+            FfiConverterOptionalString.read(buf),
+            FfiConverterOptionalLong.read(buf),
+            FfiConverterOptionalString.read(buf),
+            FfiConverterSequenceString.read(buf),
+            FfiConverterOptionalString.read(buf),
+            FfiConverterString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralAppPostSummary) = (
+            FfiConverterOptionalString.allocationSize(value.`line`) +
+            FfiConverterOptionalLong.allocationSize(value.`countdownToMs`) +
+            FfiConverterOptionalString.allocationSize(value.`notify`) +
+            FfiConverterSequenceString.allocationSize(value.`notifyUsers`) +
+            FfiConverterOptionalString.allocationSize(value.`notifyKind`) +
+            FfiConverterString.allocationSize(value.`writer`)
+    )
+
+    override fun write(value: SpiralAppPostSummary, buf: ByteBuffer) {
+            FfiConverterOptionalString.write(value.`line`, buf)
+            FfiConverterOptionalLong.write(value.`countdownToMs`, buf)
+            FfiConverterOptionalString.write(value.`notify`, buf)
+            FfiConverterSequenceString.write(value.`notifyUsers`, buf)
+            FfiConverterOptionalString.write(value.`notifyKind`, buf)
+            FfiConverterString.write(value.`writer`, buf)
+    }
+}
+
+
+
+/**
+ * The chat's call translation (`NativeCallTranslationTool`).
+ */
+data class SpiralCallTranslationTool (
+    var `isEnabled`: kotlin.Boolean
+    , 
+    var `language`: kotlin.String
+    , 
+    var `translatesIfNobodyDoes`: kotlin.Boolean
+    , 
+    var `toolId`: kotlin.String?
+    , 
+    var `agentId`: kotlin.String?
+    , 
+    /**
+     * Whether the screen may change the armed tool: not one set for some
+     * speakers only, which only turns off. Ignored in what is wanted.
+     */
+    var `isEditable`: kotlin.Boolean
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralCallTranslationTool: FfiConverterRustBuffer<SpiralCallTranslationTool> {
+    override fun read(buf: ByteBuffer): SpiralCallTranslationTool {
+        return SpiralCallTranslationTool(
+            FfiConverterBoolean.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterBoolean.read(buf),
+            FfiConverterOptionalString.read(buf),
+            FfiConverterOptionalString.read(buf),
+            FfiConverterBoolean.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralCallTranslationTool) = (
+            FfiConverterBoolean.allocationSize(value.`isEnabled`) +
+            FfiConverterString.allocationSize(value.`language`) +
+            FfiConverterBoolean.allocationSize(value.`translatesIfNobodyDoes`) +
+            FfiConverterOptionalString.allocationSize(value.`toolId`) +
+            FfiConverterOptionalString.allocationSize(value.`agentId`) +
+            FfiConverterBoolean.allocationSize(value.`isEditable`)
+    )
+
+    override fun write(value: SpiralCallTranslationTool, buf: ByteBuffer) {
+            FfiConverterBoolean.write(value.`isEnabled`, buf)
+            FfiConverterString.write(value.`language`, buf)
+            FfiConverterBoolean.write(value.`translatesIfNobodyDoes`, buf)
+            FfiConverterOptionalString.write(value.`toolId`, buf)
+            FfiConverterOptionalString.write(value.`agentId`, buf)
+            FfiConverterBoolean.write(value.`isEditable`, buf)
+    }
+}
+
+
+
+/**
+ * A template this build runs, in the reader's language.
+ */
+data class SpiralCatalogItem (
+    /**
+     * What a catalogue link names; its post's `app_id` is `tpl-` and this.
+     */
+    var `id`: kotlin.String
+    , 
+    /**
+     * The title to show, and to publish its post under.
+     */
+    var `title`: kotlin.String
+    , 
+    /**
+     * The description to show.
+     */
+    var `description`: kotlin.String
+    , 
+    /**
+     * What the agent asks first, for a template that is only a shape until
+     * it is filled: never sent as it is, it opens with the agent. `None`
+     * for a template that can be sent.
+     */
+    var `ask`: kotlin.String?
+    , 
+    /**
+     * Its aspect as written: `spiral_post_display_aspect` sizes it.
+     */
+    var `aspect`: kotlin.String
+    , 
+    /**
+     * The runtime it needs (`1` when it names none).
+     */
+    var `runtime`: kotlin.String
+    , 
+    /**
+     * The path, under the catalogue's base, of its source: what a thread
+     * with the agent starts from.
+     */
+    var `source`: kotlin.String
+    , 
+    /**
+     * The path of the module to pack, publish and run: the compiled one
+     * when the catalogue has it, else the source.
+     */
+    var `module`: kotlin.String
+    , 
+    /**
+     * The SHA-256 the module must have, when the catalogue gives one
+     * (`spiral_catalog_digest_matches`); a module that doesn't is missing.
+     */
+    var `moduleSha256`: kotlin.String?
+    , 
+    /**
+     * The path of its manifest: the text to pack as it is.
+     */
+    var `manifest`: kotlin.String
+    , 
+    /**
+     * The still its card shows, `None` when it has none.
+     */
+    var `still`: SpiralCatalogStill?
+    , 
+    /**
+     * Its page's facts, at most three: who it is for, then how it plays.
+     * Each app phrases them and picks their icons.
+     */
+    var `facts`: List<SpiralCatalogFact>
+    , 
+    /**
+     * Whether its card wears the «New» badge.
+     */
+    var `isNew`: kotlin.Boolean
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralCatalogItem: FfiConverterRustBuffer<SpiralCatalogItem> {
+    override fun read(buf: ByteBuffer): SpiralCatalogItem {
+        return SpiralCatalogItem(
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterOptionalString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterOptionalString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterOptionalTypeSpiralCatalogStill.read(buf),
+            FfiConverterSequenceTypeSpiralCatalogFact.read(buf),
+            FfiConverterBoolean.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralCatalogItem) = (
+            FfiConverterString.allocationSize(value.`id`) +
+            FfiConverterString.allocationSize(value.`title`) +
+            FfiConverterString.allocationSize(value.`description`) +
+            FfiConverterOptionalString.allocationSize(value.`ask`) +
+            FfiConverterString.allocationSize(value.`aspect`) +
+            FfiConverterString.allocationSize(value.`runtime`) +
+            FfiConverterString.allocationSize(value.`source`) +
+            FfiConverterString.allocationSize(value.`module`) +
+            FfiConverterOptionalString.allocationSize(value.`moduleSha256`) +
+            FfiConverterString.allocationSize(value.`manifest`) +
+            FfiConverterOptionalTypeSpiralCatalogStill.allocationSize(value.`still`) +
+            FfiConverterSequenceTypeSpiralCatalogFact.allocationSize(value.`facts`) +
+            FfiConverterBoolean.allocationSize(value.`isNew`)
+    )
+
+    override fun write(value: SpiralCatalogItem, buf: ByteBuffer) {
+            FfiConverterString.write(value.`id`, buf)
+            FfiConverterString.write(value.`title`, buf)
+            FfiConverterString.write(value.`description`, buf)
+            FfiConverterOptionalString.write(value.`ask`, buf)
+            FfiConverterString.write(value.`aspect`, buf)
+            FfiConverterString.write(value.`runtime`, buf)
+            FfiConverterString.write(value.`source`, buf)
+            FfiConverterString.write(value.`module`, buf)
+            FfiConverterOptionalString.write(value.`moduleSha256`, buf)
+            FfiConverterString.write(value.`manifest`, buf)
+            FfiConverterOptionalTypeSpiralCatalogStill.write(value.`still`, buf)
+            FfiConverterSequenceTypeSpiralCatalogFact.write(value.`facts`, buf)
+            FfiConverterBoolean.write(value.`isNew`, buf)
+    }
+}
+
+
+
+/**
+ * A language a translation may take; `code` is sent back byte for byte.
+ */
+data class SpiralCatalogLanguage (
+    var `code`: kotlin.String
+    , 
+    var `displayName`: kotlin.String
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralCatalogLanguage: FfiConverterRustBuffer<SpiralCatalogLanguage> {
+    override fun read(buf: ByteBuffer): SpiralCatalogLanguage {
+        return SpiralCatalogLanguage(
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralCatalogLanguage) = (
+            FfiConverterString.allocationSize(value.`code`) +
+            FfiConverterString.allocationSize(value.`displayName`)
+    )
+
+    override fun write(value: SpiralCatalogLanguage, buf: ByteBuffer) {
+            FfiConverterString.write(value.`code`, buf)
+            FfiConverterString.write(value.`displayName`, buf)
+    }
+}
+
+
+
+/**
+ * A shelf: its title in the reader's language and what this build runs of
+ * it, never nothing.
+ */
+data class SpiralCatalogSection (
+    /**
+     * Its id, for a chip.
+     */
+    var `id`: kotlin.String
+    , 
+    /**
+     * Its title.
+     */
+    var `title`: kotlin.String
+    , 
+    /**
+     * Its templates, in order.
+     */
+    var `items`: List<SpiralCatalogItem>
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralCatalogSection: FfiConverterRustBuffer<SpiralCatalogSection> {
+    override fun read(buf: ByteBuffer): SpiralCatalogSection {
+        return SpiralCatalogSection(
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterSequenceTypeSpiralCatalogItem.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralCatalogSection) = (
+            FfiConverterString.allocationSize(value.`id`) +
+            FfiConverterString.allocationSize(value.`title`) +
+            FfiConverterSequenceTypeSpiralCatalogItem.allocationSize(value.`items`)
+    )
+
+    override fun write(value: SpiralCatalogSection, buf: ByteBuffer) {
+            FfiConverterString.write(value.`id`, buf)
+            FfiConverterString.write(value.`title`, buf)
+            FfiConverterSequenceTypeSpiralCatalogItem.write(value.`items`, buf)
+    }
+}
+
+
+
+/**
+ * A card's still: uk, ru or English, the reader's when it is one of them.
+ */
+data class SpiralCatalogStill (
+    /**
+     * Its path under the catalogue's base.
+     */
+    var `path`: kotlin.String
+    , 
+    /**
+     * The SHA-256 it must have, when the catalogue gives one
+     * (`spiral_catalog_digest_matches`); a still that doesn't is missing.
+     */
+    var `sha256`: kotlin.String?
+    , 
+    /**
+     * The language it is drawn in.
+     */
+    var `language`: kotlin.String
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralCatalogStill: FfiConverterRustBuffer<SpiralCatalogStill> {
+    override fun read(buf: ByteBuffer): SpiralCatalogStill {
+        return SpiralCatalogStill(
+            FfiConverterString.read(buf),
+            FfiConverterOptionalString.read(buf),
+            FfiConverterString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralCatalogStill) = (
+            FfiConverterString.allocationSize(value.`path`) +
+            FfiConverterOptionalString.allocationSize(value.`sha256`) +
+            FfiConverterString.allocationSize(value.`language`)
+    )
+
+    override fun write(value: SpiralCatalogStill, buf: ByteBuffer) {
+            FfiConverterString.write(value.`path`, buf)
+            FfiConverterOptionalString.write(value.`sha256`, buf)
+            FfiConverterString.write(value.`language`, buf)
+    }
+}
+
+
+
+/**
+ * What merges of a comment.
+ */
+data class SpiralCommentValues (
+    /**
+     * Its id.
+     */
+    var `id`: kotlin.String
+    , 
+    /**
+     * Anyone sees it, so it counts on the post.
+     */
+    var `isVisible`: kotlin.Boolean
+    , 
+    /**
+     * The comment it replies to.
+     */
+    var `replyTo`: kotlin.String?
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralCommentValues: FfiConverterRustBuffer<SpiralCommentValues> {
+    override fun read(buf: ByteBuffer): SpiralCommentValues {
+        return SpiralCommentValues(
+            FfiConverterString.read(buf),
+            FfiConverterBoolean.read(buf),
+            FfiConverterOptionalString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralCommentValues) = (
+            FfiConverterString.allocationSize(value.`id`) +
+            FfiConverterBoolean.allocationSize(value.`isVisible`) +
+            FfiConverterOptionalString.allocationSize(value.`replyTo`)
+    )
+
+    override fun write(value: SpiralCommentValues, buf: ByteBuffer) {
+            FfiConverterString.write(value.`id`, buf)
+            FfiConverterBoolean.write(value.`isVisible`, buf)
+            FfiConverterOptionalString.write(value.`replyTo`, buf)
+    }
+}
+
+
+
+/**
+ * A post's numbers.
+ */
+data class SpiralCounts (
+    /**
+     * Likes.
+     */
+    var `likes`: kotlin.Long
+    , 
+    /**
+     * Comments.
+     */
+    var `comments`: kotlin.Long
+    , 
+    /**
+     * Shares.
+     */
+    var `shares`: kotlin.Long
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralCounts: FfiConverterRustBuffer<SpiralCounts> {
+    override fun read(buf: ByteBuffer): SpiralCounts {
+        return SpiralCounts(
+            FfiConverterLong.read(buf),
+            FfiConverterLong.read(buf),
+            FfiConverterLong.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralCounts) = (
+            FfiConverterLong.allocationSize(value.`likes`) +
+            FfiConverterLong.allocationSize(value.`comments`) +
+            FfiConverterLong.allocationSize(value.`shares`)
+    )
+
+    override fun write(value: SpiralCounts, buf: ByteBuffer) {
+            FfiConverterLong.write(value.`likes`, buf)
+            FfiConverterLong.write(value.`comments`, buf)
+            FfiConverterLong.write(value.`shares`, buf)
+    }
+}
+
+
+
+/**
  * An event plus every event related to it, as raw (decrypted) JSON.
  */
 data class SpiralEventWithRelations (
@@ -48478,6 +56579,378 @@ public object FfiConverterTypeSpiralEventWithRelations: FfiConverterRustBuffer<S
     override fun write(value: SpiralEventWithRelations, buf: ByteBuffer) {
             FfiConverterString.write(value.`eventJson`, buf)
             FfiConverterSequenceString.write(value.`relationsJson`, buf)
+    }
+}
+
+
+
+/**
+ * A list's ids and where it goes on.
+ */
+data class SpiralFeedListValues (
+    /**
+     * The ids, in order.
+     */
+    var `ids`: List<kotlin.String>
+    , 
+    /**
+     * Where the next page starts; `None` at the end.
+     */
+    var `nextCursor`: kotlin.String?
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralFeedListValues: FfiConverterRustBuffer<SpiralFeedListValues> {
+    override fun read(buf: ByteBuffer): SpiralFeedListValues {
+        return SpiralFeedListValues(
+            FfiConverterSequenceString.read(buf),
+            FfiConverterOptionalString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralFeedListValues) = (
+            FfiConverterSequenceString.allocationSize(value.`ids`) +
+            FfiConverterOptionalString.allocationSize(value.`nextCursor`)
+    )
+
+    override fun write(value: SpiralFeedListValues, buf: ByteBuffer) {
+            FfiConverterSequenceString.write(value.`ids`, buf)
+            FfiConverterOptionalString.write(value.`nextCursor`, buf)
+    }
+}
+
+
+
+/**
+ * A list as it was read.
+ */
+data class SpiralFeedListView (
+    /**
+     * The ids, in order.
+     */
+    var `ids`: List<kotlin.String>
+    , 
+    /**
+     * Where the next page starts; `None` at the end.
+     */
+    var `nextCursor`: kotlin.String?
+    , 
+    /**
+     * It is read again when it shows.
+     */
+    var `isStale`: kotlin.Boolean
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralFeedListView: FfiConverterRustBuffer<SpiralFeedListView> {
+    override fun read(buf: ByteBuffer): SpiralFeedListView {
+        return SpiralFeedListView(
+            FfiConverterSequenceString.read(buf),
+            FfiConverterOptionalString.read(buf),
+            FfiConverterBoolean.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralFeedListView) = (
+            FfiConverterSequenceString.allocationSize(value.`ids`) +
+            FfiConverterOptionalString.allocationSize(value.`nextCursor`) +
+            FfiConverterBoolean.allocationSize(value.`isStale`)
+    )
+
+    override fun write(value: SpiralFeedListView, buf: ByteBuffer) {
+            FfiConverterSequenceString.write(value.`ids`, buf)
+            FfiConverterOptionalString.write(value.`nextCursor`, buf)
+            FfiConverterBoolean.write(value.`isStale`, buf)
+    }
+}
+
+
+
+/**
+ * The room's latest event, read once, with the room list's tools line for
+ * that same event ([`Room::spiral_latest_tools_row_with_event`]).
+ */
+data class SpiralLatestEventToolsRow (
+    /**
+     * The latest event's id.
+     */
+    var `eventId`: kotlin.String
+    , 
+    /**
+     * The latest event's time (ms), as `latest_event()`'s `Remote`
+     * `timestamp` gives it for the same event.
+     */
+    var `timestamp`: kotlin.ULong
+    , 
+    /**
+     * The latest event's sender, as `latest_event()`'s `Remote` `sender`
+     * gives it for the same event: the row's actor.
+     */
+    var `sender`: kotlin.String
+    , 
+    /**
+     * The row the timeline draws for this event when it is a
+     * `com.spiral.tools` state event; `None` when it draws none, or the
+     * event is anything else.
+     */
+    var `row`: SpiralToolsRow?
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralLatestEventToolsRow: FfiConverterRustBuffer<SpiralLatestEventToolsRow> {
+    override fun read(buf: ByteBuffer): SpiralLatestEventToolsRow {
+        return SpiralLatestEventToolsRow(
+            FfiConverterString.read(buf),
+            FfiConverterULong.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterOptionalTypeSpiralToolsRow.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralLatestEventToolsRow) = (
+            FfiConverterString.allocationSize(value.`eventId`) +
+            FfiConverterULong.allocationSize(value.`timestamp`) +
+            FfiConverterString.allocationSize(value.`sender`) +
+            FfiConverterOptionalTypeSpiralToolsRow.allocationSize(value.`row`)
+    )
+
+    override fun write(value: SpiralLatestEventToolsRow, buf: ByteBuffer) {
+            FfiConverterString.write(value.`eventId`, buf)
+            FfiConverterULong.write(value.`timestamp`, buf)
+            FfiConverterString.write(value.`sender`, buf)
+            FfiConverterOptionalTypeSpiralToolsRow.write(value.`row`, buf)
+    }
+}
+
+
+
+/**
+ * The person's like and the number of likes.
+ */
+data class SpiralLikes (
+    /**
+     * The number of likes.
+     */
+    var `likes`: kotlin.Long
+    , 
+    /**
+     * The person likes the post.
+     */
+    var `liked`: kotlin.Boolean
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralLikes: FfiConverterRustBuffer<SpiralLikes> {
+    override fun read(buf: ByteBuffer): SpiralLikes {
+        return SpiralLikes(
+            FfiConverterLong.read(buf),
+            FfiConverterBoolean.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralLikes) = (
+            FfiConverterLong.allocationSize(value.`likes`) +
+            FfiConverterBoolean.allocationSize(value.`liked`)
+    )
+
+    override fun write(value: SpiralLikes, buf: ByteBuffer) {
+            FfiConverterLong.write(value.`likes`, buf)
+            FfiConverterBoolean.write(value.`liked`, buf)
+    }
+}
+
+
+
+/**
+ * The post a generation thread now edits: its room and event, and the
+ * room's name when the marker was written (empty when it names none).
+ */
+data class SpiralLivePostMarker (
+    var `roomId`: kotlin.String
+    , 
+    var `eventId`: kotlin.String
+    , 
+    var `roomName`: kotlin.String
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralLivePostMarker: FfiConverterRustBuffer<SpiralLivePostMarker> {
+    override fun read(buf: ByteBuffer): SpiralLivePostMarker {
+        return SpiralLivePostMarker(
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralLivePostMarker) = (
+            FfiConverterString.allocationSize(value.`roomId`) +
+            FfiConverterString.allocationSize(value.`eventId`) +
+            FfiConverterString.allocationSize(value.`roomName`)
+    )
+
+    override fun write(value: SpiralLivePostMarker, buf: ByteBuffer) {
+            FfiConverterString.write(value.`roomId`, buf)
+            FfiConverterString.write(value.`eventId`, buf)
+            FfiConverterString.write(value.`roomName`, buf)
+    }
+}
+
+
+
+/**
+ * The room list's line of a move, and whom to name before it.
+ */
+data class SpiralMoveLine (
+    /**
+     * The move's own `summary.line` for the reader, complete as it is.
+     */
+    var `line`: kotlin.String
+    , 
+    /**
+     * Who made the move, to show before the line as a message row's sender
+     * prefix is shown, in every room. `None` only when the event has no
+     * sender to name.
+     */
+    var `sender`: SpiralMoveSender?
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralMoveLine: FfiConverterRustBuffer<SpiralMoveLine> {
+    override fun read(buf: ByteBuffer): SpiralMoveLine {
+        return SpiralMoveLine(
+            FfiConverterString.read(buf),
+            FfiConverterOptionalTypeSpiralMoveSender.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralMoveLine) = (
+            FfiConverterString.allocationSize(value.`line`) +
+            FfiConverterOptionalTypeSpiralMoveSender.allocationSize(value.`sender`)
+    )
+
+    override fun write(value: SpiralMoveLine, buf: ByteBuffer) {
+            FfiConverterString.write(value.`line`, buf)
+            FfiConverterOptionalTypeSpiralMoveSender.write(value.`sender`, buf)
+    }
+}
+
+
+
+/**
+ * The mover a move line names, in every room.
+ */
+data class SpiralMoveSender (
+    /**
+     * Their user ID.
+     */
+    var `userId`: kotlin.String
+    , 
+    /**
+     * Their name as the room knows it, decided here: their display name,
+     * with their user ID after it (isolated LRI…PDI) when another member has
+     * the same name, or their user ID's localpart when they have none; the
+     * whole isolated (FSI…PDI) so that a right-to-left name keeps its place.
+     */
+    var `displayName`: kotlin.String
+    , 
+    /**
+     * Whether it is the user's own move: the app shows its own word
+     * («You») instead of the name, as for its own messages.
+     */
+    var `isOwn`: kotlin.Boolean
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralMoveSender: FfiConverterRustBuffer<SpiralMoveSender> {
+    override fun read(buf: ByteBuffer): SpiralMoveSender {
+        return SpiralMoveSender(
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterBoolean.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralMoveSender) = (
+            FfiConverterString.allocationSize(value.`userId`) +
+            FfiConverterString.allocationSize(value.`displayName`) +
+            FfiConverterBoolean.allocationSize(value.`isOwn`)
+    )
+
+    override fun write(value: SpiralMoveSender, buf: ByteBuffer) {
+            FfiConverterString.write(value.`userId`, buf)
+            FfiConverterString.write(value.`displayName`, buf)
+            FfiConverterBoolean.write(value.`isOwn`, buf)
     }
 }
 
@@ -48560,6 +57033,1900 @@ public object FfiConverterTypeSpiralObservedEvent: FfiConverterRustBuffer<Spiral
             FfiConverterOptionalULong.write(value.`timestamp`, buf)
             FfiConverterTypeSpiralEventOrigin.write(value.`origin`, buf)
             FfiConverterBoolean.write(value.`isUtd`, buf)
+    }
+}
+
+
+
+/**
+ * Which values an own edit is written into at once.
+ */
+data class SpiralOwnEdit (
+    /**
+     * Into the agent's value.
+     */
+    var `writeAgent`: kotlin.Boolean
+    , 
+    /**
+     * Into its card.
+     */
+    var `writeCard`: kotlin.Boolean
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralOwnEdit: FfiConverterRustBuffer<SpiralOwnEdit> {
+    override fun read(buf: ByteBuffer): SpiralOwnEdit {
+        return SpiralOwnEdit(
+            FfiConverterBoolean.read(buf),
+            FfiConverterBoolean.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralOwnEdit) = (
+            FfiConverterBoolean.allocationSize(value.`writeAgent`) +
+            FfiConverterBoolean.allocationSize(value.`writeCard`)
+    )
+
+    override fun write(value: SpiralOwnEdit, buf: ByteBuffer) {
+            FfiConverterBoolean.write(value.`writeAgent`, buf)
+            FfiConverterBoolean.write(value.`writeCard`, buf)
+    }
+}
+
+
+
+/**
+ * A template packed (`spiral_post_pack_template`): the bytes to upload, and
+ * the post that will name them once the upload says where they are.
+ */
+data class SpiralPackedPost (
+    /**
+     * The container, whose digest is `post.sha256`.
+     */
+    var `packed`: kotlin.ByteArray
+    , 
+    /**
+     * What publishes it, without `url` or `file_json`.
+     */
+    var `post`: InteractivePostContent
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPackedPost: FfiConverterRustBuffer<SpiralPackedPost> {
+    override fun read(buf: ByteBuffer): SpiralPackedPost {
+        return SpiralPackedPost(
+            FfiConverterByteArray.read(buf),
+            FfiConverterTypeInteractivePostContent.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralPackedPost) = (
+            FfiConverterByteArray.allocationSize(value.`packed`) +
+            FfiConverterTypeInteractivePostContent.allocationSize(value.`post`)
+    )
+
+    override fun write(value: SpiralPackedPost, buf: ByteBuffer) {
+            FfiConverterByteArray.write(value.`packed`, buf)
+            FfiConverterTypeInteractivePostContent.write(value.`post`, buf)
+    }
+}
+
+
+
+/**
+ * One action as every reader reads it.
+ */
+data class SpiralParsedAction (
+    var `eventId`: kotlin.String
+    , 
+    var `sender`: kotlin.String
+    , 
+    /**
+     * `origin_server_ts`, in milliseconds.
+     */
+    var `originServerTs`: kotlin.ULong
+    , 
+    /**
+     * In `1..=100_000`.
+     */
+    var `seq`: kotlin.UInt
+    , 
+    /**
+     * Its operation, compact JSON; none if it cannot be read (the action
+     * still counts).
+     */
+    var `opJson`: kotlin.String?
+    , 
+    /**
+     * It carries a state within the bounds.
+     */
+    var `hasState`: kotlin.Boolean
+    , 
+    /**
+     * Whom it mentions: at most 50, none longer than 255 bytes.
+     */
+    var `mentions`: List<kotlin.String>
+    , 
+    /**
+     * The transaction ID it was sent under (`unsigned.transaction_id`): only
+     * on this device's own events, as the server shows it to the device that
+     * sent it; none longer than 255 bytes. What `settle_returned_write`
+     * matches a write by.
+     */
+    var `transactionId`: kotlin.String?
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralParsedAction: FfiConverterRustBuffer<SpiralParsedAction> {
+    override fun read(buf: ByteBuffer): SpiralParsedAction {
+        return SpiralParsedAction(
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterULong.read(buf),
+            FfiConverterUInt.read(buf),
+            FfiConverterOptionalString.read(buf),
+            FfiConverterBoolean.read(buf),
+            FfiConverterSequenceString.read(buf),
+            FfiConverterOptionalString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralParsedAction) = (
+            FfiConverterString.allocationSize(value.`eventId`) +
+            FfiConverterString.allocationSize(value.`sender`) +
+            FfiConverterULong.allocationSize(value.`originServerTs`) +
+            FfiConverterUInt.allocationSize(value.`seq`) +
+            FfiConverterOptionalString.allocationSize(value.`opJson`) +
+            FfiConverterBoolean.allocationSize(value.`hasState`) +
+            FfiConverterSequenceString.allocationSize(value.`mentions`) +
+            FfiConverterOptionalString.allocationSize(value.`transactionId`)
+    )
+
+    override fun write(value: SpiralParsedAction, buf: ByteBuffer) {
+            FfiConverterString.write(value.`eventId`, buf)
+            FfiConverterString.write(value.`sender`, buf)
+            FfiConverterULong.write(value.`originServerTs`, buf)
+            FfiConverterUInt.write(value.`seq`, buf)
+            FfiConverterOptionalString.write(value.`opJson`, buf)
+            FfiConverterBoolean.write(value.`hasState`, buf)
+            FfiConverterSequenceString.write(value.`mentions`, buf)
+            FfiConverterOptionalString.write(value.`transactionId`, buf)
+    }
+}
+
+
+
+/**
+ * A comment on its way.
+ */
+data class SpiralPendingComment (
+    /**
+     * The idempotency key.
+     */
+    var `key`: kotlin.String
+    , 
+    /**
+     * The post it is on.
+     */
+    var `post`: kotlin.String
+    , 
+    /**
+     * Where it stands.
+     */
+    var `delivery`: SpiralDelivery
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPendingComment: FfiConverterRustBuffer<SpiralPendingComment> {
+    override fun read(buf: ByteBuffer): SpiralPendingComment {
+        return SpiralPendingComment(
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterTypeSpiralDelivery.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralPendingComment) = (
+            FfiConverterString.allocationSize(value.`key`) +
+            FfiConverterString.allocationSize(value.`post`) +
+            FfiConverterTypeSpiralDelivery.allocationSize(value.`delivery`)
+    )
+
+    override fun write(value: SpiralPendingComment, buf: ByteBuffer) {
+            FfiConverterString.write(value.`key`, buf)
+            FfiConverterString.write(value.`post`, buf)
+            FfiConverterTypeSpiralDelivery.write(value.`delivery`, buf)
+    }
+}
+
+
+
+/**
+ * A post on its way.
+ */
+data class SpiralPendingPost (
+    /**
+     * The idempotency key, the composer's draft key.
+     */
+    var `key`: kotlin.String
+    , 
+    /**
+     * Where it stands.
+     */
+    var `delivery`: SpiralDelivery
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPendingPost: FfiConverterRustBuffer<SpiralPendingPost> {
+    override fun read(buf: ByteBuffer): SpiralPendingPost {
+        return SpiralPendingPost(
+            FfiConverterString.read(buf),
+            FfiConverterTypeSpiralDelivery.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralPendingPost) = (
+            FfiConverterString.allocationSize(value.`key`) +
+            FfiConverterTypeSpiralDelivery.allocationSize(value.`delivery`)
+    )
+
+    override fun write(value: SpiralPendingPost, buf: ByteBuffer) {
+            FfiConverterString.write(value.`key`, buf)
+            FfiConverterTypeSpiralDelivery.write(value.`delivery`, buf)
+    }
+}
+
+
+
+/**
+ * A write of this user's still on the way: sent, not yet read back.
+ */
+data class SpiralPendingWrite (
+    /**
+     * The operation, compact JSON.
+     */
+    var `opJson`: kotlin.String
+    , 
+    /**
+     * The `seq` it was sent with.
+     */
+    var `seq`: kotlin.UInt
+    , 
+    /**
+     * It is a lost write sent again (`SpiralWriteOutcome::Resend`): if it
+     * loses too, it is not sent a third time. `false` for a write the person
+     * made.
+     */
+    var `isResend`: kotlin.Boolean
+    , 
+    /**
+     * The transaction ID every try of it goes under:
+     * `SpiralPreparedWrite::transaction_id` for a write the person made,
+     * `SpiralWriteOutcome::Resend`'s `transaction_id` for a resend. The app
+     * keeps it for as long as the write; `settle_returned_write` finds the
+     * write's event by it.
+     */
+    var `transactionId`: kotlin.String
+    , 
+    /**
+     * Whom the write's action mentions: `SpiralWriteSummary::mentions` for a
+     * write the person made; a resend keeps the lost write's.
+     */
+    var `mentions`: List<kotlin.String>
+    , 
+    /**
+     * The moves the write answers: `SpiralWriteSummary::answers` for a write
+     * the person made; a resend keeps the lost write's.
+     */
+    var `answers`: List<kotlin.String>
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPendingWrite: FfiConverterRustBuffer<SpiralPendingWrite> {
+    override fun read(buf: ByteBuffer): SpiralPendingWrite {
+        return SpiralPendingWrite(
+            FfiConverterString.read(buf),
+            FfiConverterUInt.read(buf),
+            FfiConverterBoolean.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterSequenceString.read(buf),
+            FfiConverterSequenceString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralPendingWrite) = (
+            FfiConverterString.allocationSize(value.`opJson`) +
+            FfiConverterUInt.allocationSize(value.`seq`) +
+            FfiConverterBoolean.allocationSize(value.`isResend`) +
+            FfiConverterString.allocationSize(value.`transactionId`) +
+            FfiConverterSequenceString.allocationSize(value.`mentions`) +
+            FfiConverterSequenceString.allocationSize(value.`answers`)
+    )
+
+    override fun write(value: SpiralPendingWrite, buf: ByteBuffer) {
+            FfiConverterString.write(value.`opJson`, buf)
+            FfiConverterUInt.write(value.`seq`, buf)
+            FfiConverterBoolean.write(value.`isResend`, buf)
+            FfiConverterString.write(value.`transactionId`, buf)
+            FfiConverterSequenceString.write(value.`mentions`, buf)
+            FfiConverterSequenceString.write(value.`answers`, buf)
+    }
+}
+
+
+
+/**
+ * Where the platform is.
+ */
+data class SpiralPlatformConfig (
+    /**
+     * The platform's base URL; the stream is `{base_url}/api/v1/sync`.
+     */
+    var `baseUrl`: kotlin.String
+    , 
+    /**
+     * The app's language (not the device's list), for `Accept-Language`.
+     */
+    var `language`: kotlin.String?
+    , 
+    /**
+     * A `User-Agent` of the app's, when the client should not send its own.
+     */
+    var `userAgent`: kotlin.String?
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPlatformConfig: FfiConverterRustBuffer<SpiralPlatformConfig> {
+    override fun read(buf: ByteBuffer): SpiralPlatformConfig {
+        return SpiralPlatformConfig(
+            FfiConverterString.read(buf),
+            FfiConverterOptionalString.read(buf),
+            FfiConverterOptionalString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralPlatformConfig) = (
+            FfiConverterString.allocationSize(value.`baseUrl`) +
+            FfiConverterOptionalString.allocationSize(value.`language`) +
+            FfiConverterOptionalString.allocationSize(value.`userAgent`)
+    )
+
+    override fun write(value: SpiralPlatformConfig, buf: ByteBuffer) {
+            FfiConverterString.write(value.`baseUrl`, buf)
+            FfiConverterOptionalString.write(value.`language`, buf)
+            FfiConverterOptionalString.write(value.`userAgent`, buf)
+    }
+}
+
+
+
+/**
+ * One of the person's agents and the DM the backend made with them for the
+ * person: an entry of the backend's agent list (`agent_user_id`,
+ * `owner_dm_room_id`).
+ */
+data class SpiralPostAgentDm (
+    /**
+     * The agent.
+     */
+    var `agentUserId`: kotlin.String
+    , 
+    /**
+     * The room of the agent's DM with the person.
+     */
+    var `ownerDmRoomId`: kotlin.String
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPostAgentDm: FfiConverterRustBuffer<SpiralPostAgentDm> {
+    override fun read(buf: ByteBuffer): SpiralPostAgentDm {
+        return SpiralPostAgentDm(
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralPostAgentDm) = (
+            FfiConverterString.allocationSize(value.`agentUserId`) +
+            FfiConverterString.allocationSize(value.`ownerDmRoomId`)
+    )
+
+    override fun write(value: SpiralPostAgentDm, buf: ByteBuffer) {
+            FfiConverterString.write(value.`agentUserId`, buf)
+            FfiConverterString.write(value.`ownerDmRoomId`, buf)
+    }
+}
+
+
+
+/**
+ * An artifact a reader may mount: its digest was the one the post claims,
+ * and its bytes are a container.
+ */
+data class SpiralPostArtifact (
+    /**
+     * The lowercase hex SHA-256 of the packed bytes.
+     */
+    var `digest`: kotlin.String
+    , 
+    var `manifest`: SpiralPostManifest
+    , 
+    /**
+     * The entry module's bytes, as packed: UTF-8.
+     */
+    var `source`: kotlin.ByteArray
+    , 
+    var `packedByteCount`: kotlin.ULong
+    , 
+    /**
+     * The module is compiled already (its entry is `app.js`): the frame
+     * need not load the compiler. A claim, not trust.
+     */
+    var `isCompiled`: kotlin.Boolean
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPostArtifact: FfiConverterRustBuffer<SpiralPostArtifact> {
+    override fun read(buf: ByteBuffer): SpiralPostArtifact {
+        return SpiralPostArtifact(
+            FfiConverterString.read(buf),
+            FfiConverterTypeSpiralPostManifest.read(buf),
+            FfiConverterByteArray.read(buf),
+            FfiConverterULong.read(buf),
+            FfiConverterBoolean.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralPostArtifact) = (
+            FfiConverterString.allocationSize(value.`digest`) +
+            FfiConverterTypeSpiralPostManifest.allocationSize(value.`manifest`) +
+            FfiConverterByteArray.allocationSize(value.`source`) +
+            FfiConverterULong.allocationSize(value.`packedByteCount`) +
+            FfiConverterBoolean.allocationSize(value.`isCompiled`)
+    )
+
+    override fun write(value: SpiralPostArtifact, buf: ByteBuffer) {
+            FfiConverterString.write(value.`digest`, buf)
+            FfiConverterTypeSpiralPostManifest.write(value.`manifest`, buf)
+            FfiConverterByteArray.write(value.`source`, buf)
+            FfiConverterULong.write(value.`packedByteCount`, buf)
+            FfiConverterBoolean.write(value.`isCompiled`, buf)
+    }
+}
+
+
+
+/**
+ * The document an artifact runs in and its `Content-Security-Policy`.
+ */
+data class SpiralPostDocument (
+    /**
+     * The HTML, served as `text/html` on the artifact's origin.
+     */
+    var `html`: kotlin.String
+    , 
+    /**
+     * The policy for the document and every runtime file served on the
+     * artifact's origin.
+     */
+    var `csp`: kotlin.String
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPostDocument: FfiConverterRustBuffer<SpiralPostDocument> {
+    override fun read(buf: ByteBuffer): SpiralPostDocument {
+        return SpiralPostDocument(
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralPostDocument) = (
+            FfiConverterString.allocationSize(value.`html`) +
+            FfiConverterString.allocationSize(value.`csp`)
+    )
+
+    override fun write(value: SpiralPostDocument, buf: ByteBuffer) {
+            FfiConverterString.write(value.`html`, buf)
+            FfiConverterString.write(value.`csp`, buf)
+    }
+}
+
+
+
+/**
+ * An artifact's manifest: its text as packed, and what it says. Which
+ * fields a post must have is the mount's to decide
+ * (`spiral_post_mount_verdict`), so `app_id`, `runtime` and `capabilities`
+ * are absent when they are missing or not what they must be; the optional
+ * fields take their defaults then.
+ */
+data class SpiralPostManifest (
+    /**
+     * The manifest's text, exactly as packed: what a publisher packs again
+     * to reproduce the same digest.
+     */
+    var `json`: kotlin.String
+    , 
+    /**
+     * The name the module is packed under: `app.jsx` or `app.js` from every
+     * packer; one plain file name, never a path.
+     */
+    var `entry`: kotlin.String
+    , 
+    /**
+     * `app_id`, a string that is not empty.
+     */
+    var `appId`: kotlin.String?
+    , 
+    /**
+     * `runtime` as written, blank included.
+     */
+    var `runtime`: kotlin.String?
+    , 
+    /**
+     * `capabilities` as asked for: a list of strings.
+     */
+    var `capabilities`: List<kotlin.String>?
+    , 
+    /**
+     * `aspect` as written, `w:h`; `1:1` when it is not a string. The row's
+     * shape is `spiral_post_display_aspect`'s.
+     */
+    var `aspect`: kotlin.String
+    , 
+    /**
+     * `state_channel`; `matrix` when it is not a string.
+     */
+    var `stateChannel`: kotlin.String
+    , 
+    /**
+     * `limits.max_state_bytes`, an integer from 0 to 2^53 - 1; 16,384
+     * otherwise.
+     */
+    var `maxStateBytes`: kotlin.ULong
+    , 
+    /**
+     * The generation thread the post came from, when the manifest names
+     * both its room and its root.
+     */
+    var `origin`: SpiralPostOrigin?
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPostManifest: FfiConverterRustBuffer<SpiralPostManifest> {
+    override fun read(buf: ByteBuffer): SpiralPostManifest {
+        return SpiralPostManifest(
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterOptionalString.read(buf),
+            FfiConverterOptionalString.read(buf),
+            FfiConverterOptionalSequenceString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterULong.read(buf),
+            FfiConverterOptionalTypeSpiralPostOrigin.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralPostManifest) = (
+            FfiConverterString.allocationSize(value.`json`) +
+            FfiConverterString.allocationSize(value.`entry`) +
+            FfiConverterOptionalString.allocationSize(value.`appId`) +
+            FfiConverterOptionalString.allocationSize(value.`runtime`) +
+            FfiConverterOptionalSequenceString.allocationSize(value.`capabilities`) +
+            FfiConverterString.allocationSize(value.`aspect`) +
+            FfiConverterString.allocationSize(value.`stateChannel`) +
+            FfiConverterULong.allocationSize(value.`maxStateBytes`) +
+            FfiConverterOptionalTypeSpiralPostOrigin.allocationSize(value.`origin`)
+    )
+
+    override fun write(value: SpiralPostManifest, buf: ByteBuffer) {
+            FfiConverterString.write(value.`json`, buf)
+            FfiConverterString.write(value.`entry`, buf)
+            FfiConverterOptionalString.write(value.`appId`, buf)
+            FfiConverterOptionalString.write(value.`runtime`, buf)
+            FfiConverterOptionalSequenceString.write(value.`capabilities`, buf)
+            FfiConverterString.write(value.`aspect`, buf)
+            FfiConverterString.write(value.`stateChannel`, buf)
+            FfiConverterULong.write(value.`maxStateBytes`, buf)
+            FfiConverterOptionalTypeSpiralPostOrigin.write(value.`origin`, buf)
+    }
+}
+
+
+
+/**
+ * The generation thread a post came from: the DM with its agent and the
+ * thread's root, for «Change» on a published post.
+ */
+data class SpiralPostOrigin (
+    var `roomId`: kotlin.String
+    , 
+    var `threadRoot`: kotlin.String
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPostOrigin: FfiConverterRustBuffer<SpiralPostOrigin> {
+    override fun read(buf: ByteBuffer): SpiralPostOrigin {
+        return SpiralPostOrigin(
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralPostOrigin) = (
+            FfiConverterString.allocationSize(value.`roomId`) +
+            FfiConverterString.allocationSize(value.`threadRoot`)
+    )
+
+    override fun write(value: SpiralPostOrigin, buf: ByteBuffer) {
+            FfiConverterString.write(value.`roomId`, buf)
+            FfiConverterString.write(value.`threadRoot`, buf)
+    }
+}
+
+
+
+/**
+ * What merges of a post. Its content stays with the app, by `id`.
+ */
+data class SpiralPostValues (
+    /**
+     * Its id, lower-case.
+     */
+    var `id`: kotlin.String
+    , 
+    /**
+     * Its author's MXID.
+     */
+    var `authorId`: kotlin.String
+    , 
+    /**
+     * The person is its author.
+     */
+    var `isAuthor`: kotlin.Boolean
+    , 
+    /**
+     * Where it stands.
+     */
+    var `state`: SpiralPostState
+    , 
+    /**
+     * Its numbers.
+     */
+    var `counts`: SpiralCounts
+    , 
+    /**
+     * The person likes it.
+     */
+    var `liked`: kotlin.Boolean
+    , 
+    /**
+     * The person hid it.
+     */
+    var `hidden`: kotlin.Boolean
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPostValues: FfiConverterRustBuffer<SpiralPostValues> {
+    override fun read(buf: ByteBuffer): SpiralPostValues {
+        return SpiralPostValues(
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterBoolean.read(buf),
+            FfiConverterTypeSpiralPostState.read(buf),
+            FfiConverterTypeSpiralCounts.read(buf),
+            FfiConverterBoolean.read(buf),
+            FfiConverterBoolean.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralPostValues) = (
+            FfiConverterString.allocationSize(value.`id`) +
+            FfiConverterString.allocationSize(value.`authorId`) +
+            FfiConverterBoolean.allocationSize(value.`isAuthor`) +
+            FfiConverterTypeSpiralPostState.allocationSize(value.`state`) +
+            FfiConverterTypeSpiralCounts.allocationSize(value.`counts`) +
+            FfiConverterBoolean.allocationSize(value.`liked`) +
+            FfiConverterBoolean.allocationSize(value.`hidden`)
+    )
+
+    override fun write(value: SpiralPostValues, buf: ByteBuffer) {
+            FfiConverterString.write(value.`id`, buf)
+            FfiConverterString.write(value.`authorId`, buf)
+            FfiConverterBoolean.write(value.`isAuthor`, buf)
+            FfiConverterTypeSpiralPostState.write(value.`state`, buf)
+            FfiConverterTypeSpiralCounts.write(value.`counts`, buf)
+            FfiConverterBoolean.write(value.`liked`, buf)
+            FfiConverterBoolean.write(value.`hidden`, buf)
+    }
+}
+
+
+
+/**
+ * A write that may go out.
+ */
+data class SpiralPreparedWrite (
+    /**
+     * The state with everything pending and this write applied: shown at
+     * once, before the round trip.
+     */
+    var `echoStateJson`: kotlin.String
+    , 
+    /**
+     * The `seq` the action carries.
+     */
+    var `seq`: kotlin.UInt
+    , 
+    /**
+     * The transaction ID to send the action under
+     * (`Room::send_raw_returning_event_id`'s `transaction_id`), on its first
+     * send and on every try of the app's own: a try whose answer was lost is
+     * the same event at the server, never a second one. Random and fresh for
+     * every write; kept on the write's `SpiralPendingWrite`.
+     */
+    var `transactionId`: kotlin.String
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPreparedWrite: FfiConverterRustBuffer<SpiralPreparedWrite> {
+    override fun read(buf: ByteBuffer): SpiralPreparedWrite {
+        return SpiralPreparedWrite(
+            FfiConverterString.read(buf),
+            FfiConverterUInt.read(buf),
+            FfiConverterString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralPreparedWrite) = (
+            FfiConverterString.allocationSize(value.`echoStateJson`) +
+            FfiConverterUInt.allocationSize(value.`seq`) +
+            FfiConverterString.allocationSize(value.`transactionId`)
+    )
+
+    override fun write(value: SpiralPreparedWrite, buf: ByteBuffer) {
+            FfiConverterString.write(value.`echoStateJson`, buf)
+            FfiConverterUInt.write(value.`seq`, buf)
+            FfiConverterString.write(value.`transactionId`, buf)
+    }
+}
+
+
+
+/**
+ * A tool as everyone in the room sees it (`ToolsBannerEntry.Tool`).
+ */
+data class SpiralPublicTool (
+    var `toolId`: kotlin.String?
+    , 
+    var `kind`: kotlin.String
+    , 
+    var `trigger`: kotlin.String
+    , 
+    var `targetLanguage`: kotlin.String?
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPublicTool: FfiConverterRustBuffer<SpiralPublicTool> {
+    override fun read(buf: ByteBuffer): SpiralPublicTool {
+        return SpiralPublicTool(
+            FfiConverterOptionalString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterOptionalString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralPublicTool) = (
+            FfiConverterOptionalString.allocationSize(value.`toolId`) +
+            FfiConverterString.allocationSize(value.`kind`) +
+            FfiConverterString.allocationSize(value.`trigger`) +
+            FfiConverterOptionalString.allocationSize(value.`targetLanguage`)
+    )
+
+    override fun write(value: SpiralPublicTool, buf: ByteBuffer) {
+            FfiConverterOptionalString.write(value.`toolId`, buf)
+            FfiConverterString.write(value.`kind`, buf)
+            FfiConverterString.write(value.`trigger`, buf)
+            FfiConverterOptionalString.write(value.`targetLanguage`, buf)
+    }
+}
+
+
+
+/**
+ * Where a generation thread's draft goes.
+ */
+data class SpiralPublishDestination (
+    /**
+     * The published post «Update the post» replaces in place (an
+     * `m.replace` of `update.event_id` in `update.room_id`); `None` when
+     * there is none to update.
+     */
+    var `update`: SpiralLivePostMarker?
+    , 
+    /**
+     * The room a new post goes into: «Send», or «Publish as new».
+     */
+    var `publishRoomId`: kotlin.String
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPublishDestination: FfiConverterRustBuffer<SpiralPublishDestination> {
+    override fun read(buf: ByteBuffer): SpiralPublishDestination {
+        return SpiralPublishDestination(
+            FfiConverterOptionalTypeSpiralLivePostMarker.read(buf),
+            FfiConverterString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralPublishDestination) = (
+            FfiConverterOptionalTypeSpiralLivePostMarker.allocationSize(value.`update`) +
+            FfiConverterString.allocationSize(value.`publishRoomId`)
+    )
+
+    override fun write(value: SpiralPublishDestination, buf: ByteBuffer) {
+            FfiConverterOptionalTypeSpiralLivePostMarker.write(value.`update`, buf)
+            FfiConverterString.write(value.`publishRoomId`, buf)
+    }
+}
+
+
+
+/**
+ * A redacted event that is, or may have been, an action.
+ */
+data class SpiralRedaction (
+    var `eventId`: kotlin.String
+    , 
+    /**
+     * Still typed `com.spiral.app.action`: every post counts it. Otherwise a
+     * redacted `m.room.encrypted`, which counts only for the post that knows
+     * an action by its ID.
+     */
+    var `isAction`: kotlin.Boolean
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralRedaction: FfiConverterRustBuffer<SpiralRedaction> {
+    override fun read(buf: ByteBuffer): SpiralRedaction {
+        return SpiralRedaction(
+            FfiConverterString.read(buf),
+            FfiConverterBoolean.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralRedaction) = (
+            FfiConverterString.allocationSize(value.`eventId`) +
+            FfiConverterBoolean.allocationSize(value.`isAction`)
+    )
+
+    override fun write(value: SpiralRedaction, buf: ByteBuffer) {
+            FfiConverterString.write(value.`eventId`, buf)
+            FfiConverterBoolean.write(value.`isAction`, buf)
+    }
+}
+
+
+
+/**
+ * A person of the room a post is for, as a thread's root names them.
+ */
+data class SpiralRequestMember (
+    var `userId`: kotlin.String
+    , 
+    var `name`: kotlin.String
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralRequestMember: FfiConverterRustBuffer<SpiralRequestMember> {
+    override fun read(buf: ByteBuffer): SpiralRequestMember {
+        return SpiralRequestMember(
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralRequestMember) = (
+            FfiConverterString.allocationSize(value.`userId`) +
+            FfiConverterString.allocationSize(value.`name`)
+    )
+
+    override fun write(value: SpiralRequestMember, buf: ByteBuffer) {
+            FfiConverterString.write(value.`userId`, buf)
+            FfiConverterString.write(value.`name`, buf)
+    }
+}
+
+
+
+/**
+ * A write of this user's whose event is back, found by its transaction ID.
+ */
+data class SpiralReturnedWrite (
+    /**
+     * Its event: the first in room order under its transaction ID. The write
+     * is known by it from now on.
+     */
+    var `eventId`: kotlin.String
+    , 
+    /**
+     * What becomes of the write, done as `settle_own_write`'s answer is.
+     */
+    var `outcome`: SpiralWriteOutcome
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralReturnedWrite: FfiConverterRustBuffer<SpiralReturnedWrite> {
+    override fun read(buf: ByteBuffer): SpiralReturnedWrite {
+        return SpiralReturnedWrite(
+            FfiConverterString.read(buf),
+            FfiConverterTypeSpiralWriteOutcome.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralReturnedWrite) = (
+            FfiConverterString.allocationSize(value.`eventId`) +
+            FfiConverterTypeSpiralWriteOutcome.allocationSize(value.`outcome`)
+    )
+
+    override fun write(value: SpiralReturnedWrite, buf: ByteBuffer) {
+            FfiConverterString.write(value.`eventId`, buf)
+            FfiConverterTypeSpiralWriteOutcome.write(value.`outcome`, buf)
+    }
+}
+
+
+
+/**
+ * One tool of the room's read (`RoomToolView`). `tool_id`, `params` and
+ * `trigger` come only for the reader's own agents.
+ */
+data class SpiralRoomTool (
+    /**
+     * What a list keys the row by: the tool's id, else its place in the read.
+     */
+    var `id`: kotlin.String
+    , 
+    var `toolId`: kotlin.String?
+    , 
+    var `toolKind`: kotlin.String
+    , 
+    var `triggerKind`: kotlin.String
+    , 
+    var `targetLanguage`: kotlin.String?
+    , 
+    var `params`: SpiralToolParams?
+    , 
+    var `trigger`: SpiralTriggerKind?
+    , 
+    var `appliesToViewer`: SpiralToolAppliesToViewer
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralRoomTool: FfiConverterRustBuffer<SpiralRoomTool> {
+    override fun read(buf: ByteBuffer): SpiralRoomTool {
+        return SpiralRoomTool(
+            FfiConverterString.read(buf),
+            FfiConverterOptionalString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterOptionalString.read(buf),
+            FfiConverterOptionalTypeSpiralToolParams.read(buf),
+            FfiConverterOptionalTypeSpiralTriggerKind.read(buf),
+            FfiConverterTypeSpiralToolAppliesToViewer.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralRoomTool) = (
+            FfiConverterString.allocationSize(value.`id`) +
+            FfiConverterOptionalString.allocationSize(value.`toolId`) +
+            FfiConverterString.allocationSize(value.`toolKind`) +
+            FfiConverterString.allocationSize(value.`triggerKind`) +
+            FfiConverterOptionalString.allocationSize(value.`targetLanguage`) +
+            FfiConverterOptionalTypeSpiralToolParams.allocationSize(value.`params`) +
+            FfiConverterOptionalTypeSpiralTriggerKind.allocationSize(value.`trigger`) +
+            FfiConverterTypeSpiralToolAppliesToViewer.allocationSize(value.`appliesToViewer`)
+    )
+
+    override fun write(value: SpiralRoomTool, buf: ByteBuffer) {
+            FfiConverterString.write(value.`id`, buf)
+            FfiConverterOptionalString.write(value.`toolId`, buf)
+            FfiConverterString.write(value.`toolKind`, buf)
+            FfiConverterString.write(value.`triggerKind`, buf)
+            FfiConverterOptionalString.write(value.`targetLanguage`, buf)
+            FfiConverterOptionalTypeSpiralToolParams.write(value.`params`, buf)
+            FfiConverterOptionalTypeSpiralTriggerKind.write(value.`trigger`, buf)
+            FfiConverterTypeSpiralToolAppliesToViewer.write(value.`appliesToViewer`, buf)
+    }
+}
+
+
+
+/**
+ * The room's read, `GET /rooms/{room}/tools`.
+ */
+data class SpiralRoomTools (
+    var `roomId`: kotlin.String
+    , 
+    var `agents`: List<SpiralRoomToolsAgent>
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralRoomTools: FfiConverterRustBuffer<SpiralRoomTools> {
+    override fun read(buf: ByteBuffer): SpiralRoomTools {
+        return SpiralRoomTools(
+            FfiConverterString.read(buf),
+            FfiConverterSequenceTypeSpiralRoomToolsAgent.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralRoomTools) = (
+            FfiConverterString.allocationSize(value.`roomId`) +
+            FfiConverterSequenceTypeSpiralRoomToolsAgent.allocationSize(value.`agents`)
+    )
+
+    override fun write(value: SpiralRoomTools, buf: ByteBuffer) {
+            FfiConverterString.write(value.`roomId`, buf)
+            FfiConverterSequenceTypeSpiralRoomToolsAgent.write(value.`agents`, buf)
+    }
+}
+
+
+
+/**
+ * One agent joined to the room. `is_mine` alone says who may change its
+ * tools.
+ */
+data class SpiralRoomToolsAgent (
+    var `agentId`: kotlin.String
+    , 
+    var `matrixUserId`: kotlin.String
+    , 
+    var `displayName`: kotlin.String
+    , 
+    var `ownerUserId`: kotlin.String?
+    , 
+    var `isMine`: kotlin.Boolean
+    , 
+    var `tools`: List<SpiralRoomTool>
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralRoomToolsAgent: FfiConverterRustBuffer<SpiralRoomToolsAgent> {
+    override fun read(buf: ByteBuffer): SpiralRoomToolsAgent {
+        return SpiralRoomToolsAgent(
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterOptionalString.read(buf),
+            FfiConverterBoolean.read(buf),
+            FfiConverterSequenceTypeSpiralRoomTool.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralRoomToolsAgent) = (
+            FfiConverterString.allocationSize(value.`agentId`) +
+            FfiConverterString.allocationSize(value.`matrixUserId`) +
+            FfiConverterString.allocationSize(value.`displayName`) +
+            FfiConverterOptionalString.allocationSize(value.`ownerUserId`) +
+            FfiConverterBoolean.allocationSize(value.`isMine`) +
+            FfiConverterSequenceTypeSpiralRoomTool.allocationSize(value.`tools`)
+    )
+
+    override fun write(value: SpiralRoomToolsAgent, buf: ByteBuffer) {
+            FfiConverterString.write(value.`agentId`, buf)
+            FfiConverterString.write(value.`matrixUserId`, buf)
+            FfiConverterString.write(value.`displayName`, buf)
+            FfiConverterOptionalString.write(value.`ownerUserId`, buf)
+            FfiConverterBoolean.write(value.`isMine`, buf)
+            FfiConverterSequenceTypeSpiralRoomTool.write(value.`tools`, buf)
+    }
+}
+
+
+
+/**
+ * What the arm form holds. The members outlive a change of scope.
+ */
+data class SpiralToolForm (
+    var `kind`: SpiralToolKind
+    , 
+    var `language`: kotlin.String
+    , 
+    var `instruction`: kotlin.String
+    , 
+    var `scope`: SpiralToolFormScope
+    , 
+    var `members`: List<kotlin.String>
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolForm: FfiConverterRustBuffer<SpiralToolForm> {
+    override fun read(buf: ByteBuffer): SpiralToolForm {
+        return SpiralToolForm(
+            FfiConverterTypeSpiralToolKind.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterTypeSpiralToolFormScope.read(buf),
+            FfiConverterSequenceString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralToolForm) = (
+            FfiConverterTypeSpiralToolKind.allocationSize(value.`kind`) +
+            FfiConverterString.allocationSize(value.`language`) +
+            FfiConverterString.allocationSize(value.`instruction`) +
+            FfiConverterTypeSpiralToolFormScope.allocationSize(value.`scope`) +
+            FfiConverterSequenceString.allocationSize(value.`members`)
+    )
+
+    override fun write(value: SpiralToolForm, buf: ByteBuffer) {
+            FfiConverterTypeSpiralToolKind.write(value.`kind`, buf)
+            FfiConverterString.write(value.`language`, buf)
+            FfiConverterString.write(value.`instruction`, buf)
+            FfiConverterTypeSpiralToolFormScope.write(value.`scope`, buf)
+            FfiConverterSequenceString.write(value.`members`, buf)
+    }
+}
+
+
+
+/**
+ * A tool's name before it is words: its kind, and the language of
+ * `translate` and `live_translate`, or `rephrase`'s instruction in its
+ * owner's list.
+ */
+data class SpiralToolLabel (
+    /**
+     * The kind's tag, a newer one's included.
+     */
+    var `kind`: kotlin.String
+    , 
+    /**
+     * `None` for a kind newer than this build: a generic word, never the tag.
+     */
+    var `toolKind`: SpiralToolKind?
+    , 
+    var `language`: kotlin.String?
+    , 
+    var `instruction`: kotlin.String?
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolLabel: FfiConverterRustBuffer<SpiralToolLabel> {
+    override fun read(buf: ByteBuffer): SpiralToolLabel {
+        return SpiralToolLabel(
+            FfiConverterString.read(buf),
+            FfiConverterOptionalTypeSpiralToolKind.read(buf),
+            FfiConverterOptionalString.read(buf),
+            FfiConverterOptionalString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralToolLabel) = (
+            FfiConverterString.allocationSize(value.`kind`) +
+            FfiConverterOptionalTypeSpiralToolKind.allocationSize(value.`toolKind`) +
+            FfiConverterOptionalString.allocationSize(value.`language`) +
+            FfiConverterOptionalString.allocationSize(value.`instruction`)
+    )
+
+    override fun write(value: SpiralToolLabel, buf: ByteBuffer) {
+            FfiConverterString.write(value.`kind`, buf)
+            FfiConverterOptionalTypeSpiralToolKind.write(value.`toolKind`, buf)
+            FfiConverterOptionalString.write(value.`language`, buf)
+            FfiConverterOptionalString.write(value.`instruction`, buf)
+    }
+}
+
+
+
+/**
+ * The kinds a screen offers, in this build's order; newer kinds are left out.
+ */
+data class SpiralToolOffer (
+    var `kinds`: List<SpiralToolKind>
+    , 
+    /**
+     * The section of the kinds that act on messages.
+     */
+    var `text`: List<SpiralToolKind>
+    , 
+    /**
+     * The section of the call kinds.
+     */
+    var `calls`: List<SpiralToolKind>
+    , 
+    /**
+     * The two quick rows under an own agent without tools.
+     */
+    var `quick`: List<SpiralToolKind>
+    , 
+    /**
+     * Whether «All tools» follows the quick rows.
+     */
+    var `hasMoreThanQuick`: kotlin.Boolean
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolOffer: FfiConverterRustBuffer<SpiralToolOffer> {
+    override fun read(buf: ByteBuffer): SpiralToolOffer {
+        return SpiralToolOffer(
+            FfiConverterSequenceTypeSpiralToolKind.read(buf),
+            FfiConverterSequenceTypeSpiralToolKind.read(buf),
+            FfiConverterSequenceTypeSpiralToolKind.read(buf),
+            FfiConverterSequenceTypeSpiralToolKind.read(buf),
+            FfiConverterBoolean.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralToolOffer) = (
+            FfiConverterSequenceTypeSpiralToolKind.allocationSize(value.`kinds`) +
+            FfiConverterSequenceTypeSpiralToolKind.allocationSize(value.`text`) +
+            FfiConverterSequenceTypeSpiralToolKind.allocationSize(value.`calls`) +
+            FfiConverterSequenceTypeSpiralToolKind.allocationSize(value.`quick`) +
+            FfiConverterBoolean.allocationSize(value.`hasMoreThanQuick`)
+    )
+
+    override fun write(value: SpiralToolOffer, buf: ByteBuffer) {
+            FfiConverterSequenceTypeSpiralToolKind.write(value.`kinds`, buf)
+            FfiConverterSequenceTypeSpiralToolKind.write(value.`text`, buf)
+            FfiConverterSequenceTypeSpiralToolKind.write(value.`calls`, buf)
+            FfiConverterSequenceTypeSpiralToolKind.write(value.`quick`, buf)
+            FfiConverterBoolean.write(value.`hasMoreThanQuick`, buf)
+    }
+}
+
+
+
+/**
+ * A tool's row in the chat's tools.
+ */
+data class SpiralToolRow (
+    var `title`: SpiralToolLabel
+    , 
+    var `subtitle`: SpiralToolRowSubtitle?
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolRow: FfiConverterRustBuffer<SpiralToolRow> {
+    override fun read(buf: ByteBuffer): SpiralToolRow {
+        return SpiralToolRow(
+            FfiConverterTypeSpiralToolLabel.read(buf),
+            FfiConverterOptionalTypeSpiralToolRowSubtitle.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralToolRow) = (
+            FfiConverterTypeSpiralToolLabel.allocationSize(value.`title`) +
+            FfiConverterOptionalTypeSpiralToolRowSubtitle.allocationSize(value.`subtitle`)
+    )
+
+    override fun write(value: SpiralToolRow, buf: ByteBuffer) {
+            FfiConverterTypeSpiralToolLabel.write(value.`title`, buf)
+            FfiConverterOptionalTypeSpiralToolRowSubtitle.write(value.`subtitle`, buf)
+    }
+}
+
+
+
+/**
+ * One item of the banner; `id` is stable while the tool is on.
+ */
+data class SpiralToolsBannerItem (
+    var `id`: kotlin.String
+    , 
+    var `agentUserId`: kotlin.String
+    , 
+    var `ownerUserId`: kotlin.String
+    , 
+    var `tool`: SpiralPublicTool
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolsBannerItem: FfiConverterRustBuffer<SpiralToolsBannerItem> {
+    override fun read(buf: ByteBuffer): SpiralToolsBannerItem {
+        return SpiralToolsBannerItem(
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterTypeSpiralPublicTool.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralToolsBannerItem) = (
+            FfiConverterString.allocationSize(value.`id`) +
+            FfiConverterString.allocationSize(value.`agentUserId`) +
+            FfiConverterString.allocationSize(value.`ownerUserId`) +
+            FfiConverterTypeSpiralPublicTool.allocationSize(value.`tool`)
+    )
+
+    override fun write(value: SpiralToolsBannerItem, buf: ByteBuffer) {
+            FfiConverterString.write(value.`id`, buf)
+            FfiConverterString.write(value.`agentUserId`, buf)
+            FfiConverterString.write(value.`ownerUserId`, buf)
+            FfiConverterTypeSpiralPublicTool.write(value.`tool`, buf)
+    }
+}
+
+
+
+/**
+ * An agent's catalogue in a room.
+ */
+data class SpiralToolsCatalog (
+    /**
+     * As the wire has them; [`spiral_tool_offer`] makes the screen's list.
+     */
+    var `availableToolKinds`: List<kotlin.String>
+    , 
+    var `textLanguages`: List<SpiralCatalogLanguage>
+    , 
+    var `voiceLanguages`: List<SpiralCatalogLanguage>
+    , 
+    /**
+     * The kinds whose arm asks for the person's AI consent first, while it
+     * is off. A kind not here is decided by the arm's own refusal.
+     */
+    var `aiConsentKinds`: List<kotlin.String>
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolsCatalog: FfiConverterRustBuffer<SpiralToolsCatalog> {
+    override fun read(buf: ByteBuffer): SpiralToolsCatalog {
+        return SpiralToolsCatalog(
+            FfiConverterSequenceString.read(buf),
+            FfiConverterSequenceTypeSpiralCatalogLanguage.read(buf),
+            FfiConverterSequenceTypeSpiralCatalogLanguage.read(buf),
+            FfiConverterSequenceString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralToolsCatalog) = (
+            FfiConverterSequenceString.allocationSize(value.`availableToolKinds`) +
+            FfiConverterSequenceTypeSpiralCatalogLanguage.allocationSize(value.`textLanguages`) +
+            FfiConverterSequenceTypeSpiralCatalogLanguage.allocationSize(value.`voiceLanguages`) +
+            FfiConverterSequenceString.allocationSize(value.`aiConsentKinds`)
+    )
+
+    override fun write(value: SpiralToolsCatalog, buf: ByteBuffer) {
+            FfiConverterSequenceString.write(value.`availableToolKinds`, buf)
+            FfiConverterSequenceTypeSpiralCatalogLanguage.write(value.`textLanguages`, buf)
+            FfiConverterSequenceTypeSpiralCatalogLanguage.write(value.`voiceLanguages`, buf)
+            FfiConverterSequenceString.write(value.`aiConsentKinds`, buf)
+    }
+}
+
+
+
+/**
+ * A gray row. `is_by_you`: all of it is the reader's own doing, so it opens
+ * no «New» and isn't counted.
+ */
+data class SpiralToolsRow (
+    var `lines`: List<SpiralToolsRowLine>
+    , 
+    var `isByYou`: kotlin.Boolean
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolsRow: FfiConverterRustBuffer<SpiralToolsRow> {
+    override fun read(buf: ByteBuffer): SpiralToolsRow {
+        return SpiralToolsRow(
+            FfiConverterSequenceTypeSpiralToolsRowLine.read(buf),
+            FfiConverterBoolean.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralToolsRow) = (
+            FfiConverterSequenceTypeSpiralToolsRowLine.allocationSize(value.`lines`) +
+            FfiConverterBoolean.allocationSize(value.`isByYou`)
+    )
+
+    override fun write(value: SpiralToolsRow, buf: ByteBuffer) {
+            FfiConverterSequenceTypeSpiralToolsRowLine.write(value.`lines`, buf)
+            FfiConverterBoolean.write(value.`isByYou`, buf)
+    }
+}
+
+
+
+/**
+ * An agent of the banner's seed.
+ */
+data class SpiralToolsSeedAgent (
+    var `agentUserId`: kotlin.String
+    , 
+    var `ownerUserId`: kotlin.String
+    , 
+    var `tools`: List<SpiralPublicTool>
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolsSeedAgent: FfiConverterRustBuffer<SpiralToolsSeedAgent> {
+    override fun read(buf: ByteBuffer): SpiralToolsSeedAgent {
+        return SpiralToolsSeedAgent(
+            FfiConverterString.read(buf),
+            FfiConverterString.read(buf),
+            FfiConverterSequenceTypeSpiralPublicTool.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralToolsSeedAgent) = (
+            FfiConverterString.allocationSize(value.`agentUserId`) +
+            FfiConverterString.allocationSize(value.`ownerUserId`) +
+            FfiConverterSequenceTypeSpiralPublicTool.allocationSize(value.`tools`)
+    )
+
+    override fun write(value: SpiralToolsSeedAgent, buf: ByteBuffer) {
+            FfiConverterString.write(value.`agentUserId`, buf)
+            FfiConverterString.write(value.`ownerUserId`, buf)
+            FfiConverterSequenceTypeSpiralPublicTool.write(value.`tools`, buf)
+    }
+}
+
+
+
+/**
+ * What the app does with an answer.
+ */
+data class SpiralVerdict (
+    /**
+     * Write the value that was read; otherwise something newer is held.
+     */
+    var `write`: kotlin.Boolean
+    , 
+    /**
+     * Write the answer's part into what waits.
+     */
+    var `writeNeedsAction`: kotlin.Boolean
+    , 
+    /**
+     * Drop the value held: the agent is gone.
+     */
+    var `gone`: kotlin.Boolean
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralVerdict: FfiConverterRustBuffer<SpiralVerdict> {
+    override fun read(buf: ByteBuffer): SpiralVerdict {
+        return SpiralVerdict(
+            FfiConverterBoolean.read(buf),
+            FfiConverterBoolean.read(buf),
+            FfiConverterBoolean.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralVerdict) = (
+            FfiConverterBoolean.allocationSize(value.`write`) +
+            FfiConverterBoolean.allocationSize(value.`writeNeedsAction`) +
+            FfiConverterBoolean.allocationSize(value.`gone`)
+    )
+
+    override fun write(value: SpiralVerdict, buf: ByteBuffer) {
+            FfiConverterBoolean.write(value.`write`, buf)
+            FfiConverterBoolean.write(value.`writeNeedsAction`, buf)
+            FfiConverterBoolean.write(value.`gone`, buf)
+    }
+}
+
+
+
+/**
+ * When the host started on a post's write, for its send's bound: the host's
+ * `apply` of the write (`started_at`) and the time it calls the send
+ * (`now_s`), both seconds of the monotonic clock `SpiralPostTouches` is
+ * stamped with, which counts the time the phone sleeps:
+ * `SystemClock.elapsedRealtime()` on Android, `CLOCK_MONOTONIC` on iOS (the
+ * clock of `ContinuousClock`, in seconds since one fixed instant of it). The
+ * bound ends at `started_at` plus 29 s. A pair that isn't two times (finite,
+ * at or above zero) with `now_s` at or after `started_at` counts as starting
+ * now.
+ */
+data class SpiralWriteStart (
+    var `startedAt`: kotlin.Double
+    , 
+    var `nowS`: kotlin.Double
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralWriteStart: FfiConverterRustBuffer<SpiralWriteStart> {
+    override fun read(buf: ByteBuffer): SpiralWriteStart {
+        return SpiralWriteStart(
+            FfiConverterDouble.read(buf),
+            FfiConverterDouble.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralWriteStart) = (
+            FfiConverterDouble.allocationSize(value.`startedAt`) +
+            FfiConverterDouble.allocationSize(value.`nowS`)
+    )
+
+    override fun write(value: SpiralWriteStart, buf: ByteBuffer) {
+            FfiConverterDouble.write(value.`startedAt`, buf)
+            FfiConverterDouble.write(value.`nowS`, buf)
+    }
+}
+
+
+
+/**
+ * A write's summary as it goes out, and whom it pushes.
+ */
+data class SpiralWriteSummary (
+    /**
+     * The summary to build the action with, compact JSON: equal to the one
+     * given as JSON, keys sorted, unless an untouched write narrowed it;
+     * none without one.
+     */
+    var `summaryJson`: kotlin.String?
+    , 
+    /**
+     * Whom the action mentions: pass to `spiral_build_action`, and keep on
+     * the write's `SpiralPendingWrite`.
+     */
+    var `mentions`: List<kotlin.String>
+    , 
+    /**
+     * The event IDs of the moves the write answers that no write on the way
+     * answers yet: keep on the write's `SpiralPendingWrite`.
+     */
+    var `answers`: List<kotlin.String>
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralWriteSummary: FfiConverterRustBuffer<SpiralWriteSummary> {
+    override fun read(buf: ByteBuffer): SpiralWriteSummary {
+        return SpiralWriteSummary(
+            FfiConverterOptionalString.read(buf),
+            FfiConverterSequenceString.read(buf),
+            FfiConverterSequenceString.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralWriteSummary) = (
+            FfiConverterOptionalString.allocationSize(value.`summaryJson`) +
+            FfiConverterSequenceString.allocationSize(value.`mentions`) +
+            FfiConverterSequenceString.allocationSize(value.`answers`)
+    )
+
+    override fun write(value: SpiralWriteSummary, buf: ByteBuffer) {
+            FfiConverterOptionalString.write(value.`summaryJson`, buf)
+            FfiConverterSequenceString.write(value.`mentions`, buf)
+            FfiConverterSequenceString.write(value.`answers`, buf)
     }
 }
 
@@ -58784,6 +69151,115 @@ public object FfiConverterTypeMatrixRtcCallIntent: FfiConverterRustBuffer<Matrix
 
 
 
+
+
+/**
+ * Why [`MatrixRtcSession::join`] failed.
+ */
+sealed class MatrixRtcJoinException: kotlin.Exception() {
+    
+    /**
+     * A ring could not read the room's members to name whom it is for (the
+     * list failed or didn't come within 10 s). Nothing was sent.
+     */
+    class MembersUnavailable(
+        ) : MatrixRtcJoinException() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The join didn't start its ring (or, without one, publish its
+     * membership) within 20 s. It rang nobody, and a membership it may
+     * have published is withdrawn.
+     */
+    class TimedOut(
+        ) : MatrixRtcJoinException() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * Any other failure, with the same withdrawal. A ring request that
+     * failed or didn't answer within its 8 s is one of these: it may have
+     * rung.
+     */
+    class Client(
+        
+        val `source`: ClientException
+        ) : MatrixRtcJoinException() {
+        override val message
+            get() = "source=${ `source` }"
+    }
+    
+
+    
+
+
+    companion object ErrorHandler : UniffiRustCallStatusErrorHandler<MatrixRtcJoinException> {
+        override fun lift(error_buf: RustBuffer.ByValue): MatrixRtcJoinException = FfiConverterTypeMatrixRtcJoinError.lift(error_buf)
+    }
+
+    
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeMatrixRtcJoinError : FfiConverterRustBuffer<MatrixRtcJoinException> {
+    override fun read(buf: ByteBuffer): MatrixRtcJoinException {
+        
+
+        return when(buf.getInt()) {
+            1 -> MatrixRtcJoinException.MembersUnavailable()
+            2 -> MatrixRtcJoinException.TimedOut()
+            3 -> MatrixRtcJoinException.Client(
+                FfiConverterTypeClientError.read(buf),
+                )
+            else -> throw RuntimeException("invalid error enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: MatrixRtcJoinException): ULong {
+        return when(value) {
+            is MatrixRtcJoinException.MembersUnavailable -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is MatrixRtcJoinException.TimedOut -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is MatrixRtcJoinException.Client -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+                + FfiConverterTypeClientError.allocationSize(value.`source`)
+            )
+        }
+    }
+
+    override fun write(value: MatrixRtcJoinException, buf: ByteBuffer) {
+        when(value) {
+            is MatrixRtcJoinException.MembersUnavailable -> {
+                buf.putInt(1)
+                Unit
+            }
+            is MatrixRtcJoinException.TimedOut -> {
+                buf.putInt(2)
+                Unit
+            }
+            is MatrixRtcJoinException.Client -> {
+                buf.putInt(3)
+                FfiConverterTypeClientError.write(value.`source`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+
+}
+
+
+
 /**
  * Why a session ended.
  */
@@ -63160,14 +73636,20 @@ public object FfiConverterTypeQueueWedgeError : FfiConverterRustBuffer<QueueWedg
  * here as an opaque `ClientError::Generic` whose only trace of the reason
  * was a `Debug` string. The three encryption refusals are now the same
  * classification the send queue makes (`QueueWedgeError::from(&Error)`),
- * so a client can resolve them the same way: ignore the unsigned devices,
- * or withdraw verification of a changed identity, then send again.
+ * so a client can resolve them the same way. Outside the send queue there is
+ * no send handle to resend, so the resolve ends in the SDK calls Element's
+ * own resends end in, without the resend: [`Room::ignore_device_trust`]
+ * (`Device::set_local_trust(LocalTrust::Ignored)` for each device named; per
+ * device, for every room) and [`Room::withdraw_verification`]
+ * (`UserIdentity::withdraw_verification`; per user, for every room). Then
+ * the caller sends again itself.
  */
 sealed class RawSendException: kotlin.Exception() {
     
     /**
      * A verified user — the sender included — has devices not signed by
-     * their identity. User ID → device IDs.
+     * their identity. User ID → device IDs. Resolved by
+     * [`Room::ignore_device_trust`] with this map («Send anyway»).
      */
     class InsecureDevices(
         
@@ -63178,7 +73660,9 @@ sealed class RawSendException: kotlin.Exception() {
     }
     
     /**
-     * A user this device had verified has a new identity.
+     * A user this device had verified has a new identity. Resolved by
+     * [`Room::withdraw_verification`] with these users, or by verifying them
+     * again.
      */
     class IdentityViolations(
         
@@ -63189,9 +73673,90 @@ sealed class RawSendException: kotlin.Exception() {
     }
     
     /**
-     * This device is not cross-signed, or cross-signing is not set up.
+     * This device is not cross-signed, or cross-signing is not set up. Only
+     * the person's own verification resolves it: there is no send anyway.
      */
     class CrossVerificationRequired(
+        ) : RawSendException() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * A write's send (`spiral-write-`) may have been sent: a try's request
+     * may have reached the server (a try cut by its timeout or by the bound,
+     * [`WRITE_SEND_BOUND`], 29 s from the host's start; a connection that
+     * broke after it opened; a 5xx), whatever the later tries met (see
+     * `write_failure`), or an earlier call said so (`may_have_sent`). When
+     * every try of every call failed to connect (DNS, a refused or
+     * unreachable host: offline), the send is `Generic`, «not sent». The
+     * event may land later. Not «not sent»: answering the post `unavailable`
+     * would make its retry a second move.
+     *
+     * # The host's contract for a post's write (both apps)
+     *
+     * A write the person made is sent under its own transaction ID
+     * (`SpiralPreparedWrite::transaction_id`) and kept on the way
+     * (`SpiralPendingWrite`, among the pending writes every `prepare_write`,
+     * `echo_state` and settle call takes, its `seq` held) until its event is
+     * known or the app lets it go. Letting a write go means: out of the
+     * pending writes, its echo gone at the next fold, its `seq` free again,
+     * nothing kept of it.
+     *
+     * 1. **Sent.** The send answers the event: answer the post as sent; the
+     * write is known by its event ID (`settle_own_write` when it is back).
+     * 2. **Not sent** (`Generic`): answer the post `unavailable` and let the
+     * write go.
+     * 3. **Refused by encryption** (`InsecureDevices`, `IdentityViolations`,
+     * `CrossVerificationRequired`), on a first send: answer the post
+     * `rejected` at once and let the write go. It is never sent again: the
+     * person taps again once the room is resolved. No question, no sheet,
+     * no «move didn't count» line. Show the room's line instead, on every
+     * refused move, one at a time per room: a new one replaces the one
+     * shown. Nothing is compared (users, devices) and nothing said is
+     * remembered. It names the room, never the move, and its one action,
+     * «Review», opens Element's own resolve screen, the path a draft's
+     * refused send already takes. There «Send anyway» for unsigned devices
+     * ends in [`Room::ignore_device_trust`], and for a changed identity the
+     * person withdraws the verification ([`Room::withdraw_verification`])
+     * or verifies again; for `CrossVerificationRequired` the person
+     * verifies this session, with no send anyway. Either way the person's
+     * next moves in the room go through until a new change appears. The
+     * refusal says who (users and devices); its words are the app's.
+     * 4. **May have been sent** (`MaybeSent`): answer the post as for a write
+     * sent, keep the write on the way, and mark it maybe sent.
+     * 5. **Send it again** later (on reconnect, within the post's session)
+     * under the same transaction ID with `may_have_sent = true`: the server
+     * returns the one event if it took it and makes it once otherwise. Such
+     * a send answers the event (1), `MaybeSent` again (4), or an encryption
+     * refusal, never «not sent».
+     * 6. **A write marked maybe sent that encryption refuses** stops being
+     * sent: let it go, with nothing said (the post was answered as sent;
+     * the room's line, step 3, is shown as for any refusal). The room
+     * decides: if its event landed, it counts when it arrives, as any
+     * action the room holds; if not, the move the post showed is gone when
+     * the fold reads the room, silently. This is the one known silent case.
+     * The same holds when one call's try lost its answer and a later try of
+     * that call was refused: the post was answered `rejected`, and an event
+     * of it that landed appears when it arrives.
+     * 7. **Its event returns.** After every absorb (the live feed, any read),
+     * ask `SpiralAppPostState::settle_returned_write` for each write on the
+     * way whose event ID the app doesn't know, and do as the outcome says
+     * (`Landed` counts, nothing told; a lost one is sent again once or
+     * refused with the line, as `settle_own_write` answers). A copy under
+     * the same transaction ID after the first is `Duplicate`: redacted, no
+     * move. A write the app let go is never asked about.
+     *
+     * A refusal no longer depends on whether the reader touched the post:
+     * in the swap, the apps' `recentTouch` (Android `SpiralPostActivation`,
+     * iOS `SpiralAppSession`) becomes `SpiralPostTouches::is_recent(now)`.
+     *
+     * The promise lasts as long as the process: the writes on the way are
+     * in memory, and a send cut during its preparation never lands if the
+     * app dies. Reopened, the post reads its state from the room, which
+     * shows what was sent.
+     */
+    class MaybeSent(
         ) : RawSendException() {
         override val message
             get() = ""
@@ -63236,7 +73801,8 @@ public object FfiConverterTypeRawSendError : FfiConverterRustBuffer<RawSendExcep
                 FfiConverterSequenceString.read(buf),
                 )
             3 -> RawSendException.CrossVerificationRequired()
-            4 -> RawSendException.Generic(
+            4 -> RawSendException.MaybeSent()
+            5 -> RawSendException.Generic(
                 FfiConverterString.read(buf),
                 FfiConverterOptionalString.read(buf),
                 )
@@ -63257,6 +73823,10 @@ public object FfiConverterTypeRawSendError : FfiConverterRustBuffer<RawSendExcep
                 + FfiConverterSequenceString.allocationSize(value.`users`)
             )
             is RawSendException.CrossVerificationRequired -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is RawSendException.MaybeSent -> (
                 // Add the size for the Int that specifies the variant plus the size needed for all fields
                 4UL
             )
@@ -63285,8 +73855,12 @@ public object FfiConverterTypeRawSendError : FfiConverterRustBuffer<RawSendExcep
                 buf.putInt(3)
                 Unit
             }
-            is RawSendException.Generic -> {
+            is RawSendException.MaybeSent -> {
                 buf.putInt(4)
+                Unit
+            }
+            is RawSendException.Generic -> {
+                buf.putInt(5)
                 FfiConverterString.write(value.`msg`, buf)
                 FfiConverterOptionalString.write(value.`details`, buf)
                 Unit
@@ -68092,6 +78666,2713 @@ public object FfiConverterTypeSpaceListUpdate : FfiConverterRustBuffer<SpaceList
 
 
 /**
+ * What the Agents tab asks the app to do. Its tickets are its own; a read's
+ * and a wait's are kept apart too.
+ */
+sealed class SpiralAgentsEffect {
+    
+    /**
+     * Read the resource, then `finish`.
+     */
+    data class Read(
+        /**
+         * What.
+         */
+        val `resource`: org.matrix.rustcomponents.sdk.SpiralAgentsResource, 
+        /**
+         * A read's ticket.
+         */
+        val `ticket`: kotlin.ULong, 
+        /**
+         * Rows to ask for, where that is asked.
+         */
+        val `limit`: kotlin.UInt?) : SpiralAgentsEffect()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Wait, then `retry_due`.
+     */
+    data class Retry(
+        /**
+         * What waits.
+         */
+        val `resource`: org.matrix.rustcomponents.sdk.SpiralAgentsResource, 
+        /**
+         * A wait's ticket.
+         */
+        val `ticket`: kotlin.ULong, 
+        /**
+         * How long.
+         */
+        val `afterMs`: kotlin.ULong) : SpiralAgentsEffect()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * The wait is over before its time.
+     */
+    data class CancelRetry(
+        /**
+         * What waited.
+         */
+        val `resource`: org.matrix.rustcomponents.sdk.SpiralAgentsResource, 
+        /**
+         * The wait's ticket.
+         */
+        val `ticket`: kotlin.ULong) : SpiralAgentsEffect()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAgentsEffect : FfiConverterRustBuffer<SpiralAgentsEffect>{
+    override fun read(buf: ByteBuffer): SpiralAgentsEffect {
+        return when(buf.getInt()) {
+            1 -> SpiralAgentsEffect.Read(
+                FfiConverterTypeSpiralAgentsResource.read(buf),
+                FfiConverterULong.read(buf),
+                FfiConverterOptionalUInt.read(buf),
+                )
+            2 -> SpiralAgentsEffect.Retry(
+                FfiConverterTypeSpiralAgentsResource.read(buf),
+                FfiConverterULong.read(buf),
+                FfiConverterULong.read(buf),
+                )
+            3 -> SpiralAgentsEffect.CancelRetry(
+                FfiConverterTypeSpiralAgentsResource.read(buf),
+                FfiConverterULong.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralAgentsEffect): ULong = when(value) {
+        is SpiralAgentsEffect.Read -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralAgentsResource.allocationSize(value.`resource`)
+                + FfiConverterULong.allocationSize(value.`ticket`)
+                + FfiConverterOptionalUInt.allocationSize(value.`limit`)
+            )
+        }
+        is SpiralAgentsEffect.Retry -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralAgentsResource.allocationSize(value.`resource`)
+                + FfiConverterULong.allocationSize(value.`ticket`)
+                + FfiConverterULong.allocationSize(value.`afterMs`)
+            )
+        }
+        is SpiralAgentsEffect.CancelRetry -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralAgentsResource.allocationSize(value.`resource`)
+                + FfiConverterULong.allocationSize(value.`ticket`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralAgentsEffect, buf: ByteBuffer) {
+        when(value) {
+            is SpiralAgentsEffect.Read -> {
+                buf.putInt(1)
+                FfiConverterTypeSpiralAgentsResource.write(value.`resource`, buf)
+                FfiConverterULong.write(value.`ticket`, buf)
+                FfiConverterOptionalUInt.write(value.`limit`, buf)
+                Unit
+            }
+            is SpiralAgentsEffect.Retry -> {
+                buf.putInt(2)
+                FfiConverterTypeSpiralAgentsResource.write(value.`resource`, buf)
+                FfiConverterULong.write(value.`ticket`, buf)
+                FfiConverterULong.write(value.`afterMs`, buf)
+                Unit
+            }
+            is SpiralAgentsEffect.CancelRetry -> {
+                buf.putInt(3)
+                FfiConverterTypeSpiralAgentsResource.write(value.`resource`, buf)
+                FfiConverterULong.write(value.`ticket`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * How a read ended.
+ */
+sealed class SpiralAgentsOutcome {
+    
+    /**
+     * It was read.
+     */
+    data class Read(
+        /**
+         * The rows of a page that grows; 0 for anything else.
+         */
+        val `rows`: kotlin.UInt) : SpiralAgentsOutcome()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Part of it was read: to be shown and read again.
+     */
+    object PartlyRead : SpiralAgentsOutcome()
+    
+    
+    /**
+     * It is not there.
+     */
+    object NotFound : SpiralAgentsOutcome()
+    
+    
+    /**
+     * No answer.
+     */
+    data class Failed(
+        /**
+         * The app's own name of the failure. Two names mean something to the
+         * core: `forbidden` (a `403`) and `not_found` (a `404`) are final, so
+         * no wait of the core's follows; a Retry or the next show reads again.
+         */
+        val `code`: kotlin.String) : SpiralAgentsOutcome()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * No answer, after the app's own requests tried it again (the tools
+     * catalog's `503`): no wait of the core's follows.
+     */
+    data class FailedAfterRetries(
+        /**
+         * The app's own name of the failure.
+         */
+        val `code`: kotlin.String) : SpiralAgentsOutcome()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAgentsOutcome : FfiConverterRustBuffer<SpiralAgentsOutcome>{
+    override fun read(buf: ByteBuffer): SpiralAgentsOutcome {
+        return when(buf.getInt()) {
+            1 -> SpiralAgentsOutcome.Read(
+                FfiConverterUInt.read(buf),
+                )
+            2 -> SpiralAgentsOutcome.PartlyRead
+            3 -> SpiralAgentsOutcome.NotFound
+            4 -> SpiralAgentsOutcome.Failed(
+                FfiConverterString.read(buf),
+                )
+            5 -> SpiralAgentsOutcome.FailedAfterRetries(
+                FfiConverterString.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralAgentsOutcome): ULong = when(value) {
+        is SpiralAgentsOutcome.Read -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterUInt.allocationSize(value.`rows`)
+            )
+        }
+        is SpiralAgentsOutcome.PartlyRead -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralAgentsOutcome.NotFound -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralAgentsOutcome.Failed -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`code`)
+            )
+        }
+        is SpiralAgentsOutcome.FailedAfterRetries -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`code`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralAgentsOutcome, buf: ByteBuffer) {
+        when(value) {
+            is SpiralAgentsOutcome.Read -> {
+                buf.putInt(1)
+                FfiConverterUInt.write(value.`rows`, buf)
+                Unit
+            }
+            is SpiralAgentsOutcome.PartlyRead -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralAgentsOutcome.NotFound -> {
+                buf.putInt(3)
+                Unit
+            }
+            is SpiralAgentsOutcome.Failed -> {
+                buf.putInt(4)
+                FfiConverterString.write(value.`code`, buf)
+                Unit
+            }
+            is SpiralAgentsOutcome.FailedAfterRetries -> {
+                buf.putInt(5)
+                FfiConverterString.write(value.`code`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * What the Agents tab reads. Ids of agents are lower-case.
+ */
+sealed class SpiralAgentsResource {
+    
+    /**
+     * The spaces and their agent cards.
+     */
+    object Spaces : SpiralAgentsResource()
+    
+    
+    /**
+     * One agent's read model, rooms and pending verifications.
+     */
+    data class Agent(
+        /**
+         * The agent.
+         */
+        val `agent`: kotlin.String) : SpiralAgentsResource()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * One agent's activity.
+     */
+    data class Activity(
+        /**
+         * The agent.
+         */
+        val `agent`: kotlin.String, 
+        /**
+         * The app's name of the filter.
+         */
+        val `filter`: kotlin.String) : SpiralAgentsResource()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * One agent's usage.
+     */
+    data class Usage(
+        /**
+         * The agent.
+         */
+        val `agent`: kotlin.String) : SpiralAgentsResource()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Whom one agent's owner blocked.
+     */
+    data class Blocks(
+        /**
+         * The agent.
+         */
+        val `agent`: kotlin.String) : SpiralAgentsResource()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * One agent's outreach.
+     */
+    data class Outreach(
+        /**
+         * The agent.
+         */
+        val `agent`: kotlin.String, 
+        /**
+         * The status asked for; `None` for all.
+         */
+        val `status`: kotlin.String?) : SpiralAgentsResource()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * What waits for the owner.
+     */
+    object NeedsAction : SpiralAgentsResource()
+    
+    
+    /**
+     * Every agent's activity.
+     */
+    object HubActivity : SpiralAgentsResource()
+    
+    
+    /**
+     * A profile, by MXID.
+     */
+    data class PublicProfile(
+        /**
+         * The MXID.
+         */
+        val `user`: kotlin.String) : SpiralAgentsResource()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * A room's tools.
+     */
+    data class RoomTools(
+        /**
+         * The room.
+         */
+        val `room`: kotlin.String) : SpiralAgentsResource()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * What an agent can do in a room.
+     */
+    data class ToolsCatalog(
+        /**
+         * The agent.
+         */
+        val `agent`: kotlin.String, 
+        /**
+         * The room.
+         */
+        val `room`: kotlin.String) : SpiralAgentsResource()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * The person's AI consent.
+     */
+    object AiConsent : SpiralAgentsResource()
+    
+    
+    /**
+     * What an agent's edit form may hold.
+     */
+    data class EditSchema(
+        /**
+         * The agent.
+         */
+        val `agent`: kotlin.String) : SpiralAgentsResource()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * One approval, as its open card shows it.
+     */
+    data class Approval(
+        /**
+         * The approval's lower-case id.
+         */
+        val `approval`: kotlin.String) : SpiralAgentsResource()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAgentsResource : FfiConverterRustBuffer<SpiralAgentsResource>{
+    override fun read(buf: ByteBuffer): SpiralAgentsResource {
+        return when(buf.getInt()) {
+            1 -> SpiralAgentsResource.Spaces
+            2 -> SpiralAgentsResource.Agent(
+                FfiConverterString.read(buf),
+                )
+            3 -> SpiralAgentsResource.Activity(
+                FfiConverterString.read(buf),
+                FfiConverterString.read(buf),
+                )
+            4 -> SpiralAgentsResource.Usage(
+                FfiConverterString.read(buf),
+                )
+            5 -> SpiralAgentsResource.Blocks(
+                FfiConverterString.read(buf),
+                )
+            6 -> SpiralAgentsResource.Outreach(
+                FfiConverterString.read(buf),
+                FfiConverterOptionalString.read(buf),
+                )
+            7 -> SpiralAgentsResource.NeedsAction
+            8 -> SpiralAgentsResource.HubActivity
+            9 -> SpiralAgentsResource.PublicProfile(
+                FfiConverterString.read(buf),
+                )
+            10 -> SpiralAgentsResource.RoomTools(
+                FfiConverterString.read(buf),
+                )
+            11 -> SpiralAgentsResource.ToolsCatalog(
+                FfiConverterString.read(buf),
+                FfiConverterString.read(buf),
+                )
+            12 -> SpiralAgentsResource.AiConsent
+            13 -> SpiralAgentsResource.EditSchema(
+                FfiConverterString.read(buf),
+                )
+            14 -> SpiralAgentsResource.Approval(
+                FfiConverterString.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralAgentsResource): ULong = when(value) {
+        is SpiralAgentsResource.Spaces -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralAgentsResource.Agent -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`agent`)
+            )
+        }
+        is SpiralAgentsResource.Activity -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`agent`)
+                + FfiConverterString.allocationSize(value.`filter`)
+            )
+        }
+        is SpiralAgentsResource.Usage -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`agent`)
+            )
+        }
+        is SpiralAgentsResource.Blocks -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`agent`)
+            )
+        }
+        is SpiralAgentsResource.Outreach -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`agent`)
+                + FfiConverterOptionalString.allocationSize(value.`status`)
+            )
+        }
+        is SpiralAgentsResource.NeedsAction -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralAgentsResource.HubActivity -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralAgentsResource.PublicProfile -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`user`)
+            )
+        }
+        is SpiralAgentsResource.RoomTools -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`room`)
+            )
+        }
+        is SpiralAgentsResource.ToolsCatalog -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`agent`)
+                + FfiConverterString.allocationSize(value.`room`)
+            )
+        }
+        is SpiralAgentsResource.AiConsent -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralAgentsResource.EditSchema -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`agent`)
+            )
+        }
+        is SpiralAgentsResource.Approval -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`approval`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralAgentsResource, buf: ByteBuffer) {
+        when(value) {
+            is SpiralAgentsResource.Spaces -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralAgentsResource.Agent -> {
+                buf.putInt(2)
+                FfiConverterString.write(value.`agent`, buf)
+                Unit
+            }
+            is SpiralAgentsResource.Activity -> {
+                buf.putInt(3)
+                FfiConverterString.write(value.`agent`, buf)
+                FfiConverterString.write(value.`filter`, buf)
+                Unit
+            }
+            is SpiralAgentsResource.Usage -> {
+                buf.putInt(4)
+                FfiConverterString.write(value.`agent`, buf)
+                Unit
+            }
+            is SpiralAgentsResource.Blocks -> {
+                buf.putInt(5)
+                FfiConverterString.write(value.`agent`, buf)
+                Unit
+            }
+            is SpiralAgentsResource.Outreach -> {
+                buf.putInt(6)
+                FfiConverterString.write(value.`agent`, buf)
+                FfiConverterOptionalString.write(value.`status`, buf)
+                Unit
+            }
+            is SpiralAgentsResource.NeedsAction -> {
+                buf.putInt(7)
+                Unit
+            }
+            is SpiralAgentsResource.HubActivity -> {
+                buf.putInt(8)
+                Unit
+            }
+            is SpiralAgentsResource.PublicProfile -> {
+                buf.putInt(9)
+                FfiConverterString.write(value.`user`, buf)
+                Unit
+            }
+            is SpiralAgentsResource.RoomTools -> {
+                buf.putInt(10)
+                FfiConverterString.write(value.`room`, buf)
+                Unit
+            }
+            is SpiralAgentsResource.ToolsCatalog -> {
+                buf.putInt(11)
+                FfiConverterString.write(value.`agent`, buf)
+                FfiConverterString.write(value.`room`, buf)
+                Unit
+            }
+            is SpiralAgentsResource.AiConsent -> {
+                buf.putInt(12)
+                Unit
+            }
+            is SpiralAgentsResource.EditSchema -> {
+                buf.putInt(13)
+                FfiConverterString.write(value.`agent`, buf)
+                Unit
+            }
+            is SpiralAgentsResource.Approval -> {
+                buf.putInt(14)
+                FfiConverterString.write(value.`approval`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * What a screen follows of the Agents tab.
+ */
+sealed class SpiralAgentsView {
+    
+    /**
+     * Where a resource stands.
+     */
+    data class Resource(
+        /**
+         * Which.
+         */
+        val `resource`: org.matrix.rustcomponents.sdk.SpiralAgentsResource) : SpiralAgentsView()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * The line at the top.
+     */
+    object Status : SpiralAgentsView()
+    
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAgentsView : FfiConverterRustBuffer<SpiralAgentsView>{
+    override fun read(buf: ByteBuffer): SpiralAgentsView {
+        return when(buf.getInt()) {
+            1 -> SpiralAgentsView.Resource(
+                FfiConverterTypeSpiralAgentsResource.read(buf),
+                )
+            2 -> SpiralAgentsView.Status
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralAgentsView): ULong = when(value) {
+        is SpiralAgentsView.Resource -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralAgentsResource.allocationSize(value.`resource`)
+            )
+        }
+        is SpiralAgentsView.Status -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralAgentsView, buf: ByteBuffer) {
+        when(value) {
+            is SpiralAgentsView.Resource -> {
+                buf.putInt(1)
+                FfiConverterTypeSpiralAgentsResource.write(value.`resource`, buf)
+                Unit
+            }
+            is SpiralAgentsView.Status -> {
+                buf.putInt(2)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * What a [`SpiralAgentsView`] shows now.
+ */
+sealed class SpiralAgentsViewValue {
+    
+    /**
+     * A resource.
+     */
+    data class Resource(
+        /**
+         * Loading, loaded or failed.
+         */
+        val `state`: org.matrix.rustcomponents.sdk.SpiralReadState, 
+        /**
+         * A read is on its way.
+         */
+        val `isReading`: kotlin.Boolean, 
+        /**
+         * Why the last read failed, also beside a value.
+         */
+        val `failure`: kotlin.String?) : SpiralAgentsViewValue()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * The line.
+     */
+    data class Status(
+        /**
+         * `None`: no line.
+         */
+        val `status`: org.matrix.rustcomponents.sdk.SpiralSyncStatus?) : SpiralAgentsViewValue()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAgentsViewValue : FfiConverterRustBuffer<SpiralAgentsViewValue>{
+    override fun read(buf: ByteBuffer): SpiralAgentsViewValue {
+        return when(buf.getInt()) {
+            1 -> SpiralAgentsViewValue.Resource(
+                FfiConverterTypeSpiralReadState.read(buf),
+                FfiConverterBoolean.read(buf),
+                FfiConverterOptionalString.read(buf),
+                )
+            2 -> SpiralAgentsViewValue.Status(
+                FfiConverterOptionalTypeSpiralSyncStatus.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralAgentsViewValue): ULong = when(value) {
+        is SpiralAgentsViewValue.Resource -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralReadState.allocationSize(value.`state`)
+                + FfiConverterBoolean.allocationSize(value.`isReading`)
+                + FfiConverterOptionalString.allocationSize(value.`failure`)
+            )
+        }
+        is SpiralAgentsViewValue.Status -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterOptionalTypeSpiralSyncStatus.allocationSize(value.`status`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralAgentsViewValue, buf: ByteBuffer) {
+        when(value) {
+            is SpiralAgentsViewValue.Resource -> {
+                buf.putInt(1)
+                FfiConverterTypeSpiralReadState.write(value.`state`, buf)
+                FfiConverterBoolean.write(value.`isReading`, buf)
+                FfiConverterOptionalString.write(value.`failure`, buf)
+                Unit
+            }
+            is SpiralAgentsViewValue.Status -> {
+                buf.putInt(2)
+                FfiConverterOptionalTypeSpiralSyncStatus.write(value.`status`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+
+
+/**
+ * Why a post's artifact wasn't read.
+ */
+sealed class SpiralArtifactFetchException: kotlin.Exception() {
+    
+    /**
+     * Past `spiral_post_artifact_max_bytes()`: the read stopped there, and
+     * nothing was decrypted. Final: no reader opens it.
+     */
+    class TooLarge(
+        
+        /**
+         * The bytes seen when the read stopped (or the length the server
+         * declared): past the bound, and no more than a lower bound.
+         */
+        val `atLeast`: kotlin.ULong
+        ) : SpiralArtifactFetchException() {
+        override val message
+            get() = "atLeast=${ `atLeast` }"
+    }
+    
+    /**
+     * The server has no such media (`404 M_NOT_FOUND`).
+     */
+    class NotFound(
+        ) : SpiralArtifactFetchException() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The bytes didn't decrypt with the key the post gives, or weren't the
+     * ones its hash names.
+     */
+    class Undecryptable(
+        
+        val `msg`: kotlin.String
+        ) : SpiralArtifactFetchException() {
+        override val message
+            get() = "msg=${ `msg` }"
+    }
+    
+    /**
+     * Anything else: the network, the server, the session, a media not yet
+     * sent. Worth another try later.
+     */
+    class Unavailable(
+        
+        val `msg`: kotlin.String
+        ) : SpiralArtifactFetchException() {
+        override val message
+            get() = "msg=${ `msg` }"
+    }
+    
+
+    
+
+
+    companion object ErrorHandler : UniffiRustCallStatusErrorHandler<SpiralArtifactFetchException> {
+        override fun lift(error_buf: RustBuffer.ByValue): SpiralArtifactFetchException = FfiConverterTypeSpiralArtifactFetchError.lift(error_buf)
+    }
+
+    
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralArtifactFetchError : FfiConverterRustBuffer<SpiralArtifactFetchException> {
+    override fun read(buf: ByteBuffer): SpiralArtifactFetchException {
+        
+
+        return when(buf.getInt()) {
+            1 -> SpiralArtifactFetchException.TooLarge(
+                FfiConverterULong.read(buf),
+                )
+            2 -> SpiralArtifactFetchException.NotFound()
+            3 -> SpiralArtifactFetchException.Undecryptable(
+                FfiConverterString.read(buf),
+                )
+            4 -> SpiralArtifactFetchException.Unavailable(
+                FfiConverterString.read(buf),
+                )
+            else -> throw RuntimeException("invalid error enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralArtifactFetchException): ULong {
+        return when(value) {
+            is SpiralArtifactFetchException.TooLarge -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+                + FfiConverterULong.allocationSize(value.`atLeast`)
+            )
+            is SpiralArtifactFetchException.NotFound -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralArtifactFetchException.Undecryptable -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+                + FfiConverterString.allocationSize(value.`msg`)
+            )
+            is SpiralArtifactFetchException.Unavailable -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+                + FfiConverterString.allocationSize(value.`msg`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralArtifactFetchException, buf: ByteBuffer) {
+        when(value) {
+            is SpiralArtifactFetchException.TooLarge -> {
+                buf.putInt(1)
+                FfiConverterULong.write(value.`atLeast`, buf)
+                Unit
+            }
+            is SpiralArtifactFetchException.NotFound -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralArtifactFetchException.Undecryptable -> {
+                buf.putInt(3)
+                FfiConverterString.write(value.`msg`, buf)
+                Unit
+            }
+            is SpiralArtifactFetchException.Unavailable -> {
+                buf.putInt(4)
+                FfiConverterString.write(value.`msg`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+
+}
+
+
+
+
+
+/**
+ * Why packed bytes are not an artifact to mount. Every refusal is final:
+ * the same bytes are refused the same way on every phone, every time.
+ */
+sealed class SpiralArtifactRefusal: kotlin.Exception() {
+    
+    /**
+     * Past 2 MiB (`spiral_post_artifact_max_bytes`); nothing else was
+     * looked at.
+     */
+    class TooLarge(
+        
+        val `byteCount`: kotlin.ULong
+        ) : SpiralArtifactRefusal() {
+        override val message
+            get() = "byteCount=${ `byteCount` }"
+    }
+    
+    /**
+     * Not the bytes the post names; nothing was read.
+     */
+    class DigestMismatch(
+        ) : SpiralArtifactRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The digest matched, and the bytes are not a container.
+     */
+    class NotAContainer(
+        
+        val `reason`: SpiralContainerFault
+        ) : SpiralArtifactRefusal() {
+        override val message
+            get() = "reason=${ `reason` }"
+    }
+    
+    /**
+     * The digest matched, and the manifest is not UTF-8, not JSON as the
+     * posts read it, not an object, or names no entry that is one plain
+     * file name.
+     */
+    class ManifestUnreadable(
+        ) : SpiralArtifactRefusal() {
+        override val message
+            get() = ""
+    }
+    
+
+    
+
+
+    companion object ErrorHandler : UniffiRustCallStatusErrorHandler<SpiralArtifactRefusal> {
+        override fun lift(error_buf: RustBuffer.ByValue): SpiralArtifactRefusal = FfiConverterTypeSpiralArtifactRefusal.lift(error_buf)
+    }
+
+    
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralArtifactRefusal : FfiConverterRustBuffer<SpiralArtifactRefusal> {
+    override fun read(buf: ByteBuffer): SpiralArtifactRefusal {
+        
+
+        return when(buf.getInt()) {
+            1 -> SpiralArtifactRefusal.TooLarge(
+                FfiConverterULong.read(buf),
+                )
+            2 -> SpiralArtifactRefusal.DigestMismatch()
+            3 -> SpiralArtifactRefusal.NotAContainer(
+                FfiConverterTypeSpiralContainerFault.read(buf),
+                )
+            4 -> SpiralArtifactRefusal.ManifestUnreadable()
+            else -> throw RuntimeException("invalid error enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralArtifactRefusal): ULong {
+        return when(value) {
+            is SpiralArtifactRefusal.TooLarge -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+                + FfiConverterULong.allocationSize(value.`byteCount`)
+            )
+            is SpiralArtifactRefusal.DigestMismatch -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralArtifactRefusal.NotAContainer -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+                + FfiConverterTypeSpiralContainerFault.allocationSize(value.`reason`)
+            )
+            is SpiralArtifactRefusal.ManifestUnreadable -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralArtifactRefusal, buf: ByteBuffer) {
+        when(value) {
+            is SpiralArtifactRefusal.TooLarge -> {
+                buf.putInt(1)
+                FfiConverterULong.write(value.`byteCount`, buf)
+                Unit
+            }
+            is SpiralArtifactRefusal.DigestMismatch -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralArtifactRefusal.NotAContainer -> {
+                buf.putInt(3)
+                FfiConverterTypeSpiralContainerFault.write(value.`reason`, buf)
+                Unit
+            }
+            is SpiralArtifactRefusal.ManifestUnreadable -> {
+                buf.putInt(4)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+
+}
+
+
+
+/**
+ * Whom a tool applies to. `Unknown` is a scope this build can't read in
+ * full: never anyone, and its tool isn't edited (A1).
+ */
+sealed class SpiralAudienceScope {
+    
+    object Anyone : SpiralAudienceScope()
+    
+    
+    object OwnerOnly : SpiralAudienceScope()
+    
+    
+    object NonSelfNonOwner : SpiralAudienceScope()
+    
+    
+    data class SpecificSenders(
+        val `members`: List<kotlin.String>) : SpiralAudienceScope()
+        
+    {
+        
+
+        companion object
+    }
+    
+    data class EveryoneExcept(
+        val `members`: List<kotlin.String>) : SpiralAudienceScope()
+        
+    {
+        
+
+        companion object
+    }
+    
+    data class Unknown(
+        val `tag`: kotlin.String, 
+        val `members`: List<kotlin.String>) : SpiralAudienceScope()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAudienceScope : FfiConverterRustBuffer<SpiralAudienceScope>{
+    override fun read(buf: ByteBuffer): SpiralAudienceScope {
+        return when(buf.getInt()) {
+            1 -> SpiralAudienceScope.Anyone
+            2 -> SpiralAudienceScope.OwnerOnly
+            3 -> SpiralAudienceScope.NonSelfNonOwner
+            4 -> SpiralAudienceScope.SpecificSenders(
+                FfiConverterSequenceString.read(buf),
+                )
+            5 -> SpiralAudienceScope.EveryoneExcept(
+                FfiConverterSequenceString.read(buf),
+                )
+            6 -> SpiralAudienceScope.Unknown(
+                FfiConverterString.read(buf),
+                FfiConverterSequenceString.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralAudienceScope): ULong = when(value) {
+        is SpiralAudienceScope.Anyone -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralAudienceScope.OwnerOnly -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralAudienceScope.NonSelfNonOwner -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralAudienceScope.SpecificSenders -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterSequenceString.allocationSize(value.`members`)
+            )
+        }
+        is SpiralAudienceScope.EveryoneExcept -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterSequenceString.allocationSize(value.`members`)
+            )
+        }
+        is SpiralAudienceScope.Unknown -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`tag`)
+                + FfiConverterSequenceString.allocationSize(value.`members`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralAudienceScope, buf: ByteBuffer) {
+        when(value) {
+            is SpiralAudienceScope.Anyone -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralAudienceScope.OwnerOnly -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralAudienceScope.NonSelfNonOwner -> {
+                buf.putInt(3)
+                Unit
+            }
+            is SpiralAudienceScope.SpecificSenders -> {
+                buf.putInt(4)
+                FfiConverterSequenceString.write(value.`members`, buf)
+                Unit
+            }
+            is SpiralAudienceScope.EveryoneExcept -> {
+                buf.putInt(5)
+                FfiConverterSequenceString.write(value.`members`, buf)
+                Unit
+            }
+            is SpiralAudienceScope.Unknown -> {
+                buf.putInt(6)
+                FfiConverterString.write(value.`tag`, buf)
+                FfiConverterSequenceString.write(value.`members`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * What the bell counts.
+ */
+
+enum class SpiralBadge {
+    
+    /**
+     * Unread activity.
+     */
+    ACTIVITY,
+    /**
+     * Unread notices.
+     */
+    NOTICES;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralBadge: FfiConverterRustBuffer<SpiralBadge> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralBadge.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralBadge) = 4UL
+
+    override fun write(value: SpiralBadge, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
+ * Why a request failed, as the shell reads it.
+ */
+
+enum class SpiralBridgeCode {
+    
+    /**
+     * A write lost a race: read again and retry.
+     */
+    CONFLICT,
+    /**
+     * The post or its mount is gone.
+     */
+    GONE,
+    /**
+     * Well formed and refused.
+     */
+    REJECTED,
+    /**
+     * Not now: offline, torn down, not read yet.
+     */
+    UNAVAILABLE,
+    /**
+     * The post holds as many actions as a reader keeps.
+     */
+    FULL;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralBridgeCode: FfiConverterRustBuffer<SpiralBridgeCode> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralBridgeCode.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralBridgeCode) = 4UL
+
+    override fun write(value: SpiralBridgeCode, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
+ * How a haptic feels; an unknown name was read as `Light`.
+ */
+
+enum class SpiralBridgeHapticStrength {
+    
+    LIGHT,
+    MEDIUM,
+    HEAVY,
+    SUCCESS,
+    WARNING;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralBridgeHapticStrength: FfiConverterRustBuffer<SpiralBridgeHapticStrength> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralBridgeHapticStrength.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralBridgeHapticStrength) = 4UL
+
+    override fun write(value: SpiralBridgeHapticStrength, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
+ * What a post's request asks the host to do.
+ */
+sealed class SpiralBridgeRequest {
+    
+    /**
+     * `app.context.read`.
+     */
+    object AppContext : SpiralBridgeRequest()
+    
+    
+    /**
+     * `members.basic.read`.
+     */
+    object Members : SpiralBridgeRequest()
+    
+    
+    /**
+     * `state.shared.read`.
+     */
+    object SharedRead : SpiralBridgeRequest()
+    
+    
+    /**
+     * `state.shared.write`: `op_json` for `prepare_write`, written compact
+     * with sorted keys, and the `summary` object written the same way, if
+     * there is one.
+     */
+    data class SharedWrite(
+        val `opJson`: kotlin.String, 
+        val `summaryJson`: kotlin.String?) : SpiralBridgeRequest()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * `state.private.read`.
+     */
+    object PrivateRead : SpiralBridgeRequest()
+    
+    
+    /**
+     * `state.private.write`: the state to keep, as measured; what is read
+     * back.
+     */
+    data class PrivateWrite(
+        val `stateJson`: kotlin.String) : SpiralBridgeRequest()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * `time.read`: answer with `spiral_post_time`.
+     */
+    object Time : SpiralBridgeRequest()
+    
+    
+    /**
+     * `ui.haptic`, within the host's own bucket.
+     */
+    data class Haptic(
+        val `strength`: org.matrix.rustcomponents.sdk.SpiralBridgeHapticStrength) : SpiralBridgeRequest()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * `ui.expand`, if a touch backs it.
+     */
+    object Expand : SpiralBridgeRequest()
+    
+    
+    /**
+     * Refused: send `reply_json` back as it is.
+     */
+    data class Refused(
+        val `replyJson`: kotlin.String) : SpiralBridgeRequest()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralBridgeRequest : FfiConverterRustBuffer<SpiralBridgeRequest>{
+    override fun read(buf: ByteBuffer): SpiralBridgeRequest {
+        return when(buf.getInt()) {
+            1 -> SpiralBridgeRequest.AppContext
+            2 -> SpiralBridgeRequest.Members
+            3 -> SpiralBridgeRequest.SharedRead
+            4 -> SpiralBridgeRequest.SharedWrite(
+                FfiConverterString.read(buf),
+                FfiConverterOptionalString.read(buf),
+                )
+            5 -> SpiralBridgeRequest.PrivateRead
+            6 -> SpiralBridgeRequest.PrivateWrite(
+                FfiConverterString.read(buf),
+                )
+            7 -> SpiralBridgeRequest.Time
+            8 -> SpiralBridgeRequest.Haptic(
+                FfiConverterTypeSpiralBridgeHapticStrength.read(buf),
+                )
+            9 -> SpiralBridgeRequest.Expand
+            10 -> SpiralBridgeRequest.Refused(
+                FfiConverterString.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralBridgeRequest): ULong = when(value) {
+        is SpiralBridgeRequest.AppContext -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralBridgeRequest.Members -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralBridgeRequest.SharedRead -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralBridgeRequest.SharedWrite -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`opJson`)
+                + FfiConverterOptionalString.allocationSize(value.`summaryJson`)
+            )
+        }
+        is SpiralBridgeRequest.PrivateRead -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralBridgeRequest.PrivateWrite -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`stateJson`)
+            )
+        }
+        is SpiralBridgeRequest.Time -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralBridgeRequest.Haptic -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralBridgeHapticStrength.allocationSize(value.`strength`)
+            )
+        }
+        is SpiralBridgeRequest.Expand -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralBridgeRequest.Refused -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`replyJson`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralBridgeRequest, buf: ByteBuffer) {
+        when(value) {
+            is SpiralBridgeRequest.AppContext -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralBridgeRequest.Members -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralBridgeRequest.SharedRead -> {
+                buf.putInt(3)
+                Unit
+            }
+            is SpiralBridgeRequest.SharedWrite -> {
+                buf.putInt(4)
+                FfiConverterString.write(value.`opJson`, buf)
+                FfiConverterOptionalString.write(value.`summaryJson`, buf)
+                Unit
+            }
+            is SpiralBridgeRequest.PrivateRead -> {
+                buf.putInt(5)
+                Unit
+            }
+            is SpiralBridgeRequest.PrivateWrite -> {
+                buf.putInt(6)
+                FfiConverterString.write(value.`stateJson`, buf)
+                Unit
+            }
+            is SpiralBridgeRequest.Time -> {
+                buf.putInt(7)
+                Unit
+            }
+            is SpiralBridgeRequest.Haptic -> {
+                buf.putInt(8)
+                FfiConverterTypeSpiralBridgeHapticStrength.write(value.`strength`, buf)
+                Unit
+            }
+            is SpiralBridgeRequest.Expand -> {
+                buf.putInt(9)
+                Unit
+            }
+            is SpiralBridgeRequest.Refused -> {
+                buf.putInt(10)
+                FfiConverterString.write(value.`replyJson`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * How an arm of the call translation went.
+ */
+sealed class SpiralCallTranslationArm {
+    
+    object Armed : SpiralCallTranslationArm()
+    
+    
+    object AiNotAllowed : SpiralCallTranslationArm()
+    
+    
+    data class Failed(
+        val `error`: org.matrix.rustcomponents.sdk.SpiralToolWriteError) : SpiralCallTranslationArm()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralCallTranslationArm : FfiConverterRustBuffer<SpiralCallTranslationArm>{
+    override fun read(buf: ByteBuffer): SpiralCallTranslationArm {
+        return when(buf.getInt()) {
+            1 -> SpiralCallTranslationArm.Armed
+            2 -> SpiralCallTranslationArm.AiNotAllowed
+            3 -> SpiralCallTranslationArm.Failed(
+                FfiConverterTypeSpiralToolWriteError.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralCallTranslationArm): ULong = when(value) {
+        is SpiralCallTranslationArm.Armed -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralCallTranslationArm.AiNotAllowed -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralCallTranslationArm.Failed -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralToolWriteError.allocationSize(value.`error`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralCallTranslationArm, buf: ByteBuffer) {
+        when(value) {
+            is SpiralCallTranslationArm.Armed -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralCallTranslationArm.AiNotAllowed -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralCallTranslationArm.Failed -> {
+                buf.putInt(3)
+                FfiConverterTypeSpiralToolWriteError.write(value.`error`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * What the app does next in a [`SpiralCallTranslationWrite`].
+ */
+sealed class SpiralCallTranslationStep {
+    
+    /**
+     * Read the room's tools, then `room_read`: first, again after a
+     * duplicate arm, and again before storing translation off.
+     */
+    object ReadRoom : SpiralCallTranslationStep()
+    
+    
+    /**
+     * Arm, then `armed`. On `409 ai-consent-required` ask for the person's
+     * AI consent the app's way, at most once per store, arm again if they
+     * allow, and answer with how that went: `AiNotAllowed` if they don't.
+     */
+    data class Arm(
+        val `agentId`: kotlin.String, 
+        val `language`: kotlin.String, 
+        val `replacesToolId`: kotlin.String?) : SpiralCallTranslationStep()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Turn it off, then `disabled`. Off means off: a store without a server
+     * tool turns off every own agent's live translation in the room, one
+     * `Disable` each; a store that turns it on first turns off every own one
+     * with a blank language.
+     */
+    data class Disable(
+        val `agentId`: kotlin.String, 
+        val `toolId`: kotlin.String) : SpiralCallTranslationStep()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Keep `listen_language` on the device, or clear it: stored.
+     */
+    data class Store(
+        val `listenLanguage`: kotlin.String?) : SpiralCallTranslationStep()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * The person didn't allow AI: nothing on the device, nothing said.
+     */
+    object AiNotAllowed : SpiralCallTranslationStep()
+    
+    
+    /**
+     * Failed: nothing on the device.
+     */
+    object Failed : SpiralCallTranslationStep()
+    
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralCallTranslationStep : FfiConverterRustBuffer<SpiralCallTranslationStep>{
+    override fun read(buf: ByteBuffer): SpiralCallTranslationStep {
+        return when(buf.getInt()) {
+            1 -> SpiralCallTranslationStep.ReadRoom
+            2 -> SpiralCallTranslationStep.Arm(
+                FfiConverterString.read(buf),
+                FfiConverterString.read(buf),
+                FfiConverterOptionalString.read(buf),
+                )
+            3 -> SpiralCallTranslationStep.Disable(
+                FfiConverterString.read(buf),
+                FfiConverterString.read(buf),
+                )
+            4 -> SpiralCallTranslationStep.Store(
+                FfiConverterOptionalString.read(buf),
+                )
+            5 -> SpiralCallTranslationStep.AiNotAllowed
+            6 -> SpiralCallTranslationStep.Failed
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralCallTranslationStep): ULong = when(value) {
+        is SpiralCallTranslationStep.ReadRoom -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralCallTranslationStep.Arm -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`agentId`)
+                + FfiConverterString.allocationSize(value.`language`)
+                + FfiConverterOptionalString.allocationSize(value.`replacesToolId`)
+            )
+        }
+        is SpiralCallTranslationStep.Disable -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`agentId`)
+                + FfiConverterString.allocationSize(value.`toolId`)
+            )
+        }
+        is SpiralCallTranslationStep.Store -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterOptionalString.allocationSize(value.`listenLanguage`)
+            )
+        }
+        is SpiralCallTranslationStep.AiNotAllowed -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralCallTranslationStep.Failed -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralCallTranslationStep, buf: ByteBuffer) {
+        when(value) {
+            is SpiralCallTranslationStep.ReadRoom -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralCallTranslationStep.Arm -> {
+                buf.putInt(2)
+                FfiConverterString.write(value.`agentId`, buf)
+                FfiConverterString.write(value.`language`, buf)
+                FfiConverterOptionalString.write(value.`replacesToolId`, buf)
+                Unit
+            }
+            is SpiralCallTranslationStep.Disable -> {
+                buf.putInt(3)
+                FfiConverterString.write(value.`agentId`, buf)
+                FfiConverterString.write(value.`toolId`, buf)
+                Unit
+            }
+            is SpiralCallTranslationStep.Store -> {
+                buf.putInt(4)
+                FfiConverterOptionalString.write(value.`listenLanguage`, buf)
+                Unit
+            }
+            is SpiralCallTranslationStep.AiNotAllowed -> {
+                buf.putInt(5)
+                Unit
+            }
+            is SpiralCallTranslationStep.Failed -> {
+                buf.putInt(6)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * One fact on a post's page, from the closed set the shell's
+ * `catalog-facts.mjs` keeps.
+ */
+
+enum class SpiralCatalogFact {
+    
+    /**
+     * Each plays alone; the chat keeps the table.
+     */
+    PLAYERS_SOLO,
+    /**
+     * Two take the seats, anyone in the chat can watch.
+     */
+    PLAYERS_TWO,
+    /**
+     * The whole chat takes part.
+     */
+    PLAYERS_GROUP,
+    /**
+     * A move or an answer stays hidden until everyone has chosen.
+     */
+    SEALED,
+    /**
+     * The same, on a template for two: until both have chosen.
+     */
+    SEALED_TWO,
+    /**
+     * Something only one person sees.
+     */
+    SECRET,
+    /**
+     * Players take turns.
+     */
+    TURNS,
+    /**
+     * It changes on every phone at once.
+     */
+    LIVE,
+    /**
+     * One result, the same on every phone.
+     */
+    SAME_FOR_ALL,
+    /**
+     * A score that stays in the chat.
+     */
+    SCORE,
+    /**
+     * The chat's people are the content.
+     */
+    NAMES,
+    /**
+     * The agent fills it in first.
+     */
+    AGENT_FILLS,
+    /**
+     * Everyone sees who chose what.
+     */
+    SHOWN,
+    /**
+     * Everyone adds their own to one shared thing.
+     */
+    TOGETHER;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralCatalogFact: FfiConverterRustBuffer<SpiralCatalogFact> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralCatalogFact.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralCatalogFact) = 4UL
+
+    override fun write(value: SpiralCatalogFact, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+
+
+/**
+ * Why `index.json` gives no catalogue.
+ */
+sealed class SpiralCatalogRefusal: kotlin.Exception() {
+    
+    /**
+     * Its format is newer than this build reads: ask for an update.
+     */
+    class NewerFormat(
+        ) : SpiralCatalogRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * It is not a catalogue this build reads: a failed load.
+     */
+    class Unreadable(
+        ) : SpiralCatalogRefusal() {
+        override val message
+            get() = ""
+    }
+    
+
+    
+
+
+    companion object ErrorHandler : UniffiRustCallStatusErrorHandler<SpiralCatalogRefusal> {
+        override fun lift(error_buf: RustBuffer.ByValue): SpiralCatalogRefusal = FfiConverterTypeSpiralCatalogRefusal.lift(error_buf)
+    }
+
+    
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralCatalogRefusal : FfiConverterRustBuffer<SpiralCatalogRefusal> {
+    override fun read(buf: ByteBuffer): SpiralCatalogRefusal {
+        
+
+        return when(buf.getInt()) {
+            1 -> SpiralCatalogRefusal.NewerFormat()
+            2 -> SpiralCatalogRefusal.Unreadable()
+            else -> throw RuntimeException("invalid error enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralCatalogRefusal): ULong {
+        return when(value) {
+            is SpiralCatalogRefusal.NewerFormat -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralCatalogRefusal.Unreadable -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralCatalogRefusal, buf: ByteBuffer) {
+        when(value) {
+            is SpiralCatalogRefusal.NewerFormat -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralCatalogRefusal.Unreadable -> {
+                buf.putInt(2)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+
+}
+
+
+
+/**
+ * What a catalogue link's template id is to this build.
+ */
+sealed class SpiralCatalogResolution {
+    
+    /**
+     * A template it runs: open its page when a shelf holds it.
+     */
+    data class Template(
+        val `item`: org.matrix.rustcomponents.sdk.SpiralCatalogItem) : SpiralCatalogResolution()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * In the catalogue, for a runtime this build doesn't play: ask for an
+     * update rather than say it is gone.
+     */
+    object NeedsNewerApp : SpiralCatalogResolution()
+    
+    
+    /**
+     * Not in the catalogue (any more).
+     */
+    object Unknown : SpiralCatalogResolution()
+    
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralCatalogResolution : FfiConverterRustBuffer<SpiralCatalogResolution>{
+    override fun read(buf: ByteBuffer): SpiralCatalogResolution {
+        return when(buf.getInt()) {
+            1 -> SpiralCatalogResolution.Template(
+                FfiConverterTypeSpiralCatalogItem.read(buf),
+                )
+            2 -> SpiralCatalogResolution.NeedsNewerApp
+            3 -> SpiralCatalogResolution.Unknown
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralCatalogResolution): ULong = when(value) {
+        is SpiralCatalogResolution.Template -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralCatalogItem.allocationSize(value.`item`)
+            )
+        }
+        is SpiralCatalogResolution.NeedsNewerApp -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralCatalogResolution.Unknown -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralCatalogResolution, buf: ByteBuffer) {
+        when(value) {
+            is SpiralCatalogResolution.Template -> {
+                buf.putInt(1)
+                FfiConverterTypeSpiralCatalogItem.write(value.`item`, buf)
+                Unit
+            }
+            is SpiralCatalogResolution.NeedsNewerApp -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralCatalogResolution.Unknown -> {
+                buf.putInt(3)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * What makes packed bytes not a container.
+ */
+
+enum class SpiralContainerFault {
+    
+    /**
+     * They don't start with `SPIRALv1\n`.
+     */
+    WRONG_MAGIC,
+    /**
+     * A name or a byte count has no newline after it, or a body runs past
+     * the end.
+     */
+    TRUNCATED,
+    /**
+     * A byte count is not `0` or a digit 1 to 9 followed by digits, or has
+     * more than seven digits.
+     */
+    BYTE_COUNT,
+    /**
+     * The first entry is not `manifest.json`.
+     */
+    MANIFEST_NOT_FIRST,
+    /**
+     * The manifest's byte count is past 16 KiB; it was not read.
+     */
+    MANIFEST_TOO_LARGE,
+    /**
+     * The second entry is not the one the manifest names.
+     */
+    ENTRY_NOT_NAMED,
+    /**
+     * Bytes follow the second entry.
+     */
+    TRAILING_BYTES,
+    /**
+     * The entry's bytes are not UTF-8.
+     */
+    SOURCE_NOT_UTF8;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralContainerFault: FfiConverterRustBuffer<SpiralContainerFault> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralContainerFault.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralContainerFault) = 4UL
+
+    override fun write(value: SpiralContainerFault, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
+ * The answer to a comment sent.
+ */
+sealed class SpiralCreateCommentAnswer {
+    
+    /**
+     * The comment as the server made it.
+     */
+    data class Made(
+        /**
+         * Its values.
+         */
+        val `comment`: org.matrix.rustcomponents.sdk.SpiralCommentValues) : SpiralCreateCommentAnswer()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Refused, or no answer.
+     */
+    data class Failed(
+        /**
+         * The app's own name of the failure.
+         */
+        val `code`: kotlin.String) : SpiralCreateCommentAnswer()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralCreateCommentAnswer : FfiConverterRustBuffer<SpiralCreateCommentAnswer>{
+    override fun read(buf: ByteBuffer): SpiralCreateCommentAnswer {
+        return when(buf.getInt()) {
+            1 -> SpiralCreateCommentAnswer.Made(
+                FfiConverterTypeSpiralCommentValues.read(buf),
+                )
+            2 -> SpiralCreateCommentAnswer.Failed(
+                FfiConverterString.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralCreateCommentAnswer): ULong = when(value) {
+        is SpiralCreateCommentAnswer.Made -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralCommentValues.allocationSize(value.`comment`)
+            )
+        }
+        is SpiralCreateCommentAnswer.Failed -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`code`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralCreateCommentAnswer, buf: ByteBuffer) {
+        when(value) {
+            is SpiralCreateCommentAnswer.Made -> {
+                buf.putInt(1)
+                FfiConverterTypeSpiralCommentValues.write(value.`comment`, buf)
+                Unit
+            }
+            is SpiralCreateCommentAnswer.Failed -> {
+                buf.putInt(2)
+                FfiConverterString.write(value.`code`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * The answer to a post sent.
+ */
+sealed class SpiralCreatePostAnswer {
+    
+    /**
+     * The post as the server made it.
+     */
+    data class Made(
+        /**
+         * Its values.
+         */
+        val `post`: org.matrix.rustcomponents.sdk.SpiralPostValues) : SpiralCreatePostAnswer()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * An earlier text was made with the key.
+     */
+    data class KeyReused(
+        /**
+         * The key this text is sent with from now on.
+         */
+        val `newKey`: kotlin.String) : SpiralCreatePostAnswer()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Refused, or no answer.
+     */
+    data class Failed(
+        /**
+         * The app's own name of the failure.
+         */
+        val `code`: kotlin.String) : SpiralCreatePostAnswer()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralCreatePostAnswer : FfiConverterRustBuffer<SpiralCreatePostAnswer>{
+    override fun read(buf: ByteBuffer): SpiralCreatePostAnswer {
+        return when(buf.getInt()) {
+            1 -> SpiralCreatePostAnswer.Made(
+                FfiConverterTypeSpiralPostValues.read(buf),
+                )
+            2 -> SpiralCreatePostAnswer.KeyReused(
+                FfiConverterString.read(buf),
+                )
+            3 -> SpiralCreatePostAnswer.Failed(
+                FfiConverterString.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralCreatePostAnswer): ULong = when(value) {
+        is SpiralCreatePostAnswer.Made -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralPostValues.allocationSize(value.`post`)
+            )
+        }
+        is SpiralCreatePostAnswer.KeyReused -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`newKey`)
+            )
+        }
+        is SpiralCreatePostAnswer.Failed -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`code`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralCreatePostAnswer, buf: ByteBuffer) {
+        when(value) {
+            is SpiralCreatePostAnswer.Made -> {
+                buf.putInt(1)
+                FfiConverterTypeSpiralPostValues.write(value.`post`, buf)
+                Unit
+            }
+            is SpiralCreatePostAnswer.KeyReused -> {
+                buf.putInt(2)
+                FfiConverterString.write(value.`newKey`, buf)
+                Unit
+            }
+            is SpiralCreatePostAnswer.Failed -> {
+                buf.putInt(3)
+                FfiConverterString.write(value.`code`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * Where something the person sent stands.
+ */
+sealed class SpiralDelivery {
+    
+    /**
+     * On its way.
+     */
+    object Sending : SpiralDelivery()
+    
+    
+    /**
+     * It stays on screen with Retry.
+     */
+    data class Failed(
+        /**
+         * The app's own name of the failure; `abandoned` when its answer will
+         * not come.
+         */
+        val `code`: kotlin.String) : SpiralDelivery()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralDelivery : FfiConverterRustBuffer<SpiralDelivery>{
+    override fun read(buf: ByteBuffer): SpiralDelivery {
+        return when(buf.getInt()) {
+            1 -> SpiralDelivery.Sending
+            2 -> SpiralDelivery.Failed(
+                FfiConverterString.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralDelivery): ULong = when(value) {
+        is SpiralDelivery.Sending -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralDelivery.Failed -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`code`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralDelivery, buf: ByteBuffer) {
+        when(value) {
+            is SpiralDelivery.Sending -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralDelivery.Failed -> {
+                buf.putInt(2)
+                FfiConverterString.write(value.`code`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
  * Why an observed event was delivered.
  */
 
@@ -68138,6 +81419,4504 @@ public object FfiConverterTypeSpiralEventOrigin: FfiConverterRustBuffer<SpiralEv
 }
 
 
+
+
+
+/**
+ * What the feed asks the app to do. Tickets are the feed's own: never give
+ * one to the Agents tab.
+ */
+sealed class SpiralFeedEffect {
+    
+    /**
+     * Read the first page of a list that is shown, then `finish_list`.
+     */
+    data class ReadList(
+        /**
+         * The list.
+         */
+        val `list`: org.matrix.rustcomponents.sdk.SpiralFeedList, 
+        /**
+         * For the answer.
+         */
+        val `ticket`: kotlin.ULong) : SpiralFeedEffect()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Read one post, then `finish_post`.
+     */
+    data class ReadPost(
+        /**
+         * The post.
+         */
+        val `post`: kotlin.String, 
+        /**
+         * For the answer.
+         */
+        val `ticket`: kotlin.ULong) : SpiralFeedEffect()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Read a badge's count, then `finish_badge`.
+     */
+    data class ReadBadge(
+        /**
+         * The badge.
+         */
+        val `badge`: org.matrix.rustcomponents.sdk.SpiralBadge, 
+        /**
+         * For the answer.
+         */
+        val `ticket`: kotlin.ULong) : SpiralFeedEffect()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Send the post of this draft key, then `finish_create_post`.
+     */
+    data class CreatePost(
+        /**
+         * The key.
+         */
+        val `key`: kotlin.String, 
+        /**
+         * For the answer.
+         */
+        val `ticket`: kotlin.ULong) : SpiralFeedEffect()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Send the comment with this key, then `finish_create_comment`.
+     */
+    data class CreateComment(
+        /**
+         * The key.
+         */
+        val `key`: kotlin.String, 
+        /**
+         * The post it is on.
+         */
+        val `post`: kotlin.String, 
+        /**
+         * For the answer.
+         */
+        val `ticket`: kotlin.ULong) : SpiralFeedEffect()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Save the text that had `previous_key` as the draft with `key`, if the
+     * draft is still the one with `previous_key`.
+     */
+    data class SaveDraft(
+        /**
+         * The draft's key.
+         */
+        val `key`: kotlin.String, 
+        /**
+         * The key the text had.
+         */
+        val `previousKey`: kotlin.String) : SpiralFeedEffect()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Delete the draft, if it is the one with this key and holds the row's
+     * text: a longer one the person kept typing stays.
+     */
+    data class DeleteDraft(
+        /**
+         * The draft's key.
+         */
+        val `key`: kotlin.String) : SpiralFeedEffect()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralFeedEffect : FfiConverterRustBuffer<SpiralFeedEffect>{
+    override fun read(buf: ByteBuffer): SpiralFeedEffect {
+        return when(buf.getInt()) {
+            1 -> SpiralFeedEffect.ReadList(
+                FfiConverterTypeSpiralFeedList.read(buf),
+                FfiConverterULong.read(buf),
+                )
+            2 -> SpiralFeedEffect.ReadPost(
+                FfiConverterString.read(buf),
+                FfiConverterULong.read(buf),
+                )
+            3 -> SpiralFeedEffect.ReadBadge(
+                FfiConverterTypeSpiralBadge.read(buf),
+                FfiConverterULong.read(buf),
+                )
+            4 -> SpiralFeedEffect.CreatePost(
+                FfiConverterString.read(buf),
+                FfiConverterULong.read(buf),
+                )
+            5 -> SpiralFeedEffect.CreateComment(
+                FfiConverterString.read(buf),
+                FfiConverterString.read(buf),
+                FfiConverterULong.read(buf),
+                )
+            6 -> SpiralFeedEffect.SaveDraft(
+                FfiConverterString.read(buf),
+                FfiConverterString.read(buf),
+                )
+            7 -> SpiralFeedEffect.DeleteDraft(
+                FfiConverterString.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralFeedEffect): ULong = when(value) {
+        is SpiralFeedEffect.ReadList -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralFeedList.allocationSize(value.`list`)
+                + FfiConverterULong.allocationSize(value.`ticket`)
+            )
+        }
+        is SpiralFeedEffect.ReadPost -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`post`)
+                + FfiConverterULong.allocationSize(value.`ticket`)
+            )
+        }
+        is SpiralFeedEffect.ReadBadge -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralBadge.allocationSize(value.`badge`)
+                + FfiConverterULong.allocationSize(value.`ticket`)
+            )
+        }
+        is SpiralFeedEffect.CreatePost -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`key`)
+                + FfiConverterULong.allocationSize(value.`ticket`)
+            )
+        }
+        is SpiralFeedEffect.CreateComment -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`key`)
+                + FfiConverterString.allocationSize(value.`post`)
+                + FfiConverterULong.allocationSize(value.`ticket`)
+            )
+        }
+        is SpiralFeedEffect.SaveDraft -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`key`)
+                + FfiConverterString.allocationSize(value.`previousKey`)
+            )
+        }
+        is SpiralFeedEffect.DeleteDraft -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`key`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralFeedEffect, buf: ByteBuffer) {
+        when(value) {
+            is SpiralFeedEffect.ReadList -> {
+                buf.putInt(1)
+                FfiConverterTypeSpiralFeedList.write(value.`list`, buf)
+                FfiConverterULong.write(value.`ticket`, buf)
+                Unit
+            }
+            is SpiralFeedEffect.ReadPost -> {
+                buf.putInt(2)
+                FfiConverterString.write(value.`post`, buf)
+                FfiConverterULong.write(value.`ticket`, buf)
+                Unit
+            }
+            is SpiralFeedEffect.ReadBadge -> {
+                buf.putInt(3)
+                FfiConverterTypeSpiralBadge.write(value.`badge`, buf)
+                FfiConverterULong.write(value.`ticket`, buf)
+                Unit
+            }
+            is SpiralFeedEffect.CreatePost -> {
+                buf.putInt(4)
+                FfiConverterString.write(value.`key`, buf)
+                FfiConverterULong.write(value.`ticket`, buf)
+                Unit
+            }
+            is SpiralFeedEffect.CreateComment -> {
+                buf.putInt(5)
+                FfiConverterString.write(value.`key`, buf)
+                FfiConverterString.write(value.`post`, buf)
+                FfiConverterULong.write(value.`ticket`, buf)
+                Unit
+            }
+            is SpiralFeedEffect.SaveDraft -> {
+                buf.putInt(6)
+                FfiConverterString.write(value.`key`, buf)
+                FfiConverterString.write(value.`previousKey`, buf)
+                Unit
+            }
+            is SpiralFeedEffect.DeleteDraft -> {
+                buf.putInt(7)
+                FfiConverterString.write(value.`key`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * A list a screen can show.
+ */
+sealed class SpiralFeedList {
+    
+    /**
+     * Everyone's posts.
+     */
+    object Latest : SpiralFeedList()
+    
+    
+    /**
+     * The person's own posts in every state.
+     */
+    object OwnPosts : SpiralFeedList()
+    
+    
+    /**
+     * One author's posts.
+     */
+    data class Author(
+        /**
+         * The author's MXID.
+         */
+        val `author`: kotlin.String) : SpiralFeedList()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * A post's comments.
+     */
+    data class Comments(
+        /**
+         * The post.
+         */
+        val `post`: kotlin.String) : SpiralFeedList()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Who liked a post.
+     */
+    data class Likers(
+        /**
+         * The post.
+         */
+        val `post`: kotlin.String) : SpiralFeedList()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * The person's activity.
+     */
+    object Activity : SpiralFeedList()
+    
+    
+    /**
+     * The moderation notices.
+     */
+    object Notices : SpiralFeedList()
+    
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralFeedList : FfiConverterRustBuffer<SpiralFeedList>{
+    override fun read(buf: ByteBuffer): SpiralFeedList {
+        return when(buf.getInt()) {
+            1 -> SpiralFeedList.Latest
+            2 -> SpiralFeedList.OwnPosts
+            3 -> SpiralFeedList.Author(
+                FfiConverterString.read(buf),
+                )
+            4 -> SpiralFeedList.Comments(
+                FfiConverterString.read(buf),
+                )
+            5 -> SpiralFeedList.Likers(
+                FfiConverterString.read(buf),
+                )
+            6 -> SpiralFeedList.Activity
+            7 -> SpiralFeedList.Notices
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralFeedList): ULong = when(value) {
+        is SpiralFeedList.Latest -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralFeedList.OwnPosts -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralFeedList.Author -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`author`)
+            )
+        }
+        is SpiralFeedList.Comments -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`post`)
+            )
+        }
+        is SpiralFeedList.Likers -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`post`)
+            )
+        }
+        is SpiralFeedList.Activity -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralFeedList.Notices -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralFeedList, buf: ByteBuffer) {
+        when(value) {
+            is SpiralFeedList.Latest -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralFeedList.OwnPosts -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralFeedList.Author -> {
+                buf.putInt(3)
+                FfiConverterString.write(value.`author`, buf)
+                Unit
+            }
+            is SpiralFeedList.Comments -> {
+                buf.putInt(4)
+                FfiConverterString.write(value.`post`, buf)
+                Unit
+            }
+            is SpiralFeedList.Likers -> {
+                buf.putInt(5)
+                FfiConverterString.write(value.`post`, buf)
+                Unit
+            }
+            is SpiralFeedList.Activity -> {
+                buf.putInt(6)
+                Unit
+            }
+            is SpiralFeedList.Notices -> {
+                buf.putInt(7)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * How a list's read ended, as the app's reconciliation decided it.
+ */
+sealed class SpiralFeedListAnswer {
+    
+    /**
+     * What the list holds now, with what was read for it.
+     */
+    data class Read(
+        /**
+         * The list.
+         */
+        val `list`: org.matrix.rustcomponents.sdk.SpiralFeedListValues, 
+        /**
+         * The posts read for it, their content already with the app.
+         */
+        val `posts`: List<org.matrix.rustcomponents.sdk.SpiralPostValues>, 
+        /**
+         * The comments read for it.
+         */
+        val `comments`: List<org.matrix.rustcomponents.sdk.SpiralCommentValues>, 
+        /**
+         * Posts above the top of Latest that don't move it: for the pill.
+         */
+        val `newPosts`: List<kotlin.String>) : SpiralFeedListAnswer()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Read, and the list stays as it is.
+     */
+    object Kept : SpiralFeedListAnswer()
+    
+    
+    /**
+     * No answer.
+     */
+    object Failed : SpiralFeedListAnswer()
+    
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralFeedListAnswer : FfiConverterRustBuffer<SpiralFeedListAnswer>{
+    override fun read(buf: ByteBuffer): SpiralFeedListAnswer {
+        return when(buf.getInt()) {
+            1 -> SpiralFeedListAnswer.Read(
+                FfiConverterTypeSpiralFeedListValues.read(buf),
+                FfiConverterSequenceTypeSpiralPostValues.read(buf),
+                FfiConverterSequenceTypeSpiralCommentValues.read(buf),
+                FfiConverterSequenceString.read(buf),
+                )
+            2 -> SpiralFeedListAnswer.Kept
+            3 -> SpiralFeedListAnswer.Failed
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralFeedListAnswer): ULong = when(value) {
+        is SpiralFeedListAnswer.Read -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralFeedListValues.allocationSize(value.`list`)
+                + FfiConverterSequenceTypeSpiralPostValues.allocationSize(value.`posts`)
+                + FfiConverterSequenceTypeSpiralCommentValues.allocationSize(value.`comments`)
+                + FfiConverterSequenceString.allocationSize(value.`newPosts`)
+            )
+        }
+        is SpiralFeedListAnswer.Kept -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralFeedListAnswer.Failed -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralFeedListAnswer, buf: ByteBuffer) {
+        when(value) {
+            is SpiralFeedListAnswer.Read -> {
+                buf.putInt(1)
+                FfiConverterTypeSpiralFeedListValues.write(value.`list`, buf)
+                FfiConverterSequenceTypeSpiralPostValues.write(value.`posts`, buf)
+                FfiConverterSequenceTypeSpiralCommentValues.write(value.`comments`, buf)
+                FfiConverterSequenceString.write(value.`newPosts`, buf)
+                Unit
+            }
+            is SpiralFeedListAnswer.Kept -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralFeedListAnswer.Failed -> {
+                buf.putInt(3)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * What a screen follows of the feed.
+ */
+sealed class SpiralFeedView {
+    
+    /**
+     * A list.
+     */
+    data class List(
+        /**
+         * Which.
+         */
+        val `list`: org.matrix.rustcomponents.sdk.SpiralFeedList) : SpiralFeedView()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * One post's values.
+     */
+    data class Post(
+        /**
+         * Its id.
+         */
+        val `id`: kotlin.String) : SpiralFeedView()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * What the person sent that is on its way.
+     */
+    object Pending : SpiralFeedView()
+    
+    
+    /**
+     * The pill's count.
+     */
+    object NewPosts : SpiralFeedView()
+    
+    
+    /**
+     * The line at the top.
+     */
+    object Status : SpiralFeedView()
+    
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralFeedView : FfiConverterRustBuffer<SpiralFeedView>{
+    override fun read(buf: ByteBuffer): SpiralFeedView {
+        return when(buf.getInt()) {
+            1 -> SpiralFeedView.List(
+                FfiConverterTypeSpiralFeedList.read(buf),
+                )
+            2 -> SpiralFeedView.Post(
+                FfiConverterString.read(buf),
+                )
+            3 -> SpiralFeedView.Pending
+            4 -> SpiralFeedView.NewPosts
+            5 -> SpiralFeedView.Status
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralFeedView): ULong = when(value) {
+        is SpiralFeedView.List -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralFeedList.allocationSize(value.`list`)
+            )
+        }
+        is SpiralFeedView.Post -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`id`)
+            )
+        }
+        is SpiralFeedView.Pending -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralFeedView.NewPosts -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralFeedView.Status -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralFeedView, buf: ByteBuffer) {
+        when(value) {
+            is SpiralFeedView.List -> {
+                buf.putInt(1)
+                FfiConverterTypeSpiralFeedList.write(value.`list`, buf)
+                Unit
+            }
+            is SpiralFeedView.Post -> {
+                buf.putInt(2)
+                FfiConverterString.write(value.`id`, buf)
+                Unit
+            }
+            is SpiralFeedView.Pending -> {
+                buf.putInt(3)
+                Unit
+            }
+            is SpiralFeedView.NewPosts -> {
+                buf.putInt(4)
+                Unit
+            }
+            is SpiralFeedView.Status -> {
+                buf.putInt(5)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * What a [`SpiralFeedView`] shows now.
+ */
+sealed class SpiralFeedViewValue {
+    
+    /**
+     * A list; `None` before it was read. Not `List`: in Kotlin a case of
+     * that name hides `kotlin.collections.List` from the other cases'
+     * fields, and the bindings don't compile.
+     */
+    data class ListView(
+        /**
+         * As read.
+         */
+        val `list`: org.matrix.rustcomponents.sdk.SpiralFeedListView?) : SpiralFeedViewValue()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * A post; `None` when it isn't held.
+     */
+    data class Post(
+        /**
+         * Its values.
+         */
+        val `post`: org.matrix.rustcomponents.sdk.SpiralPostValues?) : SpiralFeedViewValue()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * On its way.
+     */
+    data class Pending(
+        /**
+         * Posts, newest first.
+         */
+        val `posts`: List<org.matrix.rustcomponents.sdk.SpiralPendingPost>, 
+        /**
+         * Comments of every post, oldest first.
+         */
+        val `comments`: List<org.matrix.rustcomponents.sdk.SpiralPendingComment>) : SpiralFeedViewValue()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * The pill.
+     */
+    data class NewPosts(
+        /**
+         * At most 99.
+         */
+        val `count`: kotlin.UInt) : SpiralFeedViewValue()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * The line.
+     */
+    data class Status(
+        /**
+         * `None`: no line.
+         */
+        val `status`: org.matrix.rustcomponents.sdk.SpiralSyncStatus?) : SpiralFeedViewValue()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralFeedViewValue : FfiConverterRustBuffer<SpiralFeedViewValue>{
+    override fun read(buf: ByteBuffer): SpiralFeedViewValue {
+        return when(buf.getInt()) {
+            1 -> SpiralFeedViewValue.ListView(
+                FfiConverterOptionalTypeSpiralFeedListView.read(buf),
+                )
+            2 -> SpiralFeedViewValue.Post(
+                FfiConverterOptionalTypeSpiralPostValues.read(buf),
+                )
+            3 -> SpiralFeedViewValue.Pending(
+                FfiConverterSequenceTypeSpiralPendingPost.read(buf),
+                FfiConverterSequenceTypeSpiralPendingComment.read(buf),
+                )
+            4 -> SpiralFeedViewValue.NewPosts(
+                FfiConverterUInt.read(buf),
+                )
+            5 -> SpiralFeedViewValue.Status(
+                FfiConverterOptionalTypeSpiralSyncStatus.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralFeedViewValue): ULong = when(value) {
+        is SpiralFeedViewValue.ListView -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterOptionalTypeSpiralFeedListView.allocationSize(value.`list`)
+            )
+        }
+        is SpiralFeedViewValue.Post -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterOptionalTypeSpiralPostValues.allocationSize(value.`post`)
+            )
+        }
+        is SpiralFeedViewValue.Pending -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterSequenceTypeSpiralPendingPost.allocationSize(value.`posts`)
+                + FfiConverterSequenceTypeSpiralPendingComment.allocationSize(value.`comments`)
+            )
+        }
+        is SpiralFeedViewValue.NewPosts -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterUInt.allocationSize(value.`count`)
+            )
+        }
+        is SpiralFeedViewValue.Status -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterOptionalTypeSpiralSyncStatus.allocationSize(value.`status`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralFeedViewValue, buf: ByteBuffer) {
+        when(value) {
+            is SpiralFeedViewValue.ListView -> {
+                buf.putInt(1)
+                FfiConverterOptionalTypeSpiralFeedListView.write(value.`list`, buf)
+                Unit
+            }
+            is SpiralFeedViewValue.Post -> {
+                buf.putInt(2)
+                FfiConverterOptionalTypeSpiralPostValues.write(value.`post`, buf)
+                Unit
+            }
+            is SpiralFeedViewValue.Pending -> {
+                buf.putInt(3)
+                FfiConverterSequenceTypeSpiralPendingPost.write(value.`posts`, buf)
+                FfiConverterSequenceTypeSpiralPendingComment.write(value.`comments`, buf)
+                Unit
+            }
+            is SpiralFeedViewValue.NewPosts -> {
+                buf.putInt(4)
+                FfiConverterUInt.write(value.`count`, buf)
+                Unit
+            }
+            is SpiralFeedViewValue.Status -> {
+                buf.putInt(5)
+                FfiConverterOptionalTypeSpiralSyncStatus.write(value.`status`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * How a like ended.
+ */
+sealed class SpiralLikeOutcome {
+    
+    /**
+     * The server's answer.
+     */
+    data class Answered(
+        /**
+         * What it said.
+         */
+        val `likes`: org.matrix.rustcomponents.sdk.SpiralLikes) : SpiralLikeOutcome()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Refused: what was shown before it.
+     */
+    data class Refused(
+        /**
+         * What to go back to.
+         */
+        val `rollback`: org.matrix.rustcomponents.sdk.SpiralLikes) : SpiralLikeOutcome()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralLikeOutcome : FfiConverterRustBuffer<SpiralLikeOutcome>{
+    override fun read(buf: ByteBuffer): SpiralLikeOutcome {
+        return when(buf.getInt()) {
+            1 -> SpiralLikeOutcome.Answered(
+                FfiConverterTypeSpiralLikes.read(buf),
+                )
+            2 -> SpiralLikeOutcome.Refused(
+                FfiConverterTypeSpiralLikes.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralLikeOutcome): ULong = when(value) {
+        is SpiralLikeOutcome.Answered -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralLikes.allocationSize(value.`likes`)
+            )
+        }
+        is SpiralLikeOutcome.Refused -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralLikes.allocationSize(value.`rollback`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralLikeOutcome, buf: ByteBuffer) {
+        when(value) {
+            is SpiralLikeOutcome.Answered -> {
+                buf.putInt(1)
+                FfiConverterTypeSpiralLikes.write(value.`likes`, buf)
+                Unit
+            }
+            is SpiralLikeOutcome.Refused -> {
+                buf.putInt(2)
+                FfiConverterTypeSpiralLikes.write(value.`rollback`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * What a client did to the post a marker names: the word the marker
+ * carries is `published`, `updated` or `editing`.
+ */
+
+enum class SpiralLivePostAction {
+    
+    /**
+     * The thread's draft went out as a new post.
+     */
+    PUBLISHED,
+    /**
+     * The post was replaced in place by a newer draft.
+     */
+    UPDATED,
+    /**
+     * The post was reopened for changes.
+     */
+    EDITING;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralLivePostAction: FfiConverterRustBuffer<SpiralLivePostAction> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralLivePostAction.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralLivePostAction) = 4UL
+
+    override fun write(value: SpiralLivePostAction, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
+ * Why an action pings its receiver.
+ */
+
+enum class SpiralNotifyKind {
+    
+    TURN,
+    CHALLENGE,
+    RECORD,
+    RESULT,
+    MENTION;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralNotifyKind: FfiConverterRustBuffer<SpiralNotifyKind> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralNotifyKind.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralNotifyKind) = 4UL
+
+    override fun write(value: SpiralNotifyKind, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+
+
+/**
+ * Why no container was packed: every reader would refuse it.
+ */
+sealed class SpiralPackRefusal: kotlin.Exception() {
+    
+    /**
+     * The manifest is past 16 KiB.
+     */
+    class ManifestTooLarge(
+        ) : SpiralPackRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The manifest is not UTF-8 JSON naming an entry that is one plain
+     * file name, as a reader reads it.
+     */
+    class ManifestUnreadable(
+        ) : SpiralPackRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The entry is not the one the manifest names.
+     */
+    class EntryNotNamed(
+        ) : SpiralPackRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The module is not UTF-8.
+     */
+    class SourceNotUtf8(
+        ) : SpiralPackRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The container would be past 2 MiB (`spiral_post_artifact_max_bytes`).
+     */
+    class TooLarge(
+        
+        val `byteCount`: kotlin.ULong
+        ) : SpiralPackRefusal() {
+        override val message
+            get() = "byteCount=${ `byteCount` }"
+    }
+    
+
+    
+
+
+    companion object ErrorHandler : UniffiRustCallStatusErrorHandler<SpiralPackRefusal> {
+        override fun lift(error_buf: RustBuffer.ByValue): SpiralPackRefusal = FfiConverterTypeSpiralPackRefusal.lift(error_buf)
+    }
+
+    
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPackRefusal : FfiConverterRustBuffer<SpiralPackRefusal> {
+    override fun read(buf: ByteBuffer): SpiralPackRefusal {
+        
+
+        return when(buf.getInt()) {
+            1 -> SpiralPackRefusal.ManifestTooLarge()
+            2 -> SpiralPackRefusal.ManifestUnreadable()
+            3 -> SpiralPackRefusal.EntryNotNamed()
+            4 -> SpiralPackRefusal.SourceNotUtf8()
+            5 -> SpiralPackRefusal.TooLarge(
+                FfiConverterULong.read(buf),
+                )
+            else -> throw RuntimeException("invalid error enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralPackRefusal): ULong {
+        return when(value) {
+            is SpiralPackRefusal.ManifestTooLarge -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralPackRefusal.ManifestUnreadable -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralPackRefusal.EntryNotNamed -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralPackRefusal.SourceNotUtf8 -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralPackRefusal.TooLarge -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+                + FfiConverterULong.allocationSize(value.`byteCount`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralPackRefusal, buf: ByteBuffer) {
+        when(value) {
+            is SpiralPackRefusal.ManifestTooLarge -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralPackRefusal.ManifestUnreadable -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralPackRefusal.EntryNotNamed -> {
+                buf.putInt(3)
+                Unit
+            }
+            is SpiralPackRefusal.SourceNotUtf8 -> {
+                buf.putInt(4)
+                Unit
+            }
+            is SpiralPackRefusal.TooLarge -> {
+                buf.putInt(5)
+                FfiConverterULong.write(value.`byteCount`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+
+}
+
+
+
+/**
+ * The answer to a read of one post.
+ */
+sealed class SpiralPostAnswer {
+    
+    /**
+     * The post.
+     */
+    data class Read(
+        /**
+         * Its values.
+         */
+        val `post`: org.matrix.rustcomponents.sdk.SpiralPostValues) : SpiralPostAnswer()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Not there for this viewer.
+     */
+    object NotFound : SpiralPostAnswer()
+    
+    
+    /**
+     * No answer.
+     */
+    object Failed : SpiralPostAnswer()
+    
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPostAnswer : FfiConverterRustBuffer<SpiralPostAnswer>{
+    override fun read(buf: ByteBuffer): SpiralPostAnswer {
+        return when(buf.getInt()) {
+            1 -> SpiralPostAnswer.Read(
+                FfiConverterTypeSpiralPostValues.read(buf),
+                )
+            2 -> SpiralPostAnswer.NotFound
+            3 -> SpiralPostAnswer.Failed
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralPostAnswer): ULong = when(value) {
+        is SpiralPostAnswer.Read -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralPostValues.allocationSize(value.`post`)
+            )
+        }
+        is SpiralPostAnswer.NotFound -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralPostAnswer.Failed -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralPostAnswer, buf: ByteBuffer) {
+        when(value) {
+            is SpiralPostAnswer.Read -> {
+                buf.putInt(1)
+                FfiConverterTypeSpiralPostValues.write(value.`post`, buf)
+                Unit
+            }
+            is SpiralPostAnswer.NotFound -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralPostAnswer.Failed -> {
+                buf.putInt(3)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * One of the nine things a post may be granted. Its wire name, what a
+ * manifest asks for and a bridge request's method, is
+ * `spiral_post_capability_name`'s.
+ */
+
+enum class SpiralPostCapability {
+    
+    APP_CONTEXT_READ,
+    MEMBERS_BASIC_READ,
+    STATE_SHARED_READ,
+    STATE_SHARED_WRITE,
+    STATE_PRIVATE_READ,
+    STATE_PRIVATE_WRITE,
+    TIME_READ,
+    UI_HAPTIC,
+    UI_EXPAND;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPostCapability: FfiConverterRustBuffer<SpiralPostCapability> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralPostCapability.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralPostCapability) = 4UL
+
+    override fun write(value: SpiralPostCapability, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+
+
+/**
+ * Why no edit of a post was built.
+ */
+sealed class SpiralPostEditRefusal: kotlin.Exception() {
+    
+    /**
+     * The event to replace is not named by a Matrix event ID.
+     */
+    class InvalidEventId(
+        ) : SpiralPostEditRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The post and its file are not content every reader reads as a post.
+     */
+    class NotAPost(
+        ) : SpiralPostEditRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The post's content or the edit is past
+     * `spiral_post_content_max_bytes()`: it would not fit a homeserver's
+     * event once encrypted.
+     */
+    class TooLarge(
+        ) : SpiralPostEditRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The server has no such event in the room.
+     */
+    class NotFound(
+        ) : SpiralPostEditRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The event could not be read or decrypted now: try again.
+     */
+    class ReadFailed(
+        ) : SpiralPostEditRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The event was sent by someone else.
+     */
+    class NotAuthor(
+        ) : SpiralPostEditRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The event was deleted.
+     */
+    class Redacted(
+        ) : SpiralPostEditRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The event is no message: a state event, or another type.
+     */
+    class NotEditable(
+        ) : SpiralPostEditRefusal() {
+        override val message
+            get() = ""
+    }
+    
+
+    
+
+
+    companion object ErrorHandler : UniffiRustCallStatusErrorHandler<SpiralPostEditRefusal> {
+        override fun lift(error_buf: RustBuffer.ByValue): SpiralPostEditRefusal = FfiConverterTypeSpiralPostEditRefusal.lift(error_buf)
+    }
+
+    
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPostEditRefusal : FfiConverterRustBuffer<SpiralPostEditRefusal> {
+    override fun read(buf: ByteBuffer): SpiralPostEditRefusal {
+        
+
+        return when(buf.getInt()) {
+            1 -> SpiralPostEditRefusal.InvalidEventId()
+            2 -> SpiralPostEditRefusal.NotAPost()
+            3 -> SpiralPostEditRefusal.TooLarge()
+            4 -> SpiralPostEditRefusal.NotFound()
+            5 -> SpiralPostEditRefusal.ReadFailed()
+            6 -> SpiralPostEditRefusal.NotAuthor()
+            7 -> SpiralPostEditRefusal.Redacted()
+            8 -> SpiralPostEditRefusal.NotEditable()
+            else -> throw RuntimeException("invalid error enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralPostEditRefusal): ULong {
+        return when(value) {
+            is SpiralPostEditRefusal.InvalidEventId -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralPostEditRefusal.NotAPost -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralPostEditRefusal.TooLarge -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralPostEditRefusal.NotFound -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralPostEditRefusal.ReadFailed -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralPostEditRefusal.NotAuthor -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralPostEditRefusal.Redacted -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralPostEditRefusal.NotEditable -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralPostEditRefusal, buf: ByteBuffer) {
+        when(value) {
+            is SpiralPostEditRefusal.InvalidEventId -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralPostEditRefusal.NotAPost -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralPostEditRefusal.TooLarge -> {
+                buf.putInt(3)
+                Unit
+            }
+            is SpiralPostEditRefusal.NotFound -> {
+                buf.putInt(4)
+                Unit
+            }
+            is SpiralPostEditRefusal.ReadFailed -> {
+                buf.putInt(5)
+                Unit
+            }
+            is SpiralPostEditRefusal.NotAuthor -> {
+                buf.putInt(6)
+                Unit
+            }
+            is SpiralPostEditRefusal.Redacted -> {
+                buf.putInt(7)
+                Unit
+            }
+            is SpiralPostEditRefusal.NotEditable -> {
+                buf.putInt(8)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+
+}
+
+
+
+/**
+ * Why a post this build could play is not run.
+ */
+
+enum class SpiralPostMountRefusal {
+    
+    /**
+     * The manifest has no `runtime` string.
+     */
+    NO_RUNTIME,
+    /**
+     * The manifest has no `app_id` string that is not empty.
+     */
+    NO_APP_ID,
+    /**
+     * The manifest's `capabilities` is missing, not a list, or holds
+     * something other than a string.
+     */
+    NO_CAPABILITIES,
+    /**
+     * It asks for a capability outside the nine.
+     */
+    NOT_GRANTED;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPostMountRefusal: FfiConverterRustBuffer<SpiralPostMountRefusal> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralPostMountRefusal.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralPostMountRefusal) = 4UL
+
+    override fun write(value: SpiralPostMountRefusal, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
+ * Whether this build runs a post.
+ */
+sealed class SpiralPostMountVerdict {
+    
+    /**
+     * Run it, granted all it asked for, on `runtime`: the manifest's, a
+     * blank one already `1`, what the frame is told it runs on.
+     */
+    data class Mount(
+        val `granted`: List<org.matrix.rustcomponents.sdk.SpiralPostCapability>, 
+        val `runtime`: kotlin.String) : SpiralPostMountVerdict()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Its event or its manifest names a runtime this build doesn't play:
+     * the card asks for an update, and nothing tries it again here.
+     */
+    object NeedsNewerApp : SpiralPostMountVerdict()
+    
+    
+    /**
+     * Not a post this build runs, and no update is known to change that:
+     * the card stays, and nothing tries it again here.
+     */
+    data class Refused(
+        val `reason`: org.matrix.rustcomponents.sdk.SpiralPostMountRefusal) : SpiralPostMountVerdict()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPostMountVerdict : FfiConverterRustBuffer<SpiralPostMountVerdict>{
+    override fun read(buf: ByteBuffer): SpiralPostMountVerdict {
+        return when(buf.getInt()) {
+            1 -> SpiralPostMountVerdict.Mount(
+                FfiConverterSequenceTypeSpiralPostCapability.read(buf),
+                FfiConverterString.read(buf),
+                )
+            2 -> SpiralPostMountVerdict.NeedsNewerApp
+            3 -> SpiralPostMountVerdict.Refused(
+                FfiConverterTypeSpiralPostMountRefusal.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralPostMountVerdict): ULong = when(value) {
+        is SpiralPostMountVerdict.Mount -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterSequenceTypeSpiralPostCapability.allocationSize(value.`granted`)
+                + FfiConverterString.allocationSize(value.`runtime`)
+            )
+        }
+        is SpiralPostMountVerdict.NeedsNewerApp -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralPostMountVerdict.Refused -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralPostMountRefusal.allocationSize(value.`reason`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralPostMountVerdict, buf: ByteBuffer) {
+        when(value) {
+            is SpiralPostMountVerdict.Mount -> {
+                buf.putInt(1)
+                FfiConverterSequenceTypeSpiralPostCapability.write(value.`granted`, buf)
+                FfiConverterString.write(value.`runtime`, buf)
+                Unit
+            }
+            is SpiralPostMountVerdict.NeedsNewerApp -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralPostMountVerdict.Refused -> {
+                buf.putInt(3)
+                FfiConverterTypeSpiralPostMountRefusal.write(value.`reason`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * Whether a published post's manifest `origin` is that post's generation
+ * thread, and what «Change» does with it.
+ */
+
+enum class SpiralPostOriginCheck {
+    
+    /**
+     * The person's own generation thread with their agent: open the origin
+     * thread with the Editing marker.
+     */
+    THREAD,
+    /**
+     * Not one: take the path of a post without an origin (a new thread
+     * with the person's one agent, seeded from the post's code). Neither
+     * the origin room nor a marker.
+     */
+    NOT_THREAD,
+    /**
+     * The origin's room is a DM with one of the person's agents, but the
+     * root wasn't at hand (on iOS: its read from the origin room failed,
+     * e.g. offline): open the origin thread when that room is joined, with
+     * no marker, so the person keeps their conversation.
+     */
+    ROOT_NOT_AT_HAND;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPostOriginCheck: FfiConverterRustBuffer<SpiralPostOriginCheck> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralPostOriginCheck.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralPostOriginCheck) = 4UL
+
+    override fun write(value: SpiralPostOriginCheck, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
+ * Where a post stands for this viewer.
+ */
+sealed class SpiralPostState {
+    
+    /**
+     * Anyone who may, sees it.
+     */
+    object Visible : SpiralPostState()
+    
+    
+    /**
+     * Under review.
+     */
+    object Held : SpiralPostState()
+    
+    
+    /**
+     * Its author is deactivated.
+     */
+    object HiddenAuthor : SpiralPostState()
+    
+    
+    /**
+     * Seen by its author only.
+     */
+    object Removed : SpiralPostState()
+    
+    
+    /**
+     * Not there for this viewer.
+     */
+    object Gone : SpiralPostState()
+    
+    
+    /**
+     * Newer than this build: not available either.
+     */
+    data class Other(
+        /**
+         * The wire's name.
+         */
+        val `name`: kotlin.String) : SpiralPostState()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPostState : FfiConverterRustBuffer<SpiralPostState>{
+    override fun read(buf: ByteBuffer): SpiralPostState {
+        return when(buf.getInt()) {
+            1 -> SpiralPostState.Visible
+            2 -> SpiralPostState.Held
+            3 -> SpiralPostState.HiddenAuthor
+            4 -> SpiralPostState.Removed
+            5 -> SpiralPostState.Gone
+            6 -> SpiralPostState.Other(
+                FfiConverterString.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralPostState): ULong = when(value) {
+        is SpiralPostState.Visible -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralPostState.Held -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralPostState.HiddenAuthor -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralPostState.Removed -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralPostState.Gone -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralPostState.Other -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`name`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralPostState, buf: ByteBuffer) {
+        when(value) {
+            is SpiralPostState.Visible -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralPostState.Held -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralPostState.HiddenAuthor -> {
+                buf.putInt(3)
+                Unit
+            }
+            is SpiralPostState.Removed -> {
+                buf.putInt(4)
+                Unit
+            }
+            is SpiralPostState.Gone -> {
+                buf.putInt(5)
+                Unit
+            }
+            is SpiralPostState.Other -> {
+                buf.putInt(6)
+                FfiConverterString.write(value.`name`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * What the app does now; each answer replaces the one before.
+ */
+sealed class SpiralReadAction {
+    
+    /**
+     * Read the relations once, now.
+     */
+    object ReadNow : SpiralReadAction()
+    
+    
+    /**
+     * At `at_s` seconds of the same clock, tell `Due`.
+     */
+    data class WakeAt(
+        val `atS`: kotlin.Double) : SpiralReadAction()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * No timer.
+     */
+    object Idle : SpiralReadAction()
+    
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralReadAction : FfiConverterRustBuffer<SpiralReadAction>{
+    override fun read(buf: ByteBuffer): SpiralReadAction {
+        return when(buf.getInt()) {
+            1 -> SpiralReadAction.ReadNow
+            2 -> SpiralReadAction.WakeAt(
+                FfiConverterDouble.read(buf),
+                )
+            3 -> SpiralReadAction.Idle
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralReadAction): ULong = when(value) {
+        is SpiralReadAction.ReadNow -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralReadAction.WakeAt -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterDouble.allocationSize(value.`atS`)
+            )
+        }
+        is SpiralReadAction.Idle -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralReadAction, buf: ByteBuffer) {
+        when(value) {
+            is SpiralReadAction.ReadNow -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralReadAction.WakeAt -> {
+                buf.putInt(2)
+                FfiConverterDouble.write(value.`atS`, buf)
+                Unit
+            }
+            is SpiralReadAction.Idle -> {
+                buf.putInt(3)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * What happened, for `SpiralAppPostState::next_read`. The reader's own facts
+ * (numbers missing, the known count) are read from the post, not passed.
+ */
+
+enum class SpiralReadEvent {
+    
+    /**
+     * Someone sees the post, the first time too: its timeline card, the
+     * full-screen viewer, or the person writing to it. Tell it for the
+     * viewer and the composer even when the card has scrolled away, so a
+     * write refused as not ready (`PersonAsked`) never meets a stopped
+     * schedule.
+     */
+    SHOWN,
+    /**
+     * Nobody sees the post any more: no card, no viewer, no composer. The
+     * feed's waiting request is dropped and a refresh makes no more reads; a
+     * read in flight finishes, and its end is told as usual.
+     */
+    HIDDEN,
+    /**
+     * The feed asks for a refresh: the app came back to the front, the post
+     * came back into view. Waits any cool-down; nothing while hidden.
+     */
+    REFRESH_REQUESTED,
+    /**
+     * Live events of the post were absorbed.
+     */
+    LIVE_ABSORBED,
+    /**
+     * The person asked: the post opened full screen, a write was refused
+     * because the post isn't ready (`is_ready` false), or Retry.
+     */
+    PERSON_ASKED,
+    /**
+     * The read `ReadNow` asked for succeeded, and what it brought is
+     * absorbed.
+     */
+    READ_SUCCEEDED,
+    /**
+     * The read `ReadNow` asked for failed.
+     */
+    READ_FAILED,
+    /**
+     * The time `WakeAt` named has come.
+     */
+    DUE;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralReadEvent: FfiConverterRustBuffer<SpiralReadEvent> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralReadEvent.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralReadEvent) = 4UL
+
+    override fun write(value: SpiralReadEvent, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
+ * Where a resource stands for a screen.
+ */
+sealed class SpiralReadState {
+    
+    /**
+     * Nothing to show yet.
+     */
+    object Loading : SpiralReadState()
+    
+    
+    /**
+     * There is a value.
+     */
+    object Loaded : SpiralReadState()
+    
+    
+    /**
+     * Nothing to show: the last read failed. Never "nothing there".
+     */
+    data class Failed(
+        /**
+         * The app's own name of the failure.
+         */
+        val `code`: kotlin.String) : SpiralReadState()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralReadState : FfiConverterRustBuffer<SpiralReadState>{
+    override fun read(buf: ByteBuffer): SpiralReadState {
+        return when(buf.getInt()) {
+            1 -> SpiralReadState.Loading
+            2 -> SpiralReadState.Loaded
+            3 -> SpiralReadState.Failed(
+                FfiConverterString.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralReadState): ULong = when(value) {
+        is SpiralReadState.Loading -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralReadState.Loaded -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralReadState.Failed -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`code`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralReadState, buf: ByteBuffer) {
+        when(value) {
+            is SpiralReadState.Loading -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralReadState.Loaded -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralReadState.Failed -> {
+                buf.putInt(3)
+                FfiConverterString.write(value.`code`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * What a card may say of the reads.
+ */
+
+enum class SpiralReadVerdict {
+    
+    /**
+     * No read has ended yet.
+     */
+    NOT_READ,
+    /**
+     * Every read so far failed.
+     */
+    FAILED,
+    /**
+     * A read succeeded: the snapshot stands.
+     */
+    READ;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralReadVerdict: FfiConverterRustBuffer<SpiralReadVerdict> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralReadVerdict.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralReadVerdict) = 4UL
+
+    override fun write(value: SpiralReadVerdict, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
+ * Why a lost write is not sent again. The app shows the same notice for
+ * each; the reason is for logs and the vectors.
+ */
+
+enum class SpiralResendRefusal {
+    
+    /**
+     * It was itself a resend: a write is sent again once.
+     */
+    ALREADY_RESENT,
+    /**
+     * It may overwrite, or depend on, what somebody else wrote.
+     */
+    WOULD_OVERWRITE,
+    /**
+     * It writes into another user's namespace.
+     */
+    NOT_OWNER,
+    /**
+     * The post has as many actions as a reader keeps, or cut this one.
+     */
+    TOO_MANY_ACTIONS,
+    /**
+     * The state would be too large on the new state.
+     */
+    STATE_TOO_LARGE,
+    /**
+     * The post has used every `seq`.
+     */
+    SEQUENCE_EXHAUSTED,
+    /**
+     * The resend's content is past the bound every reader holds an action to.
+     */
+    ACTION_TOO_LARGE;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralResendRefusal: FfiConverterRustBuffer<SpiralResendRefusal> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralResendRefusal.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralResendRefusal) = 4UL
+
+    override fun write(value: SpiralResendRefusal, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+
+
+/**
+ * Why `spiral_post_seed_check` refused a seed before the thread's root.
+ */
+sealed class SpiralSeedRefusal: kotlin.Exception() {
+    
+    /**
+     * The source is blank: the backend reads no seed without code.
+     */
+    class NoCode(
+        ) : SpiralSeedRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The seed would not fit a homeserver's event once encrypted.
+     */
+    class TooLarge(
+        ) : SpiralSeedRefusal() {
+        override val message
+            get() = ""
+    }
+    
+
+    
+
+
+    companion object ErrorHandler : UniffiRustCallStatusErrorHandler<SpiralSeedRefusal> {
+        override fun lift(error_buf: RustBuffer.ByValue): SpiralSeedRefusal = FfiConverterTypeSpiralSeedRefusal.lift(error_buf)
+    }
+
+    
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralSeedRefusal : FfiConverterRustBuffer<SpiralSeedRefusal> {
+    override fun read(buf: ByteBuffer): SpiralSeedRefusal {
+        
+
+        return when(buf.getInt()) {
+            1 -> SpiralSeedRefusal.NoCode()
+            2 -> SpiralSeedRefusal.TooLarge()
+            else -> throw RuntimeException("invalid error enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralSeedRefusal): ULong {
+        return when(value) {
+            is SpiralSeedRefusal.NoCode -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralSeedRefusal.TooLarge -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralSeedRefusal, buf: ByteBuffer) {
+        when(value) {
+            is SpiralSeedRefusal.NoCode -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralSeedRefusal.TooLarge -> {
+                buf.putInt(2)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+
+}
+
+
+
+/**
+ * Where the connection stands.
+ */
+sealed class SpiralSyncState {
+    
+    /**
+     * Not started, in the background, or no sync on this backend.
+     */
+    object Idle : SpiralSyncState()
+    
+    
+    /**
+     * A stream is being opened.
+     */
+    object Connecting : SpiralSyncState()
+    
+    
+    /**
+     * Live.
+     */
+    object Live : SpiralSyncState()
+    
+    
+    /**
+     * The last stream failed; the next attempt waits.
+     */
+    data class Waiting(
+        /**
+         * Failures in a row.
+         */
+        val `attempt`: kotlin.UInt, 
+        /**
+         * On the network, not on the server's answer.
+         */
+        val `offline`: kotlin.Boolean) : SpiralSyncState()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * Refused in a way waiting does not mend soon; tried again quietly.
+     */
+    object Refused : SpiralSyncState()
+    
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralSyncState : FfiConverterRustBuffer<SpiralSyncState>{
+    override fun read(buf: ByteBuffer): SpiralSyncState {
+        return when(buf.getInt()) {
+            1 -> SpiralSyncState.Idle
+            2 -> SpiralSyncState.Connecting
+            3 -> SpiralSyncState.Live
+            4 -> SpiralSyncState.Waiting(
+                FfiConverterUInt.read(buf),
+                FfiConverterBoolean.read(buf),
+                )
+            5 -> SpiralSyncState.Refused
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralSyncState): ULong = when(value) {
+        is SpiralSyncState.Idle -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralSyncState.Connecting -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralSyncState.Live -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralSyncState.Waiting -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterUInt.allocationSize(value.`attempt`)
+                + FfiConverterBoolean.allocationSize(value.`offline`)
+            )
+        }
+        is SpiralSyncState.Refused -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralSyncState, buf: ByteBuffer) {
+        when(value) {
+            is SpiralSyncState.Idle -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralSyncState.Connecting -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralSyncState.Live -> {
+                buf.putInt(3)
+                Unit
+            }
+            is SpiralSyncState.Waiting -> {
+                buf.putInt(4)
+                FfiConverterUInt.write(value.`attempt`, buf)
+                FfiConverterBoolean.write(value.`offline`, buf)
+                Unit
+            }
+            is SpiralSyncState.Refused -> {
+                buf.putInt(5)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * The line at the top of a store's screens.
+ */
+
+enum class SpiralSyncStatus {
+    
+    /**
+     * "Updating…"
+     */
+    UPDATING,
+    /**
+     * "No connection"
+     */
+    NO_CONNECTION;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralSyncStatus: FfiConverterRustBuffer<SpiralSyncStatus> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralSyncStatus.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralSyncStatus) = 4UL
+
+    override fun write(value: SpiralSyncStatus, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+
+
+/**
+ * Why a generation thread's newest marker wasn't read. None of them is an
+ * answer: the app never takes one for «no marker».
+ */
+sealed class SpiralThreadReadException: kotlin.Exception() {
+    
+    /**
+     * The server didn't answer, or answered with an error: the network, the
+     * session, a thread root that isn't an event ID. It may be transient or
+     * permanent (a 403 or a 404 stays so), and `msg` doesn't say which: an
+     * app never offers another try as the only way out, publishing as new
+     * stays open.
+     */
+    class Unavailable(
+        
+        val `msg`: kotlin.String
+        ) : SpiralThreadReadException() {
+        override val message
+            get() = "msg=${ `msg` }"
+    }
+    
+    /**
+     * One of the person's own events in the thread, newer than any marker
+     * read, couldn't be decrypted on this device: it may be the newest
+     * marker, so which post the thread edits can't be known and no update
+     * is possible. Publishing as new stays open. On a new device without
+     * the key backup the person's older events stay so, and every read
+     * answers this: it is no dead end, the app offers «Publish as new».
+     */
+    class Undecryptable(
+        ) : SpiralThreadReadException() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The server's read ended without the draft the person tapped: it is
+     * behind what the timeline showed. Worth another try.
+     */
+    class Incomplete(
+        ) : SpiralThreadReadException() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The read took more than 50 pages, or more than 60 s for all of them:
+     * a server that answers with a next page forever, or one too slow. The
+     * apps' client retries a request (`retryLimit` 3, up to 30 s each)
+     * within that bound, so a network that hangs most likely ends here
+     * rather than as `Unavailable`.
+     */
+    class TooLong(
+        ) : SpiralThreadReadException() {
+        override val message
+            get() = ""
+    }
+    
+
+    
+
+
+    companion object ErrorHandler : UniffiRustCallStatusErrorHandler<SpiralThreadReadException> {
+        override fun lift(error_buf: RustBuffer.ByValue): SpiralThreadReadException = FfiConverterTypeSpiralThreadReadError.lift(error_buf)
+    }
+
+    
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralThreadReadError : FfiConverterRustBuffer<SpiralThreadReadException> {
+    override fun read(buf: ByteBuffer): SpiralThreadReadException {
+        
+
+        return when(buf.getInt()) {
+            1 -> SpiralThreadReadException.Unavailable(
+                FfiConverterString.read(buf),
+                )
+            2 -> SpiralThreadReadException.Undecryptable()
+            3 -> SpiralThreadReadException.Incomplete()
+            4 -> SpiralThreadReadException.TooLong()
+            else -> throw RuntimeException("invalid error enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralThreadReadException): ULong {
+        return when(value) {
+            is SpiralThreadReadException.Unavailable -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+                + FfiConverterString.allocationSize(value.`msg`)
+            )
+            is SpiralThreadReadException.Undecryptable -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralThreadReadException.Incomplete -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralThreadReadException.TooLong -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralThreadReadException, buf: ByteBuffer) {
+        when(value) {
+            is SpiralThreadReadException.Unavailable -> {
+                buf.putInt(1)
+                FfiConverterString.write(value.`msg`, buf)
+                Unit
+            }
+            is SpiralThreadReadException.Undecryptable -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralThreadReadException.Incomplete -> {
+                buf.putInt(3)
+                Unit
+            }
+            is SpiralThreadReadException.TooLong -> {
+                buf.putInt(4)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+
+}
+
+
+
+
+
+/**
+ * Why a bucket can't be made.
+ */
+sealed class SpiralTokenBucketException: kotlin.Exception() {
+    
+    /**
+     * The refill interval is not a positive, finite time.
+     */
+    class InvalidRefillInterval(
+        ) : SpiralTokenBucketException() {
+        override val message
+            get() = ""
+    }
+    
+
+    
+
+
+    companion object ErrorHandler : UniffiRustCallStatusErrorHandler<SpiralTokenBucketException> {
+        override fun lift(error_buf: RustBuffer.ByValue): SpiralTokenBucketException = FfiConverterTypeSpiralTokenBucketError.lift(error_buf)
+    }
+
+    
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralTokenBucketError : FfiConverterRustBuffer<SpiralTokenBucketException> {
+    override fun read(buf: ByteBuffer): SpiralTokenBucketException {
+        
+
+        return when(buf.getInt()) {
+            1 -> SpiralTokenBucketException.InvalidRefillInterval()
+            else -> throw RuntimeException("invalid error enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralTokenBucketException): ULong {
+        return when(value) {
+            is SpiralTokenBucketException.InvalidRefillInterval -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralTokenBucketException, buf: ByteBuffer) {
+        when(value) {
+            is SpiralTokenBucketException.InvalidRefillInterval -> {
+                buf.putInt(1)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+
+}
+
+
+
+/**
+ * `applies_to_viewer`; a word newer than this build is `Unknown`, never `No`.
+ */
+
+enum class SpiralToolAppliesToViewer {
+    
+    YES,
+    NO,
+    NOT_APPLICABLE,
+    UNKNOWN;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolAppliesToViewer: FfiConverterRustBuffer<SpiralToolAppliesToViewer> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralToolAppliesToViewer.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralToolAppliesToViewer) = 4UL
+
+    override fun write(value: SpiralToolAppliesToViewer, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
+ * The choices of «Who» (`ArmToolScope`).
+ */
+
+enum class SpiralToolFormScope {
+    
+    ANYONE,
+    NON_SELF_NON_OWNER,
+    OWNER_ONLY,
+    SPECIFIC_SENDERS,
+    EVERYONE_EXCEPT;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolFormScope: FfiConverterRustBuffer<SpiralToolFormScope> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralToolFormScope.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralToolFormScope) = 4UL
+
+    override fun write(value: SpiralToolFormScope, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
+ * A tool kind this build knows, in the catalogue's order (`AgentToolKind`).
+ */
+
+enum class SpiralToolKind {
+    
+    TRANSLATE,
+    SIMPLIFY,
+    CORRECT,
+    REPHRASE,
+    SUMMARIZE,
+    CUSTOM,
+    LIVE_TRANSLATE,
+    CALL_SUMMARY,
+    CALL_RECORDING;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolKind: FfiConverterRustBuffer<SpiralToolKind> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralToolKind.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralToolKind) = 4UL
+
+    override fun write(value: SpiralToolKind, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
+ * When a tool runs: `on_message` or `on_voice_call`.
+ */
+
+enum class SpiralToolMoment {
+    
+    MESSAGES,
+    CALLS;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolMoment: FfiConverterRustBuffer<SpiralToolMoment> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralToolMoment.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralToolMoment) = 4UL
+
+    override fun write(value: SpiralToolMoment, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
+ * What a tool does (`ToolParams`). `Unknown` is a kind newer than this
+ * build: it can only be turned off.
+ */
+sealed class SpiralToolParams {
+    
+    data class Translate(
+        val `targetLanguage`: kotlin.String) : SpiralToolParams()
+        
+    {
+        
+
+        companion object
+    }
+    
+    object Simplify : SpiralToolParams()
+    
+    
+    object Correct : SpiralToolParams()
+    
+    
+    data class Rephrase(
+        val `instruction`: kotlin.String) : SpiralToolParams()
+        
+    {
+        
+
+        companion object
+    }
+    
+    object Summarize : SpiralToolParams()
+    
+    
+    data class Custom(
+        val `instruction`: kotlin.String) : SpiralToolParams()
+        
+    {
+        
+
+        companion object
+    }
+    
+    data class LiveTranslate(
+        val `language`: kotlin.String) : SpiralToolParams()
+        
+    {
+        
+
+        companion object
+    }
+    
+    object CallSummary : SpiralToolParams()
+    
+    
+    object CallRecording : SpiralToolParams()
+    
+    
+    data class Unknown(
+        val `kind`: kotlin.String) : SpiralToolParams()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolParams : FfiConverterRustBuffer<SpiralToolParams>{
+    override fun read(buf: ByteBuffer): SpiralToolParams {
+        return when(buf.getInt()) {
+            1 -> SpiralToolParams.Translate(
+                FfiConverterString.read(buf),
+                )
+            2 -> SpiralToolParams.Simplify
+            3 -> SpiralToolParams.Correct
+            4 -> SpiralToolParams.Rephrase(
+                FfiConverterString.read(buf),
+                )
+            5 -> SpiralToolParams.Summarize
+            6 -> SpiralToolParams.Custom(
+                FfiConverterString.read(buf),
+                )
+            7 -> SpiralToolParams.LiveTranslate(
+                FfiConverterString.read(buf),
+                )
+            8 -> SpiralToolParams.CallSummary
+            9 -> SpiralToolParams.CallRecording
+            10 -> SpiralToolParams.Unknown(
+                FfiConverterString.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralToolParams): ULong = when(value) {
+        is SpiralToolParams.Translate -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`targetLanguage`)
+            )
+        }
+        is SpiralToolParams.Simplify -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralToolParams.Correct -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralToolParams.Rephrase -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`instruction`)
+            )
+        }
+        is SpiralToolParams.Summarize -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralToolParams.Custom -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`instruction`)
+            )
+        }
+        is SpiralToolParams.LiveTranslate -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`language`)
+            )
+        }
+        is SpiralToolParams.CallSummary -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralToolParams.CallRecording -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralToolParams.Unknown -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`kind`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralToolParams, buf: ByteBuffer) {
+        when(value) {
+            is SpiralToolParams.Translate -> {
+                buf.putInt(1)
+                FfiConverterString.write(value.`targetLanguage`, buf)
+                Unit
+            }
+            is SpiralToolParams.Simplify -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralToolParams.Correct -> {
+                buf.putInt(3)
+                Unit
+            }
+            is SpiralToolParams.Rephrase -> {
+                buf.putInt(4)
+                FfiConverterString.write(value.`instruction`, buf)
+                Unit
+            }
+            is SpiralToolParams.Summarize -> {
+                buf.putInt(5)
+                Unit
+            }
+            is SpiralToolParams.Custom -> {
+                buf.putInt(6)
+                FfiConverterString.write(value.`instruction`, buf)
+                Unit
+            }
+            is SpiralToolParams.LiveTranslate -> {
+                buf.putInt(7)
+                FfiConverterString.write(value.`language`, buf)
+                Unit
+            }
+            is SpiralToolParams.CallSummary -> {
+                buf.putInt(8)
+                Unit
+            }
+            is SpiralToolParams.CallRecording -> {
+                buf.putInt(9)
+                Unit
+            }
+            is SpiralToolParams.Unknown -> {
+                buf.putInt(10)
+                FfiConverterString.write(value.`kind`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * The line under a tool's title. `Runs` leaves out a half this build doesn't
+ * know or may not say: another's audience is private.
+ */
+sealed class SpiralToolRowSubtitle {
+    
+    data class Runs(
+        val `moment`: org.matrix.rustcomponents.sdk.SpiralToolMoment?, 
+        val `audience`: org.matrix.rustcomponents.sdk.SpiralAudienceScope?) : SpiralToolRowSubtitle()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * What it does, and «Can't be changed here»: the form can't say it, so
+     * a tap offers only to turn it off. `moment` is the trigger's.
+     */
+    data class RunsNotEditable(
+        val `moment`: org.matrix.rustcomponents.sdk.SpiralToolMoment?, 
+        val `audience`: org.matrix.rustcomponents.sdk.SpiralAudienceScope) : SpiralToolRowSubtitle()
+        
+    {
+        
+
+        companion object
+    }
+    
+    object NeedsUpdate : SpiralToolRowSubtitle()
+    
+    
+    object Unavailable : SpiralToolRowSubtitle()
+    
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolRowSubtitle : FfiConverterRustBuffer<SpiralToolRowSubtitle>{
+    override fun read(buf: ByteBuffer): SpiralToolRowSubtitle {
+        return when(buf.getInt()) {
+            1 -> SpiralToolRowSubtitle.Runs(
+                FfiConverterOptionalTypeSpiralToolMoment.read(buf),
+                FfiConverterOptionalTypeSpiralAudienceScope.read(buf),
+                )
+            2 -> SpiralToolRowSubtitle.RunsNotEditable(
+                FfiConverterOptionalTypeSpiralToolMoment.read(buf),
+                FfiConverterTypeSpiralAudienceScope.read(buf),
+                )
+            3 -> SpiralToolRowSubtitle.NeedsUpdate
+            4 -> SpiralToolRowSubtitle.Unavailable
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralToolRowSubtitle): ULong = when(value) {
+        is SpiralToolRowSubtitle.Runs -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterOptionalTypeSpiralToolMoment.allocationSize(value.`moment`)
+                + FfiConverterOptionalTypeSpiralAudienceScope.allocationSize(value.`audience`)
+            )
+        }
+        is SpiralToolRowSubtitle.RunsNotEditable -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterOptionalTypeSpiralToolMoment.allocationSize(value.`moment`)
+                + FfiConverterTypeSpiralAudienceScope.allocationSize(value.`audience`)
+            )
+        }
+        is SpiralToolRowSubtitle.NeedsUpdate -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralToolRowSubtitle.Unavailable -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralToolRowSubtitle, buf: ByteBuffer) {
+        when(value) {
+            is SpiralToolRowSubtitle.Runs -> {
+                buf.putInt(1)
+                FfiConverterOptionalTypeSpiralToolMoment.write(value.`moment`, buf)
+                FfiConverterOptionalTypeSpiralAudienceScope.write(value.`audience`, buf)
+                Unit
+            }
+            is SpiralToolRowSubtitle.RunsNotEditable -> {
+                buf.putInt(2)
+                FfiConverterOptionalTypeSpiralToolMoment.write(value.`moment`, buf)
+                FfiConverterTypeSpiralAudienceScope.write(value.`audience`, buf)
+                Unit
+            }
+            is SpiralToolRowSubtitle.NeedsUpdate -> {
+                buf.putInt(3)
+                Unit
+            }
+            is SpiralToolRowSubtitle.Unavailable -> {
+                buf.putInt(4)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * What a tap on a tool's row opens.
+ */
+sealed class SpiralToolTap {
+    
+    data class EditForm(
+        val `kind`: org.matrix.rustcomponents.sdk.SpiralToolKind) : SpiralToolTap()
+        
+    {
+        
+
+        companion object
+    }
+    
+    object CallTranslation : SpiralToolTap()
+    
+    
+    /**
+     * «Not available here»: Cancel or Turn off.
+     */
+    object UnavailableDialog : SpiralToolTap()
+    
+    
+    /**
+     * «Update Spiral»: Cancel or Turn off.
+     */
+    object NeedsUpdateDialog : SpiralToolTap()
+    
+    
+    /**
+     * «Can't be changed here» (a trigger of the other moment, a call tool
+     * for some speakers only; no update helps): Cancel or Turn off.
+     */
+    object NotEditableHereDialog : SpiralToolTap()
+    
+    
+    object Detail : SpiralToolTap()
+    
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolTap : FfiConverterRustBuffer<SpiralToolTap>{
+    override fun read(buf: ByteBuffer): SpiralToolTap {
+        return when(buf.getInt()) {
+            1 -> SpiralToolTap.EditForm(
+                FfiConverterTypeSpiralToolKind.read(buf),
+                )
+            2 -> SpiralToolTap.CallTranslation
+            3 -> SpiralToolTap.UnavailableDialog
+            4 -> SpiralToolTap.NeedsUpdateDialog
+            5 -> SpiralToolTap.NotEditableHereDialog
+            6 -> SpiralToolTap.Detail
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralToolTap): ULong = when(value) {
+        is SpiralToolTap.EditForm -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralToolKind.allocationSize(value.`kind`)
+            )
+        }
+        is SpiralToolTap.CallTranslation -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralToolTap.UnavailableDialog -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralToolTap.NeedsUpdateDialog -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralToolTap.NotEditableHereDialog -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralToolTap.Detail -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralToolTap, buf: ByteBuffer) {
+        when(value) {
+            is SpiralToolTap.EditForm -> {
+                buf.putInt(1)
+                FfiConverterTypeSpiralToolKind.write(value.`kind`, buf)
+                Unit
+            }
+            is SpiralToolTap.CallTranslation -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralToolTap.UnavailableDialog -> {
+                buf.putInt(3)
+                Unit
+            }
+            is SpiralToolTap.NeedsUpdateDialog -> {
+                buf.putInt(4)
+                Unit
+            }
+            is SpiralToolTap.NotEditableHereDialog -> {
+                buf.putInt(5)
+                Unit
+            }
+            is SpiralToolTap.Detail -> {
+                buf.putInt(6)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * Why a write didn't happen, as the person reads it.
+ */
+
+enum class SpiralToolWriteError {
+    
+    CAP_REACHED,
+    DUPLICATE,
+    /**
+     * The form closes and the list is read again.
+     */
+    REPLACED_GONE,
+    /**
+     * Ask for the consent once, then arm again.
+     */
+    AI_CONSENT_REQUIRED,
+    DOES_NOT_FIRE_HERE,
+    AGENT_DOES_NOT_JOIN_CALLS,
+    FORBIDDEN,
+    SERVER,
+    UNKNOWN;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolWriteError: FfiConverterRustBuffer<SpiralToolWriteError> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralToolWriteError.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralToolWriteError) = 4UL
+
+    override fun write(value: SpiralToolWriteError, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
+ * A write that went through: `Applied`, `AwaitingConsent`, or a newer word,
+ * all successes.
+ */
+sealed class SpiralToolWriteResult {
+    
+    object Applied : SpiralToolWriteResult()
+    
+    
+    object AwaitingConsent : SpiralToolWriteResult()
+    
+    
+    data class Other(
+        val `status`: kotlin.String) : SpiralToolWriteResult()
+        
+    {
+        
+
+        companion object
+    }
+    
+    data class Failed(
+        val `error`: org.matrix.rustcomponents.sdk.SpiralToolWriteError) : SpiralToolWriteResult()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolWriteResult : FfiConverterRustBuffer<SpiralToolWriteResult>{
+    override fun read(buf: ByteBuffer): SpiralToolWriteResult {
+        return when(buf.getInt()) {
+            1 -> SpiralToolWriteResult.Applied
+            2 -> SpiralToolWriteResult.AwaitingConsent
+            3 -> SpiralToolWriteResult.Other(
+                FfiConverterString.read(buf),
+                )
+            4 -> SpiralToolWriteResult.Failed(
+                FfiConverterTypeSpiralToolWriteError.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralToolWriteResult): ULong = when(value) {
+        is SpiralToolWriteResult.Applied -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralToolWriteResult.AwaitingConsent -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralToolWriteResult.Other -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`status`)
+            )
+        }
+        is SpiralToolWriteResult.Failed -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralToolWriteError.allocationSize(value.`error`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralToolWriteResult, buf: ByteBuffer) {
+        when(value) {
+            is SpiralToolWriteResult.Applied -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralToolWriteResult.AwaitingConsent -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralToolWriteResult.Other -> {
+                buf.putInt(3)
+                FfiConverterString.write(value.`status`, buf)
+                Unit
+            }
+            is SpiralToolWriteResult.Failed -> {
+                buf.putInt(4)
+                FfiConverterTypeSpiralToolWriteError.write(value.`error`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+
+
+/**
+ * Why a redacted membership wasn't read.
+ */
+sealed class SpiralToolsRedactedMembershipException: kotlin.Exception() {
+    
+    /**
+     * The room's store couldn't be read, twice in a row. It says neither
+     * «no membership» nor what the event was: ask again on the timeline's
+     * next diff, as for a membership the banner can't count yet.
+     */
+    class StoreUnavailable(
+        
+        /**
+         * The store's last error, for the logs.
+         */
+        val `reason`: kotlin.String
+        ) : SpiralToolsRedactedMembershipException() {
+        override val message
+            get() = "reason=${ `reason` }"
+    }
+    
+
+    
+
+
+    companion object ErrorHandler : UniffiRustCallStatusErrorHandler<SpiralToolsRedactedMembershipException> {
+        override fun lift(error_buf: RustBuffer.ByValue): SpiralToolsRedactedMembershipException = FfiConverterTypeSpiralToolsRedactedMembershipError.lift(error_buf)
+    }
+
+    
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolsRedactedMembershipError : FfiConverterRustBuffer<SpiralToolsRedactedMembershipException> {
+    override fun read(buf: ByteBuffer): SpiralToolsRedactedMembershipException {
+        
+
+        return when(buf.getInt()) {
+            1 -> SpiralToolsRedactedMembershipException.StoreUnavailable(
+                FfiConverterString.read(buf),
+                )
+            else -> throw RuntimeException("invalid error enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralToolsRedactedMembershipException): ULong {
+        return when(value) {
+            is SpiralToolsRedactedMembershipException.StoreUnavailable -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+                + FfiConverterString.allocationSize(value.`reason`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralToolsRedactedMembershipException, buf: ByteBuffer) {
+        when(value) {
+            is SpiralToolsRedactedMembershipException.StoreUnavailable -> {
+                buf.putInt(1)
+                FfiConverterString.write(value.`reason`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+
+}
+
+
+
+/**
+ * One line of a gray row. Where `by_you`, the line says «You» and names no
+ * agent; elsewhere the agent is the sender's disambiguated name.
+ */
+sealed class SpiralToolsRowLine {
+    
+    data class TurnedOn(
+        val `byYou`: kotlin.Boolean, 
+        val `tool`: org.matrix.rustcomponents.sdk.SpiralToolLabel) : SpiralToolsRowLine()
+        
+    {
+        
+
+        companion object
+    }
+    
+    data class TurnedOff(
+        val `byYou`: kotlin.Boolean, 
+        val `tool`: org.matrix.rustcomponents.sdk.SpiralToolLabel) : SpiralToolsRowLine()
+        
+    {
+        
+
+        companion object
+    }
+    
+    data class TurnedOffBySystem(
+        val `tool`: org.matrix.rustcomponents.sdk.SpiralToolLabel) : SpiralToolsRowLine()
+        
+    {
+        
+
+        companion object
+    }
+    
+    data class LanguageChanged(
+        val `byYou`: kotlin.Boolean, 
+        val `from`: kotlin.String, 
+        val `to`: kotlin.String) : SpiralToolsRowLine()
+        
+    {
+        
+
+        companion object
+    }
+    
+    data class Changed(
+        val `byYou`: kotlin.Boolean, 
+        val `tool`: org.matrix.rustcomponents.sdk.SpiralToolLabel) : SpiralToolsRowLine()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * The agent's tools now; none is «turned all tools off».
+     */
+    data class Snapshot(
+        val `tools`: List<org.matrix.rustcomponents.sdk.SpiralToolLabel>) : SpiralToolsRowLine()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * «updated its tools»: the event can't be read.
+     */
+    object Updated : SpiralToolsRowLine()
+    
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralToolsRowLine : FfiConverterRustBuffer<SpiralToolsRowLine>{
+    override fun read(buf: ByteBuffer): SpiralToolsRowLine {
+        return when(buf.getInt()) {
+            1 -> SpiralToolsRowLine.TurnedOn(
+                FfiConverterBoolean.read(buf),
+                FfiConverterTypeSpiralToolLabel.read(buf),
+                )
+            2 -> SpiralToolsRowLine.TurnedOff(
+                FfiConverterBoolean.read(buf),
+                FfiConverterTypeSpiralToolLabel.read(buf),
+                )
+            3 -> SpiralToolsRowLine.TurnedOffBySystem(
+                FfiConverterTypeSpiralToolLabel.read(buf),
+                )
+            4 -> SpiralToolsRowLine.LanguageChanged(
+                FfiConverterBoolean.read(buf),
+                FfiConverterString.read(buf),
+                FfiConverterString.read(buf),
+                )
+            5 -> SpiralToolsRowLine.Changed(
+                FfiConverterBoolean.read(buf),
+                FfiConverterTypeSpiralToolLabel.read(buf),
+                )
+            6 -> SpiralToolsRowLine.Snapshot(
+                FfiConverterSequenceTypeSpiralToolLabel.read(buf),
+                )
+            7 -> SpiralToolsRowLine.Updated
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralToolsRowLine): ULong = when(value) {
+        is SpiralToolsRowLine.TurnedOn -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterBoolean.allocationSize(value.`byYou`)
+                + FfiConverterTypeSpiralToolLabel.allocationSize(value.`tool`)
+            )
+        }
+        is SpiralToolsRowLine.TurnedOff -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterBoolean.allocationSize(value.`byYou`)
+                + FfiConverterTypeSpiralToolLabel.allocationSize(value.`tool`)
+            )
+        }
+        is SpiralToolsRowLine.TurnedOffBySystem -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralToolLabel.allocationSize(value.`tool`)
+            )
+        }
+        is SpiralToolsRowLine.LanguageChanged -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterBoolean.allocationSize(value.`byYou`)
+                + FfiConverterString.allocationSize(value.`from`)
+                + FfiConverterString.allocationSize(value.`to`)
+            )
+        }
+        is SpiralToolsRowLine.Changed -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterBoolean.allocationSize(value.`byYou`)
+                + FfiConverterTypeSpiralToolLabel.allocationSize(value.`tool`)
+            )
+        }
+        is SpiralToolsRowLine.Snapshot -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterSequenceTypeSpiralToolLabel.allocationSize(value.`tools`)
+            )
+        }
+        is SpiralToolsRowLine.Updated -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralToolsRowLine, buf: ByteBuffer) {
+        when(value) {
+            is SpiralToolsRowLine.TurnedOn -> {
+                buf.putInt(1)
+                FfiConverterBoolean.write(value.`byYou`, buf)
+                FfiConverterTypeSpiralToolLabel.write(value.`tool`, buf)
+                Unit
+            }
+            is SpiralToolsRowLine.TurnedOff -> {
+                buf.putInt(2)
+                FfiConverterBoolean.write(value.`byYou`, buf)
+                FfiConverterTypeSpiralToolLabel.write(value.`tool`, buf)
+                Unit
+            }
+            is SpiralToolsRowLine.TurnedOffBySystem -> {
+                buf.putInt(3)
+                FfiConverterTypeSpiralToolLabel.write(value.`tool`, buf)
+                Unit
+            }
+            is SpiralToolsRowLine.LanguageChanged -> {
+                buf.putInt(4)
+                FfiConverterBoolean.write(value.`byYou`, buf)
+                FfiConverterString.write(value.`from`, buf)
+                FfiConverterString.write(value.`to`, buf)
+                Unit
+            }
+            is SpiralToolsRowLine.Changed -> {
+                buf.putInt(5)
+                FfiConverterBoolean.write(value.`byYou`, buf)
+                FfiConverterTypeSpiralToolLabel.write(value.`tool`, buf)
+                Unit
+            }
+            is SpiralToolsRowLine.Snapshot -> {
+                buf.putInt(6)
+                FfiConverterSequenceTypeSpiralToolLabel.write(value.`tools`, buf)
+                Unit
+            }
+            is SpiralToolsRowLine.Updated -> {
+                buf.putInt(7)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * When a tool runs (`TriggerKind`).
+ */
+sealed class SpiralTriggerKind {
+    
+    data class OnMessage(
+        val `senderScope`: org.matrix.rustcomponents.sdk.SpiralAudienceScope) : SpiralTriggerKind()
+        
+    {
+        
+
+        companion object
+    }
+    
+    data class OnVoiceCall(
+        val `speakerScope`: org.matrix.rustcomponents.sdk.SpiralAudienceScope) : SpiralTriggerKind()
+        
+    {
+        
+
+        companion object
+    }
+    
+    data class Unknown(
+        val `kind`: kotlin.String) : SpiralTriggerKind()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralTriggerKind : FfiConverterRustBuffer<SpiralTriggerKind>{
+    override fun read(buf: ByteBuffer): SpiralTriggerKind {
+        return when(buf.getInt()) {
+            1 -> SpiralTriggerKind.OnMessage(
+                FfiConverterTypeSpiralAudienceScope.read(buf),
+                )
+            2 -> SpiralTriggerKind.OnVoiceCall(
+                FfiConverterTypeSpiralAudienceScope.read(buf),
+                )
+            3 -> SpiralTriggerKind.Unknown(
+                FfiConverterString.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralTriggerKind): ULong = when(value) {
+        is SpiralTriggerKind.OnMessage -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralAudienceScope.allocationSize(value.`senderScope`)
+            )
+        }
+        is SpiralTriggerKind.OnVoiceCall -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralAudienceScope.allocationSize(value.`speakerScope`)
+            )
+        }
+        is SpiralTriggerKind.Unknown -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`kind`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralTriggerKind, buf: ByteBuffer) {
+        when(value) {
+            is SpiralTriggerKind.OnMessage -> {
+                buf.putInt(1)
+                FfiConverterTypeSpiralAudienceScope.write(value.`senderScope`, buf)
+                Unit
+            }
+            is SpiralTriggerKind.OnVoiceCall -> {
+                buf.putInt(2)
+                FfiConverterTypeSpiralAudienceScope.write(value.`speakerScope`, buf)
+                Unit
+            }
+            is SpiralTriggerKind.Unknown -> {
+                buf.putInt(3)
+                FfiConverterString.write(value.`kind`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * What becomes of a write of this user's once its own event is back.
+ */
+sealed class SpiralWriteOutcome {
+    
+    /**
+     * It was the first at its `seq` in room order: it counts. Nothing to do.
+     */
+    object Landed : SpiralWriteOutcome()
+    
+    
+    /**
+     * It lost its `seq` and what of it stands means the same on the new
+     * state: put `write` in its place among the pending writes, redact
+     * `redact_event_id`, then send `content_json` under `transaction_id`.
+     * Nothing is shown.
+     */
+    data class Resend(
+        /**
+         * What is sent, at the next `seq`, marked `is_resend`: the app's own
+         * `op_json` when the whole operation is sent again; when members a
+         * later write overrode were left out, the crate's encoding of the
+         * rest. Its `transaction_id` is the resend's, below.
+         */
+        val `write`: org.matrix.rustcomponents.sdk.SpiralPendingWrite, 
+        /**
+         * The state with every write on the way and this one applied.
+         */
+        val `echoStateJson`: kotlin.String, 
+        /**
+         * The action's `content`, compact JSON, to send as
+         * `com.spiral.app.action` exactly as it is: no mentions (the lost
+         * event already pinged them), and the lost event's own summary only
+         * when the whole operation is sent again.
+         */
+        val `contentJson`: kotlin.String, 
+        /**
+         * The transaction ID to send `content_json` under, every try
+         * (`Room::send_raw_returning_event_id`'s `transaction_id`): derived
+         * from the lost event, so a try whose answer was lost, or a second
+         * answer for the same lost event, is one event at the server.
+         */
+        val `transactionId`: kotlin.String, 
+        /**
+         * The lost event, to redact before the send.
+         */
+        val `redactEventId`: kotlin.String) : SpiralWriteOutcome()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * It lost its `seq`, or the post cut it, and is not sent again: tell the
+     * person their move didn't count; redact `redact_event_id`.
+     */
+    data class Refused(
+        val `reason`: org.matrix.rustcomponents.sdk.SpiralResendRefusal, 
+        val `redactEventId`: kotlin.String) : SpiralWriteOutcome()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * It lost its `seq`, and later writes of this user override every member
+     * of it; or the app had taken it back before its event returned
+     * (`settle_returned_write`), and the person was told then: drop it, show
+     * nothing, redact `redact_event_id`.
+     */
+    data class Superseded(
+        val `redactEventId`: kotlin.String) : SpiralWriteOutcome()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * An earlier event of the same write, under its transaction ID and
+     * `seq`, came first: a try sent again after the server had forgotten the
+     * ID made this second event. The write counts through the first, or is
+     * settled with it; this copy is no move: drop it, show nothing, redact
+     * `redact_event_id`.
+     */
+    data class Duplicate(
+        val `redactEventId`: kotlin.String) : SpiralWriteOutcome()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * No action by its ID is held, and none was cut: it was redacted (a lost
+     * one the app redacted included), or isn't absorbed yet. The write
+     * leaves; nothing is sent, shown or redacted.
+     */
+    object Gone : SpiralWriteOutcome()
+    
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralWriteOutcome : FfiConverterRustBuffer<SpiralWriteOutcome>{
+    override fun read(buf: ByteBuffer): SpiralWriteOutcome {
+        return when(buf.getInt()) {
+            1 -> SpiralWriteOutcome.Landed
+            2 -> SpiralWriteOutcome.Resend(
+                FfiConverterTypeSpiralPendingWrite.read(buf),
+                FfiConverterString.read(buf),
+                FfiConverterString.read(buf),
+                FfiConverterString.read(buf),
+                FfiConverterString.read(buf),
+                )
+            3 -> SpiralWriteOutcome.Refused(
+                FfiConverterTypeSpiralResendRefusal.read(buf),
+                FfiConverterString.read(buf),
+                )
+            4 -> SpiralWriteOutcome.Superseded(
+                FfiConverterString.read(buf),
+                )
+            5 -> SpiralWriteOutcome.Duplicate(
+                FfiConverterString.read(buf),
+                )
+            6 -> SpiralWriteOutcome.Gone
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralWriteOutcome): ULong = when(value) {
+        is SpiralWriteOutcome.Landed -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralWriteOutcome.Resend -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralPendingWrite.allocationSize(value.`write`)
+                + FfiConverterString.allocationSize(value.`echoStateJson`)
+                + FfiConverterString.allocationSize(value.`contentJson`)
+                + FfiConverterString.allocationSize(value.`transactionId`)
+                + FfiConverterString.allocationSize(value.`redactEventId`)
+            )
+        }
+        is SpiralWriteOutcome.Refused -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralResendRefusal.allocationSize(value.`reason`)
+                + FfiConverterString.allocationSize(value.`redactEventId`)
+            )
+        }
+        is SpiralWriteOutcome.Superseded -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`redactEventId`)
+            )
+        }
+        is SpiralWriteOutcome.Duplicate -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterString.allocationSize(value.`redactEventId`)
+            )
+        }
+        is SpiralWriteOutcome.Gone -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralWriteOutcome, buf: ByteBuffer) {
+        when(value) {
+            is SpiralWriteOutcome.Landed -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralWriteOutcome.Resend -> {
+                buf.putInt(2)
+                FfiConverterTypeSpiralPendingWrite.write(value.`write`, buf)
+                FfiConverterString.write(value.`echoStateJson`, buf)
+                FfiConverterString.write(value.`contentJson`, buf)
+                FfiConverterString.write(value.`transactionId`, buf)
+                FfiConverterString.write(value.`redactEventId`, buf)
+                Unit
+            }
+            is SpiralWriteOutcome.Refused -> {
+                buf.putInt(3)
+                FfiConverterTypeSpiralResendRefusal.write(value.`reason`, buf)
+                FfiConverterString.write(value.`redactEventId`, buf)
+                Unit
+            }
+            is SpiralWriteOutcome.Superseded -> {
+                buf.putInt(4)
+                FfiConverterString.write(value.`redactEventId`, buf)
+                Unit
+            }
+            is SpiralWriteOutcome.Duplicate -> {
+                buf.putInt(5)
+                FfiConverterString.write(value.`redactEventId`, buf)
+                Unit
+            }
+            is SpiralWriteOutcome.Gone -> {
+                buf.putInt(6)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+
+
+/**
+ * Why a write may not go out.
+ */
+sealed class SpiralWriteRefusal: kotlin.Exception() {
+    
+    /**
+     * The operation cannot be read, or holds a number other than an integer
+     * within ±(2^53 - 1).
+     */
+    class NotAnOperation(
+        ) : SpiralWriteRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * It writes into another user's namespace.
+     */
+    class NotOwner(
+        ) : SpiralWriteRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * Every reader's fold would stop at the budget before all of it, or
+     * something applied today, was applied.
+     */
+    class StateTooLarge(
+        ) : SpiralWriteRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The post has as many actions as a reader keeps.
+     */
+    class TooManyActions(
+        ) : SpiralWriteRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The post has used every `seq`, or the one given is none.
+     */
+    class SequenceExhausted(
+        ) : SpiralWriteRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The summary is not a JSON object, nests deeper than 32 levels (the
+     * object itself is one), or breaks the number rule.
+     */
+    class NotASummary(
+        ) : SpiralWriteRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The action is past the bound every reader holds it to.
+     */
+    class ActionTooLarge(
+        ) : SpiralWriteRefusal() {
+        override val message
+            get() = ""
+    }
+    
+
+    
+
+
+    companion object ErrorHandler : UniffiRustCallStatusErrorHandler<SpiralWriteRefusal> {
+        override fun lift(error_buf: RustBuffer.ByValue): SpiralWriteRefusal = FfiConverterTypeSpiralWriteRefusal.lift(error_buf)
+    }
+
+    
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralWriteRefusal : FfiConverterRustBuffer<SpiralWriteRefusal> {
+    override fun read(buf: ByteBuffer): SpiralWriteRefusal {
+        
+
+        return when(buf.getInt()) {
+            1 -> SpiralWriteRefusal.NotAnOperation()
+            2 -> SpiralWriteRefusal.NotOwner()
+            3 -> SpiralWriteRefusal.StateTooLarge()
+            4 -> SpiralWriteRefusal.TooManyActions()
+            5 -> SpiralWriteRefusal.SequenceExhausted()
+            6 -> SpiralWriteRefusal.NotASummary()
+            7 -> SpiralWriteRefusal.ActionTooLarge()
+            else -> throw RuntimeException("invalid error enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralWriteRefusal): ULong {
+        return when(value) {
+            is SpiralWriteRefusal.NotAnOperation -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralWriteRefusal.NotOwner -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralWriteRefusal.StateTooLarge -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralWriteRefusal.TooManyActions -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralWriteRefusal.SequenceExhausted -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralWriteRefusal.NotASummary -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralWriteRefusal.ActionTooLarge -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralWriteRefusal, buf: ByteBuffer) {
+        when(value) {
+            is SpiralWriteRefusal.NotAnOperation -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralWriteRefusal.NotOwner -> {
+                buf.putInt(2)
+                Unit
+            }
+            is SpiralWriteRefusal.StateTooLarge -> {
+                buf.putInt(3)
+                Unit
+            }
+            is SpiralWriteRefusal.TooManyActions -> {
+                buf.putInt(4)
+                Unit
+            }
+            is SpiralWriteRefusal.SequenceExhausted -> {
+                buf.putInt(5)
+                Unit
+            }
+            is SpiralWriteRefusal.NotASummary -> {
+                buf.putInt(6)
+                Unit
+            }
+            is SpiralWriteRefusal.ActionTooLarge -> {
+                buf.putInt(7)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+
+}
 
 
 
@@ -73978,6 +91757,206 @@ public object FfiConverterTypeSpaceServiceSpaceFiltersListener: FfiConverterCall
 
 
 /**
+ * Writes an answer's value into the app's map, as the verdict says. Called
+ * under the cores' lock, so that no other step comes between the verdict and
+ * the write: it must be quick, must not throw and must not call the cores.
+ */
+public interface SpiralAgentsAnswerWriter {
+    
+    /**
+     * Follow the verdict.
+     */
+    fun `write`(`verdict`: SpiralVerdict)
+    
+    companion object
+}
+
+
+
+// Put the implementation in an object so we don't pollute the top-level namespace
+internal object uniffiCallbackInterfaceSpiralAgentsAnswerWriter {
+    internal object `write`: UniffiCallbackInterfaceSpiralAgentsAnswerWriterMethod0 {
+        override fun callback(`uniffiHandle`: Long,`verdict`: RustBuffer.ByValue,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,) {
+            val uniffiObj = FfiConverterTypeSpiralAgentsAnswerWriter.handleMap.get(uniffiHandle)
+            val makeCall = { ->
+                uniffiObj.`write`(
+                    FfiConverterTypeSpiralVerdict.lift(`verdict`),
+                )
+            }
+            val writeReturn = { _: Unit -> Unit }
+            uniffiTraitInterfaceCall(uniffiCallStatus, makeCall, writeReturn)
+        }
+    }
+
+    internal object uniffiFree: UniffiCallbackInterfaceFree {
+        override fun callback(handle: Long) {
+            FfiConverterTypeSpiralAgentsAnswerWriter.handleMap.remove(handle)
+        }
+    }
+
+    internal object uniffiClone: UniffiCallbackInterfaceClone {
+        override fun callback(handle: Long): Long {
+            return FfiConverterTypeSpiralAgentsAnswerWriter.handleMap.clone(handle)
+        }
+    }
+
+    internal var vtable = UniffiVTableCallbackInterfaceSpiralAgentsAnswerWriter.UniffiByValue(
+        uniffiFree,
+        uniffiClone,
+        `write`,
+    )
+
+    // Registers the foreign callback with the Rust side.
+    // This method is generated for each callback interface.
+    internal fun register(lib: UniffiLib) {
+        lib.uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralagentsanswerwriter(vtable)
+    }
+}
+
+/**
+ * The ffiConverter which transforms the Callbacks in to handles to pass to Rust.
+ *
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAgentsAnswerWriter: FfiConverterCallbackInterface<SpiralAgentsAnswerWriter>()
+
+
+
+
+
+/**
+ * Hears an Agents view.
+ */
+public interface SpiralAgentsListener {
+    
+    /**
+     * The view now; never the same value twice in a row.
+     */
+    fun `onUpdate`(`value`: SpiralAgentsViewValue)
+    
+    companion object
+}
+
+
+
+// Put the implementation in an object so we don't pollute the top-level namespace
+internal object uniffiCallbackInterfaceSpiralAgentsListener {
+    internal object `onUpdate`: UniffiCallbackInterfaceSpiralAgentsListenerMethod0 {
+        override fun callback(`uniffiHandle`: Long,`value`: RustBuffer.ByValue,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,) {
+            val uniffiObj = FfiConverterTypeSpiralAgentsListener.handleMap.get(uniffiHandle)
+            val makeCall = { ->
+                uniffiObj.`onUpdate`(
+                    FfiConverterTypeSpiralAgentsViewValue.lift(`value`),
+                )
+            }
+            val writeReturn = { _: Unit -> Unit }
+            uniffiTraitInterfaceCall(uniffiCallStatus, makeCall, writeReturn)
+        }
+    }
+
+    internal object uniffiFree: UniffiCallbackInterfaceFree {
+        override fun callback(handle: Long) {
+            FfiConverterTypeSpiralAgentsListener.handleMap.remove(handle)
+        }
+    }
+
+    internal object uniffiClone: UniffiCallbackInterfaceClone {
+        override fun callback(handle: Long): Long {
+            return FfiConverterTypeSpiralAgentsListener.handleMap.clone(handle)
+        }
+    }
+
+    internal var vtable = UniffiVTableCallbackInterfaceSpiralAgentsListener.UniffiByValue(
+        uniffiFree,
+        uniffiClone,
+        `onUpdate`,
+    )
+
+    // Registers the foreign callback with the Rust side.
+    // This method is generated for each callback interface.
+    internal fun register(lib: UniffiLib) {
+        lib.uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralagentslistener(vtable)
+    }
+}
+
+/**
+ * The ffiConverter which transforms the Callbacks in to handles to pass to Rust.
+ *
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAgentsListener: FfiConverterCallbackInterface<SpiralAgentsListener>()
+
+
+
+
+
+/**
+ * Writes the person's consent, as the server took it, into the app's map.
+ * Called under the cores' lock, as [`SpiralAgentsAnswerWriter`].
+ */
+public interface SpiralConsentWriter {
+    
+    /**
+     * Write it.
+     */
+    fun `write`()
+    
+    companion object
+}
+
+
+
+// Put the implementation in an object so we don't pollute the top-level namespace
+internal object uniffiCallbackInterfaceSpiralConsentWriter {
+    internal object `write`: UniffiCallbackInterfaceSpiralConsentWriterMethod0 {
+        override fun callback(`uniffiHandle`: Long,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,) {
+            val uniffiObj = FfiConverterTypeSpiralConsentWriter.handleMap.get(uniffiHandle)
+            val makeCall = { ->
+                uniffiObj.`write`(
+                )
+            }
+            val writeReturn = { _: Unit -> Unit }
+            uniffiTraitInterfaceCall(uniffiCallStatus, makeCall, writeReturn)
+        }
+    }
+
+    internal object uniffiFree: UniffiCallbackInterfaceFree {
+        override fun callback(handle: Long) {
+            FfiConverterTypeSpiralConsentWriter.handleMap.remove(handle)
+        }
+    }
+
+    internal object uniffiClone: UniffiCallbackInterfaceClone {
+        override fun callback(handle: Long): Long {
+            return FfiConverterTypeSpiralConsentWriter.handleMap.clone(handle)
+        }
+    }
+
+    internal var vtable = UniffiVTableCallbackInterfaceSpiralConsentWriter.UniffiByValue(
+        uniffiFree,
+        uniffiClone,
+        `write`,
+    )
+
+    // Registers the foreign callback with the Rust side.
+    // This method is generated for each callback interface.
+    internal fun register(lib: UniffiLib) {
+        lib.uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralconsentwriter(vtable)
+    }
+}
+
+/**
+ * The ffiConverter which transforms the Callbacks in to handles to pass to Rust.
+ *
+ * @suppress
+ */
+public object FfiConverterTypeSpiralConsentWriter: FfiConverterCallbackInterface<SpiralConsentWriter>()
+
+
+
+
+
+/**
  * Receives events of the requested types as they reach the room.
  */
 public interface SpiralEventListener {
@@ -74039,6 +92018,428 @@ internal object uniffiCallbackInterfaceSpiralEventListener {
  * @suppress
  */
 public object FfiConverterTypeSpiralEventListener: FfiConverterCallbackInterface<SpiralEventListener>()
+
+
+
+
+
+/**
+ * Turns a list's read into its answer, inside the step, with what the list
+ * holds then: nothing that came meanwhile is lost. Called under the cores'
+ * lock: it must be quick and pure, must not throw and must not call the
+ * cores.
+ */
+public interface SpiralFeedListAnswerer {
+    
+    /**
+     * The answer, given what the list holds; `held` is `None` before it was
+     * read.
+     */
+    fun `answer`(`held`: SpiralFeedListValues?): SpiralFeedListAnswer
+    
+    companion object
+}
+
+
+
+// Put the implementation in an object so we don't pollute the top-level namespace
+internal object uniffiCallbackInterfaceSpiralFeedListAnswerer {
+    internal object `answer`: UniffiCallbackInterfaceSpiralFeedListAnswererMethod0 {
+        override fun callback(`uniffiHandle`: Long,`held`: RustBuffer.ByValue,`uniffiOutReturn`: RustBuffer,uniffiCallStatus: UniffiRustCallStatus,) {
+            val uniffiObj = FfiConverterTypeSpiralFeedListAnswerer.handleMap.get(uniffiHandle)
+            val makeCall = { ->
+                uniffiObj.`answer`(
+                    FfiConverterOptionalTypeSpiralFeedListValues.lift(`held`),
+                )
+            }
+            val writeReturn = { value: SpiralFeedListAnswer -> uniffiOutReturn.setValue(FfiConverterTypeSpiralFeedListAnswer.lower(value)) }
+            uniffiTraitInterfaceCall(uniffiCallStatus, makeCall, writeReturn)
+        }
+    }
+
+    internal object uniffiFree: UniffiCallbackInterfaceFree {
+        override fun callback(handle: Long) {
+            FfiConverterTypeSpiralFeedListAnswerer.handleMap.remove(handle)
+        }
+    }
+
+    internal object uniffiClone: UniffiCallbackInterfaceClone {
+        override fun callback(handle: Long): Long {
+            return FfiConverterTypeSpiralFeedListAnswerer.handleMap.clone(handle)
+        }
+    }
+
+    internal var vtable = UniffiVTableCallbackInterfaceSpiralFeedListAnswerer.UniffiByValue(
+        uniffiFree,
+        uniffiClone,
+        `answer`,
+    )
+
+    // Registers the foreign callback with the Rust side.
+    // This method is generated for each callback interface.
+    internal fun register(lib: UniffiLib) {
+        lib.uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralfeedlistanswerer(vtable)
+    }
+}
+
+/**
+ * The ffiConverter which transforms the Callbacks in to handles to pass to Rust.
+ *
+ * @suppress
+ */
+public object FfiConverterTypeSpiralFeedListAnswerer: FfiConverterCallbackInterface<SpiralFeedListAnswerer>()
+
+
+
+
+
+/**
+ * Hears a feed view.
+ */
+public interface SpiralFeedListener {
+    
+    /**
+     * The view now; never the same value twice in a row.
+     */
+    fun `onUpdate`(`value`: SpiralFeedViewValue)
+    
+    companion object
+}
+
+
+
+// Put the implementation in an object so we don't pollute the top-level namespace
+internal object uniffiCallbackInterfaceSpiralFeedListener {
+    internal object `onUpdate`: UniffiCallbackInterfaceSpiralFeedListenerMethod0 {
+        override fun callback(`uniffiHandle`: Long,`value`: RustBuffer.ByValue,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,) {
+            val uniffiObj = FfiConverterTypeSpiralFeedListener.handleMap.get(uniffiHandle)
+            val makeCall = { ->
+                uniffiObj.`onUpdate`(
+                    FfiConverterTypeSpiralFeedViewValue.lift(`value`),
+                )
+            }
+            val writeReturn = { _: Unit -> Unit }
+            uniffiTraitInterfaceCall(uniffiCallStatus, makeCall, writeReturn)
+        }
+    }
+
+    internal object uniffiFree: UniffiCallbackInterfaceFree {
+        override fun callback(handle: Long) {
+            FfiConverterTypeSpiralFeedListener.handleMap.remove(handle)
+        }
+    }
+
+    internal object uniffiClone: UniffiCallbackInterfaceClone {
+        override fun callback(handle: Long): Long {
+            return FfiConverterTypeSpiralFeedListener.handleMap.clone(handle)
+        }
+    }
+
+    internal var vtable = UniffiVTableCallbackInterfaceSpiralFeedListener.UniffiByValue(
+        uniffiFree,
+        uniffiClone,
+        `onUpdate`,
+    )
+
+    // Registers the foreign callback with the Rust side.
+    // This method is generated for each callback interface.
+    internal fun register(lib: UniffiLib) {
+        lib.uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralfeedlistener(vtable)
+    }
+}
+
+/**
+ * The ffiConverter which transforms the Callbacks in to handles to pass to Rust.
+ *
+ * @suppress
+ */
+public object FfiConverterTypeSpiralFeedListener: FfiConverterCallbackInterface<SpiralFeedListener>()
+
+
+
+
+
+/**
+ * Writes an own edit into the app's map, as told. Called under the cores'
+ * lock, as [`SpiralAgentsAnswerWriter`].
+ */
+public interface SpiralOwnEditWriter {
+    
+    /**
+     * Write the edit where told.
+     */
+    fun `write`(`edit`: SpiralOwnEdit)
+    
+    companion object
+}
+
+
+
+// Put the implementation in an object so we don't pollute the top-level namespace
+internal object uniffiCallbackInterfaceSpiralOwnEditWriter {
+    internal object `write`: UniffiCallbackInterfaceSpiralOwnEditWriterMethod0 {
+        override fun callback(`uniffiHandle`: Long,`edit`: RustBuffer.ByValue,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,) {
+            val uniffiObj = FfiConverterTypeSpiralOwnEditWriter.handleMap.get(uniffiHandle)
+            val makeCall = { ->
+                uniffiObj.`write`(
+                    FfiConverterTypeSpiralOwnEdit.lift(`edit`),
+                )
+            }
+            val writeReturn = { _: Unit -> Unit }
+            uniffiTraitInterfaceCall(uniffiCallStatus, makeCall, writeReturn)
+        }
+    }
+
+    internal object uniffiFree: UniffiCallbackInterfaceFree {
+        override fun callback(handle: Long) {
+            FfiConverterTypeSpiralOwnEditWriter.handleMap.remove(handle)
+        }
+    }
+
+    internal object uniffiClone: UniffiCallbackInterfaceClone {
+        override fun callback(handle: Long): Long {
+            return FfiConverterTypeSpiralOwnEditWriter.handleMap.clone(handle)
+        }
+    }
+
+    internal var vtable = UniffiVTableCallbackInterfaceSpiralOwnEditWriter.UniffiByValue(
+        uniffiFree,
+        uniffiClone,
+        `write`,
+    )
+
+    // Registers the foreign callback with the Rust side.
+    // This method is generated for each callback interface.
+    internal fun register(lib: UniffiLib) {
+        lib.uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralowneditwriter(vtable)
+    }
+}
+
+/**
+ * The ffiConverter which transforms the Callbacks in to handles to pass to Rust.
+ *
+ * @suppress
+ */
+public object FfiConverterTypeSpiralOwnEditWriter: FfiConverterCallbackInterface<SpiralOwnEditWriter>()
+
+
+
+
+
+/**
+ * Writes the person's own write into the app's map. Called under the cores'
+ * lock, as [`SpiralAgentsAnswerWriter`], and only when a value is held.
+ */
+public interface SpiralOwnWriteWriter {
+    
+    /**
+     * Write it.
+     */
+    fun `write`()
+    
+    companion object
+}
+
+
+
+// Put the implementation in an object so we don't pollute the top-level namespace
+internal object uniffiCallbackInterfaceSpiralOwnWriteWriter {
+    internal object `write`: UniffiCallbackInterfaceSpiralOwnWriteWriterMethod0 {
+        override fun callback(`uniffiHandle`: Long,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,) {
+            val uniffiObj = FfiConverterTypeSpiralOwnWriteWriter.handleMap.get(uniffiHandle)
+            val makeCall = { ->
+                uniffiObj.`write`(
+                )
+            }
+            val writeReturn = { _: Unit -> Unit }
+            uniffiTraitInterfaceCall(uniffiCallStatus, makeCall, writeReturn)
+        }
+    }
+
+    internal object uniffiFree: UniffiCallbackInterfaceFree {
+        override fun callback(handle: Long) {
+            FfiConverterTypeSpiralOwnWriteWriter.handleMap.remove(handle)
+        }
+    }
+
+    internal object uniffiClone: UniffiCallbackInterfaceClone {
+        override fun callback(handle: Long): Long {
+            return FfiConverterTypeSpiralOwnWriteWriter.handleMap.clone(handle)
+        }
+    }
+
+    internal var vtable = UniffiVTableCallbackInterfaceSpiralOwnWriteWriter.UniffiByValue(
+        uniffiFree,
+        uniffiClone,
+        `write`,
+    )
+
+    // Registers the foreign callback with the Rust side.
+    // This method is generated for each callback interface.
+    internal fun register(lib: UniffiLib) {
+        lib.uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralownwritewriter(vtable)
+    }
+}
+
+/**
+ * The ffiConverter which transforms the Callbacks in to handles to pass to Rust.
+ *
+ * @suppress
+ */
+public object FfiConverterTypeSpiralOwnWriteWriter: FfiConverterCallbackInterface<SpiralOwnWriteWriter>()
+
+
+
+
+
+/**
+ * Where the app performs what the cores ask for. Called from the session's
+ * task, never under the cores' lock. Implementations must not throw: a
+ * batch whose call fails is lost.
+ */
+public interface SpiralPlatformEffects {
+    
+    /**
+     * Reads and sends for the feed, in order. Every ticket is answered once,
+     * also when the request was cancelled.
+     */
+    fun `onFeedEffects`(`effects`: List<SpiralFeedEffect>)
+    
+    /**
+     * Reads and waits for the Agents tab, in order.
+     */
+    fun `onAgentsEffects`(`effects`: List<SpiralAgentsEffect>)
+    
+    companion object
+}
+
+
+
+// Put the implementation in an object so we don't pollute the top-level namespace
+internal object uniffiCallbackInterfaceSpiralPlatformEffects {
+    internal object `onFeedEffects`: UniffiCallbackInterfaceSpiralPlatformEffectsMethod0 {
+        override fun callback(`uniffiHandle`: Long,`effects`: RustBuffer.ByValue,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,) {
+            val uniffiObj = FfiConverterTypeSpiralPlatformEffects.handleMap.get(uniffiHandle)
+            val makeCall = { ->
+                uniffiObj.`onFeedEffects`(
+                    FfiConverterSequenceTypeSpiralFeedEffect.lift(`effects`),
+                )
+            }
+            val writeReturn = { _: Unit -> Unit }
+            uniffiTraitInterfaceCall(uniffiCallStatus, makeCall, writeReturn)
+        }
+    }
+    internal object `onAgentsEffects`: UniffiCallbackInterfaceSpiralPlatformEffectsMethod1 {
+        override fun callback(`uniffiHandle`: Long,`effects`: RustBuffer.ByValue,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,) {
+            val uniffiObj = FfiConverterTypeSpiralPlatformEffects.handleMap.get(uniffiHandle)
+            val makeCall = { ->
+                uniffiObj.`onAgentsEffects`(
+                    FfiConverterSequenceTypeSpiralAgentsEffect.lift(`effects`),
+                )
+            }
+            val writeReturn = { _: Unit -> Unit }
+            uniffiTraitInterfaceCall(uniffiCallStatus, makeCall, writeReturn)
+        }
+    }
+
+    internal object uniffiFree: UniffiCallbackInterfaceFree {
+        override fun callback(handle: Long) {
+            FfiConverterTypeSpiralPlatformEffects.handleMap.remove(handle)
+        }
+    }
+
+    internal object uniffiClone: UniffiCallbackInterfaceClone {
+        override fun callback(handle: Long): Long {
+            return FfiConverterTypeSpiralPlatformEffects.handleMap.clone(handle)
+        }
+    }
+
+    internal var vtable = UniffiVTableCallbackInterfaceSpiralPlatformEffects.UniffiByValue(
+        uniffiFree,
+        uniffiClone,
+        `onFeedEffects`,
+        `onAgentsEffects`,
+    )
+
+    // Registers the foreign callback with the Rust side.
+    // This method is generated for each callback interface.
+    internal fun register(lib: UniffiLib) {
+        lib.uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralplatformeffects(vtable)
+    }
+}
+
+/**
+ * The ffiConverter which transforms the Callbacks in to handles to pass to Rust.
+ *
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPlatformEffects: FfiConverterCallbackInterface<SpiralPlatformEffects>()
+
+
+
+
+
+/**
+ * Hears the connection's state.
+ */
+public interface SpiralSyncStateListener {
+    
+    /**
+     * The state now; the same state is not told twice in a row.
+     */
+    fun `onUpdate`(`state`: SpiralSyncState)
+    
+    companion object
+}
+
+
+
+// Put the implementation in an object so we don't pollute the top-level namespace
+internal object uniffiCallbackInterfaceSpiralSyncStateListener {
+    internal object `onUpdate`: UniffiCallbackInterfaceSpiralSyncStateListenerMethod0 {
+        override fun callback(`uniffiHandle`: Long,`state`: RustBuffer.ByValue,`uniffiOutReturn`: Pointer,uniffiCallStatus: UniffiRustCallStatus,) {
+            val uniffiObj = FfiConverterTypeSpiralSyncStateListener.handleMap.get(uniffiHandle)
+            val makeCall = { ->
+                uniffiObj.`onUpdate`(
+                    FfiConverterTypeSpiralSyncState.lift(`state`),
+                )
+            }
+            val writeReturn = { _: Unit -> Unit }
+            uniffiTraitInterfaceCall(uniffiCallStatus, makeCall, writeReturn)
+        }
+    }
+
+    internal object uniffiFree: UniffiCallbackInterfaceFree {
+        override fun callback(handle: Long) {
+            FfiConverterTypeSpiralSyncStateListener.handleMap.remove(handle)
+        }
+    }
+
+    internal object uniffiClone: UniffiCallbackInterfaceClone {
+        override fun callback(handle: Long): Long {
+            return FfiConverterTypeSpiralSyncStateListener.handleMap.clone(handle)
+        }
+    }
+
+    internal var vtable = UniffiVTableCallbackInterfaceSpiralSyncStateListener.UniffiByValue(
+        uniffiFree,
+        uniffiClone,
+        `onUpdate`,
+    )
+
+    // Registers the foreign callback with the Rust side.
+    // This method is generated for each callback interface.
+    internal fun register(lib: UniffiLib) {
+        lib.uniffi_matrix_sdk_ffi_fn_init_callback_vtable_spiralsyncstatelistener(vtable)
+    }
+}
+
+/**
+ * The ffiConverter which transforms the Callbacks in to handles to pass to Rust.
+ *
+ * @suppress
+ */
+public object FfiConverterTypeSpiralSyncStateListener: FfiConverterCallbackInterface<SpiralSyncStateListener>()
 
 
 
@@ -75033,6 +93434,38 @@ public object FfiConverterOptionalULong: FfiConverterRustBuffer<kotlin.ULong?> {
         } else {
             buf.put(1)
             FfiConverterULong.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalLong: FfiConverterRustBuffer<kotlin.Long?> {
+    override fun read(buf: ByteBuffer): kotlin.Long? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterLong.read(buf)
+    }
+
+    override fun allocationSize(value: kotlin.Long?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterLong.allocationSize(value)
+        }
+    }
+
+    override fun write(value: kotlin.Long?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterLong.write(value, buf)
         }
     }
 }
@@ -76483,6 +94916,678 @@ public object FfiConverterOptionalTypeSpaceRoom: FfiConverterRustBuffer<SpaceRoo
 /**
  * @suppress
  */
+public object FfiConverterOptionalTypeSpiralAppActionNotification: FfiConverterRustBuffer<SpiralAppActionNotification?> {
+    override fun read(buf: ByteBuffer): SpiralAppActionNotification? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralAppActionNotification.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralAppActionNotification?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralAppActionNotification.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralAppActionNotification?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralAppActionNotification.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralAppPostSummary: FfiConverterRustBuffer<SpiralAppPostSummary?> {
+    override fun read(buf: ByteBuffer): SpiralAppPostSummary? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralAppPostSummary.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralAppPostSummary?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralAppPostSummary.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralAppPostSummary?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralAppPostSummary.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralCatalogStill: FfiConverterRustBuffer<SpiralCatalogStill?> {
+    override fun read(buf: ByteBuffer): SpiralCatalogStill? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralCatalogStill.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralCatalogStill?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralCatalogStill.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralCatalogStill?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralCatalogStill.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralCommentValues: FfiConverterRustBuffer<SpiralCommentValues?> {
+    override fun read(buf: ByteBuffer): SpiralCommentValues? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralCommentValues.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralCommentValues?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralCommentValues.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralCommentValues?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralCommentValues.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralFeedListValues: FfiConverterRustBuffer<SpiralFeedListValues?> {
+    override fun read(buf: ByteBuffer): SpiralFeedListValues? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralFeedListValues.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralFeedListValues?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralFeedListValues.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralFeedListValues?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralFeedListValues.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralFeedListView: FfiConverterRustBuffer<SpiralFeedListView?> {
+    override fun read(buf: ByteBuffer): SpiralFeedListView? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralFeedListView.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralFeedListView?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralFeedListView.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralFeedListView?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralFeedListView.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralLatestEventToolsRow: FfiConverterRustBuffer<SpiralLatestEventToolsRow?> {
+    override fun read(buf: ByteBuffer): SpiralLatestEventToolsRow? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralLatestEventToolsRow.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralLatestEventToolsRow?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralLatestEventToolsRow.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralLatestEventToolsRow?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralLatestEventToolsRow.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralLivePostMarker: FfiConverterRustBuffer<SpiralLivePostMarker?> {
+    override fun read(buf: ByteBuffer): SpiralLivePostMarker? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralLivePostMarker.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralLivePostMarker?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralLivePostMarker.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralLivePostMarker?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralLivePostMarker.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralMoveLine: FfiConverterRustBuffer<SpiralMoveLine?> {
+    override fun read(buf: ByteBuffer): SpiralMoveLine? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralMoveLine.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralMoveLine?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralMoveLine.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralMoveLine?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralMoveLine.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralMoveSender: FfiConverterRustBuffer<SpiralMoveSender?> {
+    override fun read(buf: ByteBuffer): SpiralMoveSender? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralMoveSender.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralMoveSender?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralMoveSender.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralMoveSender?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralMoveSender.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralParsedAction: FfiConverterRustBuffer<SpiralParsedAction?> {
+    override fun read(buf: ByteBuffer): SpiralParsedAction? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralParsedAction.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralParsedAction?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralParsedAction.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralParsedAction?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralParsedAction.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralPostManifest: FfiConverterRustBuffer<SpiralPostManifest?> {
+    override fun read(buf: ByteBuffer): SpiralPostManifest? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralPostManifest.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralPostManifest?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralPostManifest.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralPostManifest?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralPostManifest.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralPostOrigin: FfiConverterRustBuffer<SpiralPostOrigin?> {
+    override fun read(buf: ByteBuffer): SpiralPostOrigin? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralPostOrigin.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralPostOrigin?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralPostOrigin.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralPostOrigin?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralPostOrigin.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralPostValues: FfiConverterRustBuffer<SpiralPostValues?> {
+    override fun read(buf: ByteBuffer): SpiralPostValues? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralPostValues.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralPostValues?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralPostValues.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralPostValues?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralPostValues.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralRedaction: FfiConverterRustBuffer<SpiralRedaction?> {
+    override fun read(buf: ByteBuffer): SpiralRedaction? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralRedaction.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralRedaction?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralRedaction.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralRedaction?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralRedaction.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralReturnedWrite: FfiConverterRustBuffer<SpiralReturnedWrite?> {
+    override fun read(buf: ByteBuffer): SpiralReturnedWrite? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralReturnedWrite.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralReturnedWrite?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralReturnedWrite.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralReturnedWrite?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralReturnedWrite.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralRoomTools: FfiConverterRustBuffer<SpiralRoomTools?> {
+    override fun read(buf: ByteBuffer): SpiralRoomTools? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralRoomTools.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralRoomTools?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralRoomTools.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralRoomTools?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralRoomTools.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralToolForm: FfiConverterRustBuffer<SpiralToolForm?> {
+    override fun read(buf: ByteBuffer): SpiralToolForm? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralToolForm.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralToolForm?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralToolForm.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralToolForm?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralToolForm.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralToolsCatalog: FfiConverterRustBuffer<SpiralToolsCatalog?> {
+    override fun read(buf: ByteBuffer): SpiralToolsCatalog? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralToolsCatalog.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralToolsCatalog?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralToolsCatalog.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralToolsCatalog?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralToolsCatalog.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralToolsRow: FfiConverterRustBuffer<SpiralToolsRow?> {
+    override fun read(buf: ByteBuffer): SpiralToolsRow? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralToolsRow.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralToolsRow?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralToolsRow.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralToolsRow?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralToolsRow.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralWriteStart: FfiConverterRustBuffer<SpiralWriteStart?> {
+    override fun read(buf: ByteBuffer): SpiralWriteStart? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralWriteStart.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralWriteStart?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralWriteStart.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralWriteStart?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralWriteStart.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
 public object FfiConverterOptionalTypeSuccessorRoom: FfiConverterRustBuffer<SuccessorRoom?> {
     override fun read(buf: ByteBuffer): SuccessorRoom? {
         if (buf.get().toInt() == 0) {
@@ -77475,6 +96580,230 @@ public object FfiConverterOptionalTypeRtcCallIntent: FfiConverterRustBuffer<RtcC
 /**
  * @suppress
  */
+public object FfiConverterOptionalTypeSpiralAudienceScope: FfiConverterRustBuffer<SpiralAudienceScope?> {
+    override fun read(buf: ByteBuffer): SpiralAudienceScope? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralAudienceScope.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralAudienceScope?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralAudienceScope.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralAudienceScope?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralAudienceScope.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralSyncStatus: FfiConverterRustBuffer<SpiralSyncStatus?> {
+    override fun read(buf: ByteBuffer): SpiralSyncStatus? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralSyncStatus.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralSyncStatus?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralSyncStatus.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralSyncStatus?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralSyncStatus.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralToolKind: FfiConverterRustBuffer<SpiralToolKind?> {
+    override fun read(buf: ByteBuffer): SpiralToolKind? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralToolKind.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralToolKind?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralToolKind.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralToolKind?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralToolKind.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralToolMoment: FfiConverterRustBuffer<SpiralToolMoment?> {
+    override fun read(buf: ByteBuffer): SpiralToolMoment? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralToolMoment.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralToolMoment?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralToolMoment.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralToolMoment?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralToolMoment.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralToolParams: FfiConverterRustBuffer<SpiralToolParams?> {
+    override fun read(buf: ByteBuffer): SpiralToolParams? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralToolParams.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralToolParams?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralToolParams.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralToolParams?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralToolParams.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralToolRowSubtitle: FfiConverterRustBuffer<SpiralToolRowSubtitle?> {
+    override fun read(buf: ByteBuffer): SpiralToolRowSubtitle? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralToolRowSubtitle.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralToolRowSubtitle?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralToolRowSubtitle.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralToolRowSubtitle?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralToolRowSubtitle.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalTypeSpiralTriggerKind: FfiConverterRustBuffer<SpiralTriggerKind?> {
+    override fun read(buf: ByteBuffer): SpiralTriggerKind? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralTriggerKind.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralTriggerKind?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralTriggerKind.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralTriggerKind?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralTriggerKind.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
 public object FfiConverterOptionalTypeTimelineItemContent: FfiConverterRustBuffer<TimelineItemContent?> {
     override fun read(buf: ByteBuffer): TimelineItemContent? {
         if (buf.get().toInt() == 0) {
@@ -77859,6 +97188,38 @@ public object FfiConverterOptionalSequenceTypeRoomMember: FfiConverterRustBuffer
 /**
  * @suppress
  */
+public object FfiConverterOptionalSequenceTypeSpiralCatalogItem: FfiConverterRustBuffer<List<SpiralCatalogItem>?> {
+    override fun read(buf: ByteBuffer): List<SpiralCatalogItem>? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterSequenceTypeSpiralCatalogItem.read(buf)
+    }
+
+    override fun allocationSize(value: List<SpiralCatalogItem>?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterSequenceTypeSpiralCatalogItem.allocationSize(value)
+        }
+    }
+
+    override fun write(value: List<SpiralCatalogItem>?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterSequenceTypeSpiralCatalogItem.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
 public object FfiConverterOptionalSequenceTypeAction: FfiConverterRustBuffer<List<Action>?> {
     override fun read(buf: ByteBuffer): List<Action>? {
         if (buf.get().toInt() == 0) {
@@ -77945,6 +97306,38 @@ public object FfiConverterOptionalSequenceTypeRtcTransport: FfiConverterRustBuff
         } else {
             buf.put(1)
             FfiConverterSequenceTypeRtcTransport.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterOptionalSequenceTypeSpiralPostCapability: FfiConverterRustBuffer<List<SpiralPostCapability>?> {
+    override fun read(buf: ByteBuffer): List<SpiralPostCapability>? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterSequenceTypeSpiralPostCapability.read(buf)
+    }
+
+    override fun allocationSize(value: List<SpiralPostCapability>?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterSequenceTypeSpiralPostCapability.allocationSize(value)
+        }
+    }
+
+    override fun write(value: List<SpiralPostCapability>?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterSequenceTypeSpiralPostCapability.write(value, buf)
         }
     }
 }
@@ -78069,6 +97462,34 @@ public object FfiConverterSequenceUShort: FfiConverterRustBuffer<List<kotlin.USh
         buf.putInt(value.size)
         value.iterator().forEach {
             FfiConverterUShort.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceUInt: FfiConverterRustBuffer<List<kotlin.UInt>> {
+    override fun read(buf: ByteBuffer): List<kotlin.UInt> {
+        val len = buf.getInt()
+        return List<kotlin.UInt>(len) {
+            FfiConverterUInt.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<kotlin.UInt>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterUInt.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<kotlin.UInt>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterUInt.write(it, buf)
         }
     }
 }
@@ -78209,6 +97630,34 @@ public object FfiConverterSequenceTypeSessionVerificationEmoji: FfiConverterRust
         buf.putInt(value.size)
         value.iterator().forEach {
             FfiConverterTypeSessionVerificationEmoji.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralToolsTimelineEvent: FfiConverterRustBuffer<List<SpiralToolsTimelineEvent>> {
+    override fun read(buf: ByteBuffer): List<SpiralToolsTimelineEvent> {
+        val len = buf.getInt()
+        return List<SpiralToolsTimelineEvent>(len) {
+            FfiConverterTypeSpiralToolsTimelineEvent.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralToolsTimelineEvent>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralToolsTimelineEvent.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralToolsTimelineEvent>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralToolsTimelineEvent.write(it, buf)
         }
     }
 }
@@ -78863,6 +98312,146 @@ public object FfiConverterSequenceTypeSpaceRoom: FfiConverterRustBuffer<List<Spa
 /**
  * @suppress
  */
+public object FfiConverterSequenceTypeSpiralActionRef: FfiConverterRustBuffer<List<SpiralActionRef>> {
+    override fun read(buf: ByteBuffer): List<SpiralActionRef> {
+        val len = buf.getInt()
+        return List<SpiralActionRef>(len) {
+            FfiConverterTypeSpiralActionRef.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralActionRef>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralActionRef.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralActionRef>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralActionRef.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralCatalogItem: FfiConverterRustBuffer<List<SpiralCatalogItem>> {
+    override fun read(buf: ByteBuffer): List<SpiralCatalogItem> {
+        val len = buf.getInt()
+        return List<SpiralCatalogItem>(len) {
+            FfiConverterTypeSpiralCatalogItem.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralCatalogItem>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralCatalogItem.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralCatalogItem>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralCatalogItem.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralCatalogLanguage: FfiConverterRustBuffer<List<SpiralCatalogLanguage>> {
+    override fun read(buf: ByteBuffer): List<SpiralCatalogLanguage> {
+        val len = buf.getInt()
+        return List<SpiralCatalogLanguage>(len) {
+            FfiConverterTypeSpiralCatalogLanguage.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralCatalogLanguage>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralCatalogLanguage.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralCatalogLanguage>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralCatalogLanguage.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralCatalogSection: FfiConverterRustBuffer<List<SpiralCatalogSection>> {
+    override fun read(buf: ByteBuffer): List<SpiralCatalogSection> {
+        val len = buf.getInt()
+        return List<SpiralCatalogSection>(len) {
+            FfiConverterTypeSpiralCatalogSection.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralCatalogSection>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralCatalogSection.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralCatalogSection>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralCatalogSection.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralCommentValues: FfiConverterRustBuffer<List<SpiralCommentValues>> {
+    override fun read(buf: ByteBuffer): List<SpiralCommentValues> {
+        val len = buf.getInt()
+        return List<SpiralCommentValues>(len) {
+            FfiConverterTypeSpiralCommentValues.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralCommentValues>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralCommentValues.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralCommentValues>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralCommentValues.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
 public object FfiConverterSequenceTypeSpiralObservedEvent: FfiConverterRustBuffer<List<SpiralObservedEvent>> {
     override fun read(buf: ByteBuffer): List<SpiralObservedEvent> {
         val len = buf.getInt()
@@ -78881,6 +98470,342 @@ public object FfiConverterSequenceTypeSpiralObservedEvent: FfiConverterRustBuffe
         buf.putInt(value.size)
         value.iterator().forEach {
             FfiConverterTypeSpiralObservedEvent.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralPendingComment: FfiConverterRustBuffer<List<SpiralPendingComment>> {
+    override fun read(buf: ByteBuffer): List<SpiralPendingComment> {
+        val len = buf.getInt()
+        return List<SpiralPendingComment>(len) {
+            FfiConverterTypeSpiralPendingComment.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralPendingComment>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralPendingComment.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralPendingComment>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralPendingComment.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralPendingPost: FfiConverterRustBuffer<List<SpiralPendingPost>> {
+    override fun read(buf: ByteBuffer): List<SpiralPendingPost> {
+        val len = buf.getInt()
+        return List<SpiralPendingPost>(len) {
+            FfiConverterTypeSpiralPendingPost.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralPendingPost>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralPendingPost.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralPendingPost>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralPendingPost.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralPendingWrite: FfiConverterRustBuffer<List<SpiralPendingWrite>> {
+    override fun read(buf: ByteBuffer): List<SpiralPendingWrite> {
+        val len = buf.getInt()
+        return List<SpiralPendingWrite>(len) {
+            FfiConverterTypeSpiralPendingWrite.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralPendingWrite>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralPendingWrite.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralPendingWrite>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralPendingWrite.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralPostAgentDm: FfiConverterRustBuffer<List<SpiralPostAgentDm>> {
+    override fun read(buf: ByteBuffer): List<SpiralPostAgentDm> {
+        val len = buf.getInt()
+        return List<SpiralPostAgentDm>(len) {
+            FfiConverterTypeSpiralPostAgentDm.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralPostAgentDm>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralPostAgentDm.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralPostAgentDm>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralPostAgentDm.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralPostValues: FfiConverterRustBuffer<List<SpiralPostValues>> {
+    override fun read(buf: ByteBuffer): List<SpiralPostValues> {
+        val len = buf.getInt()
+        return List<SpiralPostValues>(len) {
+            FfiConverterTypeSpiralPostValues.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralPostValues>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralPostValues.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralPostValues>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralPostValues.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralPublicTool: FfiConverterRustBuffer<List<SpiralPublicTool>> {
+    override fun read(buf: ByteBuffer): List<SpiralPublicTool> {
+        val len = buf.getInt()
+        return List<SpiralPublicTool>(len) {
+            FfiConverterTypeSpiralPublicTool.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralPublicTool>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralPublicTool.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralPublicTool>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralPublicTool.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralRequestMember: FfiConverterRustBuffer<List<SpiralRequestMember>> {
+    override fun read(buf: ByteBuffer): List<SpiralRequestMember> {
+        val len = buf.getInt()
+        return List<SpiralRequestMember>(len) {
+            FfiConverterTypeSpiralRequestMember.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralRequestMember>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralRequestMember.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralRequestMember>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralRequestMember.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralRoomTool: FfiConverterRustBuffer<List<SpiralRoomTool>> {
+    override fun read(buf: ByteBuffer): List<SpiralRoomTool> {
+        val len = buf.getInt()
+        return List<SpiralRoomTool>(len) {
+            FfiConverterTypeSpiralRoomTool.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralRoomTool>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralRoomTool.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralRoomTool>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralRoomTool.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralRoomToolsAgent: FfiConverterRustBuffer<List<SpiralRoomToolsAgent>> {
+    override fun read(buf: ByteBuffer): List<SpiralRoomToolsAgent> {
+        val len = buf.getInt()
+        return List<SpiralRoomToolsAgent>(len) {
+            FfiConverterTypeSpiralRoomToolsAgent.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralRoomToolsAgent>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralRoomToolsAgent.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralRoomToolsAgent>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralRoomToolsAgent.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralToolLabel: FfiConverterRustBuffer<List<SpiralToolLabel>> {
+    override fun read(buf: ByteBuffer): List<SpiralToolLabel> {
+        val len = buf.getInt()
+        return List<SpiralToolLabel>(len) {
+            FfiConverterTypeSpiralToolLabel.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralToolLabel>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralToolLabel.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralToolLabel>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralToolLabel.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralToolsBannerItem: FfiConverterRustBuffer<List<SpiralToolsBannerItem>> {
+    override fun read(buf: ByteBuffer): List<SpiralToolsBannerItem> {
+        val len = buf.getInt()
+        return List<SpiralToolsBannerItem>(len) {
+            FfiConverterTypeSpiralToolsBannerItem.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralToolsBannerItem>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralToolsBannerItem.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralToolsBannerItem>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralToolsBannerItem.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralToolsSeedAgent: FfiConverterRustBuffer<List<SpiralToolsSeedAgent>> {
+    override fun read(buf: ByteBuffer): List<SpiralToolsSeedAgent> {
+        val len = buf.getInt()
+        return List<SpiralToolsSeedAgent>(len) {
+            FfiConverterTypeSpiralToolsSeedAgent.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralToolsSeedAgent>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralToolsSeedAgent.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralToolsSeedAgent>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralToolsSeedAgent.write(it, buf)
         }
     }
 }
@@ -79609,6 +99534,202 @@ public object FfiConverterSequenceTypeSpaceListUpdate: FfiConverterRustBuffer<Li
         buf.putInt(value.size)
         value.iterator().forEach {
             FfiConverterTypeSpaceListUpdate.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralAgentsEffect: FfiConverterRustBuffer<List<SpiralAgentsEffect>> {
+    override fun read(buf: ByteBuffer): List<SpiralAgentsEffect> {
+        val len = buf.getInt()
+        return List<SpiralAgentsEffect>(len) {
+            FfiConverterTypeSpiralAgentsEffect.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralAgentsEffect>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralAgentsEffect.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralAgentsEffect>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralAgentsEffect.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralCatalogFact: FfiConverterRustBuffer<List<SpiralCatalogFact>> {
+    override fun read(buf: ByteBuffer): List<SpiralCatalogFact> {
+        val len = buf.getInt()
+        return List<SpiralCatalogFact>(len) {
+            FfiConverterTypeSpiralCatalogFact.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralCatalogFact>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralCatalogFact.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralCatalogFact>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralCatalogFact.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralFeedEffect: FfiConverterRustBuffer<List<SpiralFeedEffect>> {
+    override fun read(buf: ByteBuffer): List<SpiralFeedEffect> {
+        val len = buf.getInt()
+        return List<SpiralFeedEffect>(len) {
+            FfiConverterTypeSpiralFeedEffect.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralFeedEffect>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralFeedEffect.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralFeedEffect>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralFeedEffect.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralPostCapability: FfiConverterRustBuffer<List<SpiralPostCapability>> {
+    override fun read(buf: ByteBuffer): List<SpiralPostCapability> {
+        val len = buf.getInt()
+        return List<SpiralPostCapability>(len) {
+            FfiConverterTypeSpiralPostCapability.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralPostCapability>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralPostCapability.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralPostCapability>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralPostCapability.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralToolFormScope: FfiConverterRustBuffer<List<SpiralToolFormScope>> {
+    override fun read(buf: ByteBuffer): List<SpiralToolFormScope> {
+        val len = buf.getInt()
+        return List<SpiralToolFormScope>(len) {
+            FfiConverterTypeSpiralToolFormScope.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralToolFormScope>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralToolFormScope.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralToolFormScope>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralToolFormScope.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralToolKind: FfiConverterRustBuffer<List<SpiralToolKind>> {
+    override fun read(buf: ByteBuffer): List<SpiralToolKind> {
+        val len = buf.getInt()
+        return List<SpiralToolKind>(len) {
+            FfiConverterTypeSpiralToolKind.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralToolKind>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralToolKind.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralToolKind>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralToolKind.write(it, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterSequenceTypeSpiralToolsRowLine: FfiConverterRustBuffer<List<SpiralToolsRowLine>> {
+    override fun read(buf: ByteBuffer): List<SpiralToolsRowLine> {
+        val len = buf.getInt()
+        return List<SpiralToolsRowLine>(len) {
+            FfiConverterTypeSpiralToolsRowLine.read(buf)
+        }
+    }
+
+    override fun allocationSize(value: List<SpiralToolsRowLine>): ULong {
+        val sizeForLength = 4UL
+        val sizeForItems = value.map { FfiConverterTypeSpiralToolsRowLine.allocationSize(it) }.sum()
+        return sizeForLength + sizeForItems
+    }
+
+    override fun write(value: List<SpiralToolsRowLine>, buf: ByteBuffer) {
+        buf.putInt(value.size)
+        value.iterator().forEach {
+            FfiConverterTypeSpiralToolsRowLine.write(it, buf)
         }
     }
 }
@@ -80482,6 +100603,1636 @@ public typealias FfiConverterTypeTimestamp = FfiConverterULong
     
         
         FfiConverterString.lower(`uri`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The push of a raw, decrypted event for `receiver_id`: only an event every
+         * reader takes as an action of the post it names, whose `m.mentions` names
+         * them. Known limit: it reads this one event, so it can't tell an action
+         * the fold drops (D18: an earlier action claimed its `seq`); a same-`seq`
+         * action that loses can still raise one «your move» push. Both apps push
+         * this way, so the rule is the same on both phones.
+         */ fun `spiralActionNotification`(`rawEvent`: kotlin.String, `receiverId`: kotlin.String, `language`: kotlin.String): SpiralAppActionNotification? {
+            return FfiConverterOptionalTypeSpiralAppActionNotification.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_action_notification(
+    
+        
+        FfiConverterString.lower(`rawEvent`),
+        FfiConverterString.lower(`receiverId`),
+        FfiConverterString.lower(`language`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The post an action is of: where the app routes it. `None` for anything that
+         * is not an action of that post.
+         */ fun `spiralActionPostId`(`rawEvent`: kotlin.String): kotlin.String? {
+            return FfiConverterOptionalString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_action_post_id(
+    
+        
+        FfiConverterString.lower(`rawEvent`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The `content` of an action, compact JSON, to send as
+         * `com.spiral.app.action`. The summary's line is cut as every reader cuts it;
+         * mentions past what a reader counts are left out.
+         */
+    @Throws(SpiralWriteRefusal::class) fun `spiralBuildAction`(`postId`: kotlin.String, `opJson`: kotlin.String, `seq`: kotlin.UInt, `summaryJson`: kotlin.String?, `mentions`: List<kotlin.String>): kotlin.String {
+            return FfiConverterString.lift(
+    uniffiRustCallWithError(SpiralWriteRefusal) { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_build_action(
+    
+        
+        FfiConverterString.lower(`postId`),
+        FfiConverterString.lower(`opJson`),
+        FfiConverterUInt.lower(`seq`),
+        FfiConverterOptionalString.lower(`summaryJson`),
+        FfiConverterSequenceString.lower(`mentions`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Whether `raw_event` is a lost write its own sender redacted: a redacted
+         * action or `m.room.encrypted` whose redaction, by its own sender, names it
+         * and carries `spiral_lost_write_redaction_reason()`. The timeline filter
+         * shows no row for such an event (it also hides every redacted action, as
+         * an action, whoever redacted it). For the shared vectors: the apps add no
+         * filter of their own.
+         */ fun `spiralIsLostWriteRedaction`(`rawEvent`: kotlin.String): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_is_lost_write_redaction(
+    
+        
+        FfiConverterString.lower(`rawEvent`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The reason the app gives `Room::redact` for every lost write's redaction
+         * (`redact_event_id` of `SpiralWriteOutcome::{Resend, Refused, Superseded}`),
+         * and for nothing else: with it, a device that meets the event already
+         * redacted, as an `m.room.encrypted` with nothing left, shows no row for it.
+         */ fun `spiralLostWriteRedactionReason`(): kotlin.String {
+            return FfiConverterString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_lost_write_redaction_reason(
+    
+        _status)
+}
+    )
+    }
+    
+
+        /**
+         * A raw, decrypted event read as an action of the post `post_id`, or none if
+         * no reader takes it as one (W9 § 6.1, the number rule included).
+         */ fun `spiralParseAction`(`rawEvent`: kotlin.String, `postId`: kotlin.String): SpiralParsedAction? {
+            return FfiConverterOptionalTypeSpiralParsedAction.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_parse_action(
+    
+        
+        FfiConverterString.lower(`rawEvent`),
+        FfiConverterString.lower(`postId`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The most a post's artifact may weigh, in bytes: 2 MiB.
+         */ fun `spiralPostArtifactMaxBytes`(): kotlin.ULong {
+            return FfiConverterULong.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_artifact_max_bytes(
+    
+        _status)
+}
+    )
+    }
+    
+
+        /**
+         * Whether a reader opens a post's artifact whose packed container has
+         * `byte_count` bytes: up to and including [`spiral_post_artifact_max_bytes`].
+         * The packed container is the bytes the post's digest is of, unencrypted: as
+         * a publisher packs it before encrypting and uploading, as a reader holds it
+         * after the download and decryption. A publisher refuses before the upload
+         * what this refuses.
+         */ fun `spiralPostArtifactOpens`(`byteCount`: kotlin.ULong): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_artifact_opens(
+    
+        
+        FfiConverterULong.lower(`byteCount`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * A post's shared writes: ten at once, then one per 300 ms.
+         */ fun `spiralPostWriteBucket`(): SpiralTokenBucket {
+            return FfiConverterTypeSpiralTokenBucket.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_write_bucket(
+    
+        _status)
+}
+    )
+    }
+    
+
+        /**
+         * Whether a state the app keeps for itself is within the budget a post's
+         * state is held to. `false` for what is not JSON.
+         */ fun `spiralPrivateStateFits`(`stateJson`: kotlin.String): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_private_state_fits(
+    
+        
+        FfiConverterString.lower(`stateJson`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The redaction this event is, if it is a redacted action or a redacted
+         * `m.room.encrypted`: an event to hand to every post's `absorb`, and to keep
+         * for posts that open later.
+         */ fun `spiralRedaction`(`rawEvent`: kotlin.String): SpiralRedaction? {
+            return FfiConverterOptionalTypeSpiralRedaction.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_redaction(
+    
+        
+        FfiConverterString.lower(`rawEvent`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The room list's line of one raw, decrypted event: the move's own
+         * `summary.line` for a reader of `language` (the app's push language), as
+         * [`Room::spiral_latest_move_line`] picks it. `None` when the event is no
+         * action every reader takes as one, or has no non-blank line. For the shared
+         * vectors (`room-list-line-vectors.json`).
+         */ fun `spiralRoomListMoveLine`(`rawEvent`: kotlin.String, `language`: kotlin.String): kotlin.String? {
+            return FfiConverterOptionalString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_room_list_move_line(
+    
+        
+        FfiConverterString.lower(`rawEvent`),
+        FfiConverterString.lower(`language`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * How long a post's write may take to send, in seconds, counted from the
+         * host's start on it (`SpiralWriteStart`): 29 s, before the shell's bridge
+         * gives up at 30 s. `Room::send_raw_returning_event_id` answers within it;
+         * each app reads it from here for its own waits on a write, never writing it
+         * down.
+         */ fun `spiralWriteSendBoundS`(): kotlin.Double {
+            return FfiConverterDouble.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_write_send_bound_s(
+    
+        _status)
+}
+    )
+    }
+    
+
+        /**
+         * Whether a file fetched from the catalogue, a module or a still, is the
+         * one its index describes: its SHA-256 is `expected` (hex, case aside). A
+         * file that isn't is treated as missing: a grey still, Send off.
+         */ fun `spiralCatalogDigestMatches`(`bytes`: kotlin.ByteArray, `expected`: kotlin.String): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_catalog_digest_matches(
+    
+        
+        FfiConverterByteArray.lower(`bytes`),
+        FfiConverterString.lower(`expected`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The most `index.json`, or the titles kept from it, may weigh, in bytes:
+         * the fetcher can stop its download here. `spiral_catalog_parse` refuses
+         * anything larger as `Unreadable`.
+         */ fun `spiralCatalogMaxBytes`(): kotlin.ULong {
+            return FfiConverterULong.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_catalog_max_bytes(
+    
+        _status)
+}
+    )
+    }
+    
+
+        /**
+         * Read `index.json` for a reader of `languages`: the app's resolved
+         * locales, filtered to the localizations it ships, in the reader's order
+         * of preference (iOS's `Bundle.preferredLocalizations`; Android's AppCompat
+         * list, or the adjusted default one, filtered the same way). `uk-UA` reads
+         * as `uk`. A title, a description and an ask are in the first of them the
+         * template has, else English, else Ukrainian (the catalogue's base), else
+         * any: Rust adds `en`, then `uk`, itself, so the app passes neither unless
+         * the reader chose it.
+         *
+         * `NewerFormat` asks for an update; `Unreadable` is a failed load, as a
+         * failed fetch is. Nothing inside fails the catalogue: an item that can't
+         * be read is left out, a fact this build doesn't know is skipped, and a
+         * template for a newer runtime resolves as `NeedsNewerApp`.
+         */
+    @Throws(SpiralCatalogRefusal::class) fun `spiralCatalogParse`(`indexJson`: kotlin.String, `languages`: List<kotlin.String>): SpiralCatalog {
+            return FfiConverterTypeSpiralCatalog.lift(
+    uniffiRustCallWithError(SpiralCatalogRefusal) { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_catalog_parse(
+    
+        
+        FfiConverterString.lower(`indexJson`),
+        FfiConverterSequenceString.lower(`languages`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The card title of a post published from the catalogue (`app_id`
+         * `tpl-<id>`), in the reader's `languages` as `spiral_catalog_parse` reads
+         * them, from `stored_titles_json` (the last `titles_json()` kept). `None`
+         * for any other post, a template the kept titles don't name, or nothing
+         * readable kept: the post's own title stands.
+         */ fun `spiralCatalogTemplateTitle`(`storedTitlesJson`: kotlin.String, `appId`: kotlin.String, `languages`: List<kotlin.String>): kotlin.String? {
+            return FfiConverterOptionalString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_catalog_template_title(
+    
+        
+        FfiConverterString.lower(`storedTitlesJson`),
+        FfiConverterString.lower(`appId`),
+        FfiConverterSequenceString.lower(`languages`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * What the room and the device say of the chat's call translation. Off is
+         * `is_enabled` false with an empty language. Languages are read trimmed, and
+         * a blank one is none: a tool armed with a blank language reads as no tool,
+         * a blank listening language as none. `agent_id` is the picked own agent, if
+         * any. The read's agent: the pick if it is an own agent in the room with a
+         * live translation armed; else an own agent in the room with one; else the
+         * pick if it is an own agent in the room; else the first own agent. An armed
+         * own tool is never hidden from the screen, and a store can arm for the agent
+         * read.
+         */ fun `spiralCallTranslationRead`(`roomTools`: SpiralRoomTools, `agentId`: kotlin.String?, `listenLanguage`: kotlin.String?): SpiralCallTranslationTool {
+            return FfiConverterTypeSpiralCallTranslationTool.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_call_translation_read(
+    
+        
+        FfiConverterTypeSpiralRoomTools.lower(`roomTools`),
+        FfiConverterOptionalString.lower(`agentId`),
+        FfiConverterOptionalString.lower(`listenLanguage`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The row of somebody else's tool.
+         */ fun `spiralOthersToolRow`(`tool`: SpiralRoomTool): SpiralToolRow {
+            return FfiConverterTypeSpiralToolRow.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_others_tool_row(
+    
+        
+        FfiConverterTypeSpiralRoomTool.lower(`tool`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The row of a tool of one of the person's own agents. `available_tool_kinds`
+         * is that agent's catalogue's, `None` while it isn't read: a catalogue not
+         * read never makes a row unavailable.
+         */ fun `spiralOwnToolRow`(`tool`: SpiralRoomTool, `availableToolKinds`: List<kotlin.String>?): SpiralToolRow {
+            return FfiConverterTypeSpiralToolRow.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_own_tool_row(
+    
+        
+        FfiConverterTypeSpiralRoomTool.lower(`tool`),
+        FfiConverterOptionalSequenceString.lower(`availableToolKinds`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Read the body of `GET /rooms/{room}/tools`; `None` if it isn't the read.
+         */ fun `spiralRoomToolsParse`(`body`: kotlin.String): SpiralRoomTools? {
+            return FfiConverterOptionalTypeSpiralRoomTools.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_room_tools_parse(
+    
+        
+        FfiConverterString.lower(`body`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The body of `POST /agents/{id}/rooms/{room}/tools`; `replaces_tool_id`
+         * makes it an edit.
+         */ fun `spiralToolArmBody`(`params`: SpiralToolParams, `trigger`: SpiralTriggerKind, `replacesToolId`: kotlin.String?): kotlin.String {
+            return FfiConverterString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_arm_body(
+    
+        
+        FfiConverterTypeSpiralToolParams.lower(`params`),
+        FfiConverterTypeSpiralTriggerKind.lower(`trigger`),
+        FfiConverterOptionalString.lower(`replacesToolId`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Whether «Turn on» or «Save» is enabled.
+         */ fun `spiralToolFormCanSubmit`(`form`: SpiralToolForm, `isSubmitting`: kotlin.Boolean): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_form_can_submit(
+    
+        
+        FfiConverterTypeSpiralToolForm.lower(`form`),
+        FfiConverterBoolean.lower(`isSubmitting`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The form of an armed tool; `None` when it isn't editable: its kind,
+         * trigger or scope is newer than this build or can't be read. Such a tool is
+         * only turned off.
+         */ fun `spiralToolFormForEdit`(`params`: SpiralToolParams, `trigger`: SpiralTriggerKind): SpiralToolForm? {
+            return FfiConverterOptionalTypeSpiralToolForm.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_form_for_edit(
+    
+        
+        FfiConverterTypeSpiralToolParams.lower(`params`),
+        FfiConverterTypeSpiralTriggerKind.lower(`trigger`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * A new tool's form.
+         */ fun `spiralToolFormNew`(`kind`: SpiralToolKind): SpiralToolForm {
+            return FfiConverterTypeSpiralToolForm.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_form_new(
+    
+        
+        FfiConverterTypeSpiralToolKind.lower(`kind`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The choices of «Who» while `current` is chosen.
+         */ fun `spiralToolFormOfferedScopes`(`current`: SpiralToolFormScope): List<SpiralToolFormScope> {
+            return FfiConverterSequenceTypeSpiralToolFormScope.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_form_offered_scopes(
+    
+        
+        FfiConverterTypeSpiralToolFormScope.lower(`current`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * What the form sends as `params`, trimmed.
+         */ fun `spiralToolFormParams`(`form`: SpiralToolForm): SpiralToolParams {
+            return FfiConverterTypeSpiralToolParams.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_form_params(
+    
+        
+        FfiConverterTypeSpiralToolForm.lower(`form`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Whether a choice of «Who» takes people: the form shows its people row.
+         */ fun `spiralToolFormScopeNeedsMembers`(`scope`: SpiralToolFormScope): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_form_scope_needs_members(
+    
+        
+        FfiConverterTypeSpiralToolFormScope.lower(`scope`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * What the form sends as `trigger`; a call tool's is `anyone`.
+         */ fun `spiralToolFormTrigger`(`form`: SpiralToolForm): SpiralTriggerKind {
+            return FfiConverterTypeSpiralTriggerKind.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_form_trigger(
+    
+        
+        FfiConverterTypeSpiralToolForm.lower(`form`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Whether an armed tool may be edited here.
+         */ fun `spiralToolIsEditable`(`params`: SpiralToolParams, `trigger`: SpiralTriggerKind): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_is_editable(
+    
+        
+        FfiConverterTypeSpiralToolParams.lower(`params`),
+        FfiConverterTypeSpiralTriggerKind.lower(`trigger`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The kind of a wire tag; `None` for one newer than this build.
+         */ fun `spiralToolKindFromWire`(`wire`: kotlin.String): SpiralToolKind? {
+            return FfiConverterOptionalTypeSpiralToolKind.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_kind_from_wire(
+    
+        
+        FfiConverterString.lower(`wire`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * When a tool of the kind runs.
+         */ fun `spiralToolKindMoment`(`kind`: SpiralToolKind): SpiralToolMoment {
+            return FfiConverterTypeSpiralToolMoment.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_kind_moment(
+    
+        
+        FfiConverterTypeSpiralToolKind.lower(`kind`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Whether the kind's form asks for an instruction.
+         */ fun `spiralToolKindNeedsInstruction`(`kind`: SpiralToolKind): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_kind_needs_instruction(
+    
+        
+        FfiConverterTypeSpiralToolKind.lower(`kind`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Whether the kind's form asks for a language.
+         */ fun `spiralToolKindNeedsLanguage`(`kind`: SpiralToolKind): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_kind_needs_language(
+    
+        
+        FfiConverterTypeSpiralToolKind.lower(`kind`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The kind's wire tag (`live_translate`).
+         */ fun `spiralToolKindWire`(`kind`: SpiralToolKind): kotlin.String {
+            return FfiConverterString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_kind_wire(
+    
+        
+        FfiConverterTypeSpiralToolKind.lower(`kind`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Every kind this build knows, in the catalogue's order.
+         */ fun `spiralToolKinds`(): List<SpiralToolKind> {
+            return FfiConverterSequenceTypeSpiralToolKind.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_kinds(
+    
+        _status)
+}
+    )
+    }
+    
+
+        /**
+         * A moment's wire tag (`on_message`, `on_voice_call`).
+         */ fun `spiralToolMomentWire`(`moment`: SpiralToolMoment): kotlin.String {
+            return FfiConverterString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_moment_wire(
+    
+        
+        FfiConverterTypeSpiralToolMoment.lower(`moment`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * What the catalogue's `available_tool_kinds` offers.
+         */ fun `spiralToolOffer`(`availableToolKinds`: List<kotlin.String>): SpiralToolOffer {
+            return FfiConverterTypeSpiralToolOffer.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_offer(
+    
+        
+        FfiConverterSequenceString.lower(`availableToolKinds`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The label in the owner's list: with `translate`'s and `live_translate`'s
+         * language and `rephrase`'s instruction.
+         */ fun `spiralToolOwnLabel`(`params`: SpiralToolParams): SpiralToolLabel {
+            return FfiConverterTypeSpiralToolLabel.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_own_label(
+    
+        
+        FfiConverterTypeSpiralToolParams.lower(`params`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Params from the wire's object; `None` for `null`, `{}` or what isn't an
+         * object.
+         */ fun `spiralToolParamsFromJson`(`json`: kotlin.String): SpiralToolParams? {
+            return FfiConverterOptionalTypeSpiralToolParams.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_params_from_json(
+    
+        
+        FfiConverterString.lower(`json`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * A tool's params as the wire's object, compact JSON.
+         */ fun `spiralToolParamsJson`(`params`: SpiralToolParams): kotlin.String {
+            return FfiConverterString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_params_json(
+    
+        
+        FfiConverterTypeSpiralToolParams.lower(`params`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The label of a tool everyone sees (the banner, the gray rows, another's
+         * row): its kind tag, and the language only for a kind that takes one.
+         */ fun `spiralToolPublicLabel`(`kind`: kotlin.String, `targetLanguage`: kotlin.String?): SpiralToolLabel {
+            return FfiConverterTypeSpiralToolLabel.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_public_label(
+    
+        
+        FfiConverterString.lower(`kind`),
+        FfiConverterOptionalString.lower(`targetLanguage`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * A tool's audience from a flat tag and its members, as
+         * `/agents/{id}/rooms` gives them, with the module's rule
+         * (`AudienceScope::of`): a member-less tag drops the members (`anyone` with
+         * members is anyone, never unknown); a member tag keeps them in order; a tag
+         * this build doesn't know is `Unknown` with its members.
+         */ fun `spiralToolScope`(`tag`: kotlin.String, `members`: List<kotlin.String>): SpiralAudienceScope {
+            return FfiConverterTypeSpiralAudienceScope.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_scope(
+    
+        
+        FfiConverterString.lower(`tag`),
+        FfiConverterSequenceString.lower(`members`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * What a tap on `tool`'s row opens. `is_mine` is the read's word, never the
+         * owner's MXID; `available_tool_kinds` as for [`spiral_own_tool_row`].
+         */ fun `spiralToolTap`(`tool`: SpiralRoomTool, `isMine`: kotlin.Boolean, `availableToolKinds`: List<kotlin.String>?): SpiralToolTap {
+            return FfiConverterTypeSpiralToolTap.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_tap(
+    
+        
+        FfiConverterTypeSpiralRoomTool.lower(`tool`),
+        FfiConverterBoolean.lower(`isMine`),
+        FfiConverterOptionalSequenceString.lower(`availableToolKinds`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * A trigger from the wire's object; `None` for `null`, `{}` or what isn't
+         * an object.
+         */ fun `spiralToolTriggerFromJson`(`json`: kotlin.String): SpiralTriggerKind? {
+            return FfiConverterOptionalTypeSpiralTriggerKind.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_trigger_from_json(
+    
+        
+        FfiConverterString.lower(`json`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * A trigger as the wire's object, compact JSON.
+         */ fun `spiralToolTriggerJson`(`trigger`: SpiralTriggerKind): kotlin.String {
+            return FfiConverterString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_trigger_json(
+    
+        
+        FfiConverterTypeSpiralTriggerKind.lower(`trigger`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The error of a failed write whose problem `type` the app's generated
+         * client already read; as [`spiral_tool_write_result`].
+         */ fun `spiralToolWriteError`(`status`: kotlin.UShort, `problemType`: kotlin.String?, `kind`: SpiralToolKind?): SpiralToolWriteError {
+            return FfiConverterTypeSpiralToolWriteError.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_write_error(
+    
+        
+        FfiConverterUShort.lower(`status`),
+        FfiConverterOptionalString.lower(`problemType`),
+        FfiConverterOptionalTypeSpiralToolKind.lower(`kind`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * How a write's answer reads, after the app's own retries (A3, A4).
+         *
+         * `status` is the HTTP status, `0` when no answer came; `body` what came with
+         * it, empty if nothing; `kind` the tool the write was about (`None` for a
+         * turn-off, or a kind newer than this build). A refusal is its problem `type`
+         * and its status together, never its prose.
+         */ fun `spiralToolWriteResult`(`status`: kotlin.UShort, `body`: kotlin.String, `kind`: SpiralToolKind?): SpiralToolWriteResult {
+            return FfiConverterTypeSpiralToolWriteResult.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tool_write_result(
+    
+        
+        FfiConverterUShort.lower(`status`),
+        FfiConverterString.lower(`body`),
+        FfiConverterOptionalTypeSpiralToolKind.lower(`kind`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The banner's items.
+         *
+         * `events` are every event of the loaded timeline
+         * ([`spiral_tools_timeline_event`]), **in timeline order**: two membership
+         * events in one millisecond are told apart by it (A9a). `seed` is
+         * [`spiral_tools_seed`] of the room's read, and `seed_at_ms` the time that
+         * read started, in ms **of the phone's clock** (the one time here that isn't
+         * the server's); give an empty seed until one lands. Call it again whenever
+         * the window changes (debounced by the app).
+         */ fun `spiralToolsBanner`(`events`: List<SpiralToolsTimelineEvent>, `seed`: List<SpiralToolsSeedAgent>, `seedAtMs`: kotlin.Long): List<SpiralToolsBannerItem> {
+            return FfiConverterSequenceTypeSpiralToolsBannerItem.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tools_banner(
+    
+        
+        FfiConverterSequenceTypeSpiralToolsTimelineEvent.lower(`events`),
+        FfiConverterSequenceTypeSpiralToolsSeedAgent.lower(`seed`),
+        FfiConverterLong.lower(`seedAtMs`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Read the catalogue's body; `None` if it isn't one.
+         */ fun `spiralToolsCatalogParse`(`body`: kotlin.String): SpiralToolsCatalog? {
+            return FfiConverterOptionalTypeSpiralToolsCatalog.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tools_catalog_parse(
+    
+        
+        FfiConverterString.lower(`body`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The row of the `com.spiral.tools.changed` fallback; `None` for no row.
+         */ fun `spiralToolsFallbackRow`(`rawJson`: kotlin.String?, `sender`: kotlin.String, `ownUserId`: kotlin.String): SpiralToolsRow? {
+            return FfiConverterOptionalTypeSpiralToolsRow.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tools_fallback_row(
+    
+        
+        FfiConverterOptionalString.lower(`rawJson`),
+        FfiConverterString.lower(`sender`),
+        FfiConverterString.lower(`ownUserId`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The server's time (ms) of the newest event in the window; `None` for a
+         * window without one, which a cold open waits out.
+         */ fun `spiralToolsNewestServerTime`(`events`: List<SpiralToolsTimelineEvent>): kotlin.Long? {
+            return FfiConverterOptionalLong.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tools_newest_server_time(
+    
+        
+        FfiConverterSequenceTypeSpiralToolsTimelineEvent.lower(`events`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * One membership event of the loaded timeline whose original JSON the
+         * timeline no longer holds, because it redacted the event live, read for
+         * `own_user_id` with `member_state_json`: the room's current
+         * `m.room.member` state event of `user_id` as JSON, `None` when there is
+         * none. `Room::spiral_tools_redacted_membership` reads that state from the
+         * room's store and calls this. Never fails: a state that isn't this event
+         * leaves it a membership the rules read by the member's next one.
+         */ fun `spiralToolsRedactedMembershipEvent`(`eventId`: kotlin.String, `userId`: kotlin.String, `originServerTsMs`: kotlin.Long, `memberStateJson`: kotlin.String?, `ownUserId`: kotlin.String): SpiralToolsTimelineEvent {
+            return FfiConverterTypeSpiralToolsTimelineEvent.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tools_redacted_membership_event(
+    
+        
+        FfiConverterString.lower(`eventId`),
+        FfiConverterString.lower(`userId`),
+        FfiConverterLong.lower(`originServerTsMs`),
+        FfiConverterOptionalString.lower(`memberStateJson`),
+        FfiConverterString.lower(`ownUserId`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The seed of a room's read.
+         */ fun `spiralToolsSeed`(`roomTools`: SpiralRoomTools): List<SpiralToolsSeedAgent> {
+            return FfiConverterSequenceTypeSpiralToolsSeedAgent.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tools_seed(
+    
+        
+        FfiConverterTypeSpiralRoomTools.lower(`roomTools`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The local agents' re-joins in the window the seed must be read again for,
+         * by event id, in timeline order (A9b).
+         *
+         * How to call it: when the first seed's read **starts**, take
+         * [`spiral_tools_newest_server_time`] of the window then as `not_before_ms`
+         * (not when the read lands: a kick and re-add arriving while it is out would
+         * fall before that floor and never be read again), and count every join this
+         * returns at that moment (with `not_before_ms` `None`) as covered. On each
+         * later window, read the seed again for the joins returned that no landed
+         * read covered yet, and count them covered once that read lands (or gives
+         * up). Never compare the phone's clock with these times.
+         */ fun `spiralToolsSeedRejoins`(`events`: List<SpiralToolsTimelineEvent>, `ownUserId`: kotlin.String, `notBeforeMs`: kotlin.Long?): List<kotlin.String> {
+            return FfiConverterSequenceString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tools_seed_rejoins(
+    
+        
+        FfiConverterSequenceTypeSpiralToolsTimelineEvent.lower(`events`),
+        FfiConverterString.lower(`ownUserId`),
+        FfiConverterOptionalLong.lower(`notBeforeMs`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The row of a `com.spiral.tools` state event; `None` for no row.
+         * `sender` and `state_key` are the timeline item's, `raw_json` its original
+         * JSON if at hand: without it, one of this server's agents keyed by itself
+         * is «updated» (A11).
+         */ fun `spiralToolsStateRow`(`rawJson`: kotlin.String?, `sender`: kotlin.String, `stateKey`: kotlin.String, `ownUserId`: kotlin.String): SpiralToolsRow? {
+            return FfiConverterOptionalTypeSpiralToolsRow.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tools_state_row(
+    
+        
+        FfiConverterOptionalString.lower(`rawJson`),
+        FfiConverterString.lower(`sender`),
+        FfiConverterString.lower(`stateKey`),
+        FfiConverterString.lower(`ownUserId`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Read one timeline event's original JSON for `own_user_id`; never fails:
+         * an event the rules don't read is kept for its time only.
+         */ fun `spiralToolsTimelineEvent`(`rawJson`: kotlin.String, `ownUserId`: kotlin.String): SpiralToolsTimelineEvent {
+            return FfiConverterTypeSpiralToolsTimelineEvent.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_tools_timeline_event(
+    
+        
+        FfiConverterString.lower(`rawJson`),
+        FfiConverterString.lower(`ownUserId`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The live-post marker in a raw event, as JSON text, when the event's
+         * `sender` is `own_user_id`, byte for byte: a marker anyone else sent, the
+         * thread's agent included, is none, or it could aim the user's next update
+         * at another of their posts. Then its content's `com.spiral.live_post`
+         * object, whose `room_id` and `event_id` are strings that are not empty
+         * (`room_name` empty when it is not a string). The rest of the event is not
+         * looked at; text past 1 MiB, or not JSON as the posts read it, is no
+         * marker.
+         */ fun `spiralLivePostMarker`(`rawEvent`: kotlin.String, `ownUserId`: kotlin.String): SpiralLivePostMarker? {
+            return FfiConverterOptionalTypeSpiralLivePostMarker.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_live_post_marker(
+    
+        
+        FfiConverterString.lower(`rawEvent`),
+        FfiConverterString.lower(`ownUserId`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * What a marker's body starts with (`📌 `), so a timeline asks only for
+         * the raw JSON of texts that can be one.
+         */ fun `spiralLivePostMarkerBodyPrefix`(): kotlin.String {
+            return FfiConverterString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_live_post_marker_body_prefix(
+    
+        _status)
+}
+    )
+    }
+    
+
+        /**
+         * The `m.text` content, as JSON text, that writes `marker` into the thread
+         * whose root is `thread_root`: its body
+         * `spiral_live_post_marker_body_prefix()` then `body`, carrying `action`'s
+         * word.
+         */ fun `spiralLivePostMarkerContent`(`marker`: SpiralLivePostMarker, `action`: SpiralLivePostAction, `body`: kotlin.String, `threadRoot`: kotlin.String): kotlin.String {
+            return FfiConverterString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_live_post_marker_content(
+    
+        
+        FfiConverterTypeSpiralLivePostMarker.lower(`marker`),
+        FfiConverterTypeSpiralLivePostAction.lower(`action`),
+        FfiConverterString.lower(`body`),
+        FfiConverterString.lower(`threadRoot`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The document of an artifact whose module is `source` (an opened
+         * artifact's `source`), served from `origin` inside the shell served from
+         * `shell_origin`, and its policy: written here, never read from the
+         * artifact. The host's guard scripts are not in it: add them on top, as
+         * scripts run at the document's start. Origins are `<scheme>://<host>`
+         * (`spiral-app://a-<digest>`, `https://a….b….spiral-post.invalid`); one
+         * outside that grammar gives a policy that loads nothing.
+         */ fun `spiralPostArtifactDocument`(`source`: kotlin.ByteArray, `isCompiled`: kotlin.Boolean, `origin`: kotlin.String, `shellOrigin`: kotlin.String): SpiralPostDocument {
+            return FfiConverterTypeSpiralPostDocument.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_artifact_document(
+    
+        
+        FfiConverterByteArray.lower(`source`),
+        FfiConverterBoolean.lower(`isCompiled`),
+        FfiConverterString.lower(`origin`),
+        FfiConverterString.lower(`shellOrigin`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The reply to a request that failed:
+         * `{"ok":false,"code":…,"message":…}`, the message a JSON string. JSON
+         * text, never script, as `spiral_post_bridge_ok`'s. In `message`,
+         * text from a post reaches Rust with every lone surrogate replaced by U+FFFD,
+         * as Swift's string marshalling does; a Kotlin caller does this before the
+         * call, since UniFFI's converter would throw.
+         */ fun `spiralPostBridgeFailure`(`code`: SpiralBridgeCode, `message`: kotlin.String): kotlin.String {
+            return FfiConverterString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_bridge_failure(
+    
+        
+        FfiConverterTypeSpiralBridgeCode.lower(`code`),
+        FfiConverterString.lower(`message`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The reply to a request that succeeded: `{"ok":true,"data":…}`, `data`
+         * the JSON text given exactly, or `null`. Data that is not JSON is never
+         * sent: the reply is `unavailable`, «could not encode the reply». No
+         * request id: the app's relay pairs the reply with its request.
+         *
+         * JSON text for the shell to parse, never script: U+2028, `<` and
+         * `</script>` in the data pass through as given. Send it as a string (a
+         * message, a reply handler's value); never put it into
+         * `evaluateJavascript`, a script element or any HTML. In `data_json`,
+         * text from a post reaches Rust with every lone surrogate replaced by U+FFFD,
+         * as Swift's string marshalling does; a Kotlin caller does this before the
+         * call, since UniFFI's converter would throw.
+         */ fun `spiralPostBridgeOk`(`dataJson`: kotlin.String?): kotlin.String {
+            return FfiConverterString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_bridge_ok(
+    
+        
+        FfiConverterOptionalString.lower(`dataJson`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Read a mounted post's request for `method` with `args_json` (the JSON
+         * text its frame wrote), from a post granted `granted`: what the host is to
+         * do, or the reply that refuses it (`Refused`), the same words on every
+         * phone. In this order, each refused `rejected`: `args_json` past 64 KiB of
+         * UTF-8 («request too large»); `method` not one of `granted` («not granted:
+         * …», an unknown method too: the grant is checked on every call); a shared
+         * write without an `op` object («not an operation this runtime knows»; a
+         * `summary` that is not an object is left out); a private state that is
+         * not an object of at most 8 KiB as a state is measured. A haptic's
+         * unknown strength is light. The other methods don't read their arguments.
+         *
+         * The 64 KiB cap is checked here, after the arguments crossed the FFI and
+         * were copied: a transport that receives them caps them first, so a frame
+         * can't make the host copy more (Android's relay drops a request past it).
+         *
+         * Both strings are text from a post. It reaches Rust with every lone surrogate
+         * replaced by U+FFFD, as Swift's string marshalling does; a Kotlin caller does
+         * this before the call, since UniFFI's converter would throw. Both apps hand
+         * Rust the same text, so both read the request alike.
+         */ fun `spiralPostBridgeRequest`(`method`: kotlin.String, `argsJson`: kotlin.String, `granted`: List<SpiralPostCapability>): SpiralBridgeRequest {
+            return FfiConverterTypeSpiralBridgeRequest.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_bridge_request(
+    
+        
+        FfiConverterString.lower(`method`),
+        FfiConverterString.lower(`argsJson`),
+        FfiConverterSequenceTypeSpiralPostCapability.lower(`granted`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The nine a post may be granted, in their wire order.
+         */ fun `spiralPostCapabilities`(): List<SpiralPostCapability> {
+            return FfiConverterSequenceTypeSpiralPostCapability.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_capabilities(
+    
+        _status)
+}
+    )
+    }
+    
+
+        /**
+         * A capability's wire name: `app.context.read`, …, `ui.expand`.
+         */ fun `spiralPostCapabilityName`(`capability`: SpiralPostCapability): kotlin.String {
+            return FfiConverterString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_capability_name(
+    
+        
+        FfiConverterTypeSpiralPostCapability.lower(`capability`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The most the apps' «Change» seed wording may take, in bytes: 64. The
+         * wording («Starting from «%1$s»» on Android, `%@` on iOS) with its
+         * placeholder removed, measured in the bytes a JSON string encoding writes:
+         * its UTF-8 bytes unless it holds `"`, `\`, `/` or a control character. The
+         * template's title counts separately, as its own escaped bytes. The W9
+         * vectors' `limits.max_change_wording_bytes`.
+         */ fun `spiralPostChangeWordingMaxBytes`(): kotlin.ULong {
+            return FfiConverterULong.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_change_wording_max_bytes(
+    
+        _status)
+}
+    )
+    }
+    
+
+        /**
+         * A post's `m.room.message` content as JSON text, carrying `file_json`, the
+         * upload's `EncryptedFile`, as its `file` object: the fields the SDK writes
+         * for an `InteractivePost`, plus `msgtype` `com.spiral.app` and the post's
+         * `body`. The post's `url` is left out: the file is where its bytes are.
+         * Compact, keys sorted, `/` written `\/`: the same JSON as the iOS
+         * client's, whose keys come in no fixed order.
+         *
+         * `None` when `file_json` is not one JSON object; when the content is not
+         * one the SDK reads back as a post (a blank `app_id` or `sha256`, or a
+         * `file` without a `url` that is not blank, whatever the post's `url`):
+         * what a phone sends is what every reader's SDK reads; and when the text is
+         * past `spiral_post_content_max_bytes()` (46,031 bytes), the most content
+         * that still fits a homeserver's 65,536-byte event once Megolm-encrypted,
+         * its envelope and signatures included, in a room with or without
+         * encryption alike.
+         */ fun `spiralPostContentJson`(`post`: InteractivePostContent, `fileJson`: kotlin.String): kotlin.String? {
+            return FfiConverterOptionalString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_content_json(
+    
+        
+        FfiConverterTypeInteractivePostContent.lower(`post`),
+        FfiConverterString.lower(`fileJson`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The most a post's content, its edit or a seed may weigh, in bytes of
+         * JSON text: 46,031, the most that still fits a homeserver's 65,536-byte
+         * event once Megolm-encrypted, in the worst case, with a margin.
+         */ fun `spiralPostContentMaxBytes`(): kotlin.ULong {
+            return FfiConverterULong.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_content_max_bytes(
+    
+        _status)
+}
+    )
+    }
+    
+
+        /**
+         * The lowercase hex SHA-256 of packed bytes: what a post names in its
+         * `sha256`.
+         */ fun `spiralPostDigest`(`packed`: kotlin.ByteArray): kotlin.String {
+            return FfiConverterString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_digest(
+    
+        
+        FfiConverterByteArray.lower(`packed`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The shape of a post's row, width over height: its `aspect` (`w:h`)
+         * clamped to 0.5…4, and 1 when it says nothing usable.
+         */ fun `spiralPostDisplayAspect`(`aspect`: kotlin.String): kotlin.Double {
+            return FfiConverterDouble.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_display_aspect(
+    
+        
+        FfiConverterString.lower(`aspect`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * What a manifest asking for `requested` is granted: all of it, or nothing
+         * (`None`) when it asks for any name outside the nine, compared byte for
+         * byte. A name asked for twice is granted once.
+         */ fun `spiralPostGrant`(`requested`: List<kotlin.String>): List<SpiralPostCapability>? {
+            return FfiConverterOptionalSequenceTypeSpiralPostCapability.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_grant(
+    
+        
+        FfiConverterSequenceString.lower(`requested`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Read a manifest's text (a draft's, a template's) as a container's
+         * manifest is read: no more than 16 KiB, UTF-8 JSON naming an entry the
+         * entry rule allows. `None` for a manifest no container could carry. What a
+         * draft preview and a publisher read with, so no record is built by hand.
+         */ fun `spiralPostManifest`(`json`: kotlin.String): SpiralPostManifest? {
+            return FfiConverterOptionalTypeSpiralPostManifest.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_manifest(
+    
+        
+        FfiConverterString.lower(`json`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Whether to run a post whose event names `event_runtime` and whose
+         * artifact opened with `manifest`: the one rule for both runtimes, the
+         * manifest's required fields and the grant.
+         */ fun `spiralPostMountVerdict`(`eventRuntime`: kotlin.String, `manifest`: SpiralPostManifest): SpiralPostMountVerdict {
+            return FfiConverterTypeSpiralPostMountVerdict.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_mount_verdict(
+    
+        
+        FfiConverterString.lower(`eventRuntime`),
+        FfiConverterTypeSpiralPostManifest.lower(`manifest`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Open the packed bytes of a post whose `sha256` is `claimed_sha256`: their
+         * size first (`spiral_post_artifact_opens`), then their digest (the claim's
+         * case aside), and only then their contents.
+         *
+         * The bytes cross the FFI before their size is checked here: read them with
+         * `Client::spiral_post_artifact_fetch`, which stops a download past
+         * `spiral_post_artifact_max_bytes()` and never hands over more.
+         */
+    @Throws(SpiralArtifactRefusal::class) fun `spiralPostOpen`(`packed`: kotlin.ByteArray, `claimedSha256`: kotlin.String): SpiralPostArtifact {
+            return FfiConverterTypeSpiralPostArtifact.lift(
+    uniffiRustCallWithError(SpiralArtifactRefusal) { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_open(
+    
+        
+        FfiConverterByteArray.lower(`packed`),
+        FfiConverterString.lower(`claimedSha256`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Whether a published post's manifest `origin` is that post's generation
+         * thread: ask it on «Change», before anything is sent into the origin's
+         * room, and act on its answer as `SpiralPostOriginCheck` says. A manifest
+         * is written by whoever made the post, so its origin alone could aim the
+         * Editing marker, a message in the person's name, at any room they are in.
+         *
+         * From facts the app already holds, with no read of its own: `agent_dms`
+         * the person's agent DMs as the backend's agent list gives them, every
+         * pair of it (no roster read, no direct-room flag); `root_event` the SDK's
+         * raw event read from the origin's room by `origin.thread_root`, decrypted
+         * when this device could, or `None` when that read gave nothing. Never pass
+         * an event assembled from a timeline item and the manifest's fields: the
+         * answer is only as true as the event is the server's.
+         *
+         * First the DM: unless `origin.room_id` is, byte for byte, the
+         * `owner_dm_room_id` of a pair whose agent is this server's agent (its
+         * localpart starts `assistant-` or `agent-` and its server is
+         * `own_user_id`'s), and not blank, `NotThread`, whatever the root. That
+         * pair's agent is the one the request was made to; a room merely direct
+         * with an agent is not its DM, so a crafted origin never opens another room
+         * as the person's thread with their agent. Then the root: `None` is
+         * `RootNotAtHand`. `Thread` only when the root is at most 1 MiB, one JSON
+         * object (no member named twice), an `m.room.message` not redacted, its
+         * `event_id` the origin's `thread_root`, its `sender` `own_user_id`, its
+         * `room_id` (when present) the origin's `room_id`, and its content's
+         * `com.spiral.interactive` an object whose `v` is absent or the integer 1;
+         * else `NotThread`. The request's `target_room_id` is not read, by design:
+         * «Yours» publishes a thread's draft into the room the person is in, so an
+         * own request root for another room is a `Thread`.
+         */ fun `spiralPostOriginCheck`(`origin`: SpiralPostOrigin, `agentDms`: List<SpiralPostAgentDm>, `rootEvent`: kotlin.String?, `ownUserId`: kotlin.String): SpiralPostOriginCheck {
+            return FfiConverterTypeSpiralPostOriginCheck.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_origin_check(
+    
+        
+        FfiConverterTypeSpiralPostOrigin.lower(`origin`),
+        FfiConverterSequenceTypeSpiralPostAgentDm.lower(`agentDms`),
+        FfiConverterOptionalString.lower(`rootEvent`),
+        FfiConverterString.lower(`ownUserId`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Pack a manifest and a module into the container a post's digest is of.
+         * The manifest is written as the text given, never re-serialised. The
+         * container returned always opens (`spiral_post_open`): what a reader would
+         * refuse is refused here, before anything is uploaded.
+         */
+    @Throws(SpiralPackRefusal::class) fun `spiralPostPack`(`manifestJson`: kotlin.String, `entry`: kotlin.String, `source`: kotlin.ByteArray): kotlin.ByteArray {
+            return FfiConverterByteArray.lift(
+    uniffiRustCallWithError(SpiralPackRefusal) { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_pack(
+    
+        
+        FfiConverterString.lower(`manifestJson`),
+        FfiConverterString.lower(`entry`),
+        FfiConverterByteArray.lower(`source`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Pack a catalogue template's manifest text and module, and the post that
+         * publishes them as `title`: `body` and `title` both `title` (the
+         * manifest's `app_id` when `title` is blank: empty or whitespace), `app_id`,
+         * `runtime` (as written) and `aspect` the manifest's, `state_channel`
+         * `matrix`, `sha256` the packed bytes' own, and neither `url` nor
+         * `file_json`: those are the upload's (`spiral_post_content_json`).
+         *
+         * Refused before anything is uploaded: a manifest past 16 KiB
+         * (`ManifestTooLarge`); one a reader can't read, or naming no `app_id`
+         * (blank counts as none), no `runtime` string or no list of
+         * `capabilities` strings (`ManifestUnreadable`); a container past 2 MiB,
+         * which no reader would open (`TooLarge`).
+         */
+    @Throws(SpiralPackRefusal::class) fun `spiralPostPackTemplate`(`manifestJson`: kotlin.String, `module`: kotlin.String, `title`: kotlin.String): SpiralPackedPost {
+            return FfiConverterTypeSpiralPackedPost.lift(
+    uniffiRustCallWithError(SpiralPackRefusal) { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_pack_template(
+    
+        
+        FfiConverterString.lower(`manifestJson`),
+        FfiConverterString.lower(`module`),
+        FfiConverterString.lower(`title`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Where a draft in a generation thread is published.
+         *
+         * `update` is `live_post`, the thread's newest marker as
+         * `Room::spiral_post_live_post` read it (`None` when there is none, or when
+         * that read failed and the person publishes as new), unless
+         * `publish_room_id` names a room other than that post's, byte for byte: a
+         * thread the catalogue opened to publish elsewhere makes a new post there.
+         *
+         * `publish_room_id` is the first of: `publish_room_id` (the catalogue's);
+         * `draft_target_room_id` (the draft's), only when `draft_sender` is this
+         * server's agent (its localpart starts `assistant-` or `agent-` and its
+         * server is `own_user_id`'s), so nobody else can aim the person's one tap
+         * at a room; `here_room_id`. A blank room id counts as none: empty, or
+         * only the white space iOS trims (`CharacterSet.whitespacesAndNewlines`:
+         * Unicode `White_Space` and U+200B), the blank of every thread writer here.
+         * Whether the person is in that room is the app's to check: one they are
+         * not in is a failure, never here.
+         */ fun `spiralPostPublishDestination`(`hereRoomId`: kotlin.String, `livePost`: SpiralLivePostMarker?, `publishRoomId`: kotlin.String?, `draftTargetRoomId`: kotlin.String?, `draftSender`: kotlin.String, `ownUserId`: kotlin.String): SpiralPublishDestination {
+            return FfiConverterTypeSpiralPublishDestination.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_publish_destination(
+    
+        
+        FfiConverterString.lower(`hereRoomId`),
+        FfiConverterOptionalTypeSpiralLivePostMarker.lower(`livePost`),
+        FfiConverterOptionalString.lower(`publishRoomId`),
+        FfiConverterOptionalString.lower(`draftTargetRoomId`),
+        FfiConverterString.lower(`draftSender`),
+        FfiConverterString.lower(`ownUserId`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The root of a generation thread, as `m.room.message` content in JSON
+         * text, sent raw into the DM with the agent: an `m.text` whose `body` is
+         * `body` (the app's `screen_room_interactive_post_request_body`), carrying
+         * `com.spiral.interactive` `{v: 1, target_room_id, target_room_name,
+         * members: [{user_id, name}], language}`.
+         *
+         * `members` go each as given, less this server's agents (the rule
+         * `spiral_post_publish_destination` keeps, against `own_user_id`), in
+         * Rust's order whatever order the app passes: the requester
+         * (`own_user_id`) first, then the rest by MXID in byte order; at most
+         * `MAX_REQUEST_MEMBERS` (100), and fewer where the next member would take
+         * the content past `spiral_post_content_max_bytes()`. Pass the room's
+         * people in any order. `None` when `target_room_id` is blank: the backend
+         * reads that as no request, and the person's words would go to the
+         * assistant instead of the generator.
+         */ fun `spiralPostRequestContent`(`body`: kotlin.String, `targetRoomId`: kotlin.String, `targetRoomName`: kotlin.String, `members`: List<SpiralRequestMember>, `language`: kotlin.String, `ownUserId`: kotlin.String): kotlin.String? {
+            return FfiConverterOptionalString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_request_content(
+    
+        
+        FfiConverterString.lower(`body`),
+        FfiConverterString.lower(`targetRoomId`),
+        FfiConverterString.lower(`targetRoomName`),
+        FfiConverterSequenceTypeSpiralRequestMember.lower(`members`),
+        FfiConverterString.lower(`language`),
+        FfiConverterString.lower(`ownUserId`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The room's name in a generation thread root's text, by `formats`: each
+         * shipped language's resolved `screen_room_interactive_post_request_body`,
+         * its hole `%1$s` or `%1$@`. Formats without a hole or with nothing before
+         * it are skipped, the rest tried longest prefix first (in characters); the
+         * first whose prefix (and suffix after it) the text holds decides, `None`
+         * when the name between them is empty or nothing matches.
+         *
+         * An exact round trip: a root written by putting a name into a shipped
+         * format reads back as that name, matched as exact text with no grapheme
+         * rule, except a name that holds another format's prefix and then its
+         * suffix, where that format's prefix is longer, or the same length and
+         * earlier in the list: that format is tried first. iOS's old Swift read a
+         * name starting with a combining mark as nothing (its `range(of:)` matched
+         * only between grapheme clusters), and the thread left «Yours»; this reads
+         * it back.
+         */ fun `spiralPostRequestRoomName`(`rootText`: kotlin.String, `formats`: List<kotlin.String>): kotlin.String? {
+            return FfiConverterOptionalString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_request_room_name(
+    
+        
+        FfiConverterString.lower(`rootText`),
+        FfiConverterSequenceString.lower(`formats`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * Whether this build plays a post written for `runtime`: `1`, `1.1`, `1.2`
+         * or `1.3`, a blank one read as `1`.
+         */ fun `spiralPostRuntimeSupported`(`runtime`: kotlin.String): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_runtime_supported(
+    
+        
+        FfiConverterString.lower(`runtime`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * What a seed's body starts with (`📦 `).
+         */ fun `spiralPostSeedBodyPrefix`(): kotlin.String {
+            return FfiConverterString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_seed_body_prefix(
+    
+        _status)
+}
+    )
+    }
+    
+
+        /**
+         * Whether `spiral_post_seed_content` will write this seed, asked before
+         * the generation thread's root is sent, so that a seed that can't go
+         * leaves no root behind in the DM: `Ok` means it writes it on any root a
+         * room can have. Refused when `source` is blank (`NoCode`, checked first)
+         * or the seed would be past `spiral_post_content_max_bytes()` (`TooLarge`:
+         * it would not fit a homeserver's event once encrypted). The seed is
+         * measured on the longest event ID there is, 255 bytes, so a seed close to
+         * the bound can be refused here though `spiral_post_seed_content` would
+         * write it on a short root.
+         */
+    @Throws(SpiralSeedRefusal::class) fun `spiralPostSeedCheck`(`body`: kotlin.String, `title`: kotlin.String, `aspect`: kotlin.String, `source`: kotlin.String, `asks`: kotlin.String?)
+        = 
+    uniffiRustCallWithError(SpiralSeedRefusal) { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_seed_check(
+    
+        
+        FfiConverterString.lower(`body`),
+        FfiConverterString.lower(`title`),
+        FfiConverterString.lower(`aspect`),
+        FfiConverterString.lower(`source`),
+        FfiConverterOptionalString.lower(`asks`),_status)
+}
+    
+    
+
+        /**
+         * A seed in the thread whose root is `thread_root`, as `m.room.message`
+         * content in JSON text: an `m.text` whose `body` is
+         * `spiral_post_seed_body_prefix()` then `body`, in the thread and, for
+         * clients without threads, a reply to `in_reply_to` (both apps pass the
+         * thread root, as iOS does today), carrying `com.spiral.seed` `{title,
+         * aspect, source}` and `asks` when given.
+         *
+         * `None` when `source`, `thread_root` or `in_reply_to` is blank, and when
+         * the text is past `spiral_post_content_max_bytes()`, the most that fits a
+         * homeserver's event once encrypted. `spiral_post_seed_check` says both
+         * before the thread's root is sent; a seed it passed is not refused here.
+         */ fun `spiralPostSeedContent`(`threadRoot`: kotlin.String, `inReplyTo`: kotlin.String, `body`: kotlin.String, `title`: kotlin.String, `aspect`: kotlin.String, `source`: kotlin.String, `asks`: kotlin.String?): kotlin.String? {
+            return FfiConverterOptionalString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_seed_content(
+    
+        
+        FfiConverterString.lower(`threadRoot`),
+        FfiConverterString.lower(`inReplyTo`),
+        FfiConverterString.lower(`body`),
+        FfiConverterString.lower(`title`),
+        FfiConverterString.lower(`aspect`),
+        FfiConverterString.lower(`source`),
+        FfiConverterOptionalString.lower(`asks`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The shell's `Content-Security-Policy`, served from `shell_origin`: its
+         * own scripts, no network, and frames from its platform's artifact origins
+         * only. Two shapes are known: `spiral-app://<one label>` (iOS's
+         * `spiral-app://shell`, framing `spiral-app:`) and `https://<label>.<domain>`
+         * under the reserved `.invalid` (Android's `https://shell.spiral-post.invalid`,
+         * framing `https://<label>.spiral-post.invalid`). Any other origin fails closed:
+         * every source is `'none'`, and the shell neither runs nor frames anything.
+         */ fun `spiralPostShellCsp`(`shellOrigin`: kotlin.String): kotlin.String {
+            return FfiConverterString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_shell_csp(
+    
+        
+        FfiConverterString.lower(`shellOrigin`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The person's own words in the thread whose root is `thread_root`, as
+         * `m.room.message` content in JSON text: an `m.text` whose `body` is `text`
+         * trimmed at both ends of the white space iOS trims (Unicode `White_Space`
+         * and U+200B ZERO WIDTH SPACE; U+FEFF is kept), in the thread and a reply
+         * to `in_reply_to` (both apps pass the thread root, as iOS does today).
+         * `None` when nothing is left of the text, so words of only a zero-width
+         * space send nothing, as on iOS; `None` too when `thread_root` or
+         * `in_reply_to` is blank.
+         */ fun `spiralPostThreadText`(`threadRoot`: kotlin.String, `inReplyTo`: kotlin.String, `text`: kotlin.String): kotlin.String? {
+            return FfiConverterOptionalString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_thread_text(
+    
+        
+        FfiConverterString.lower(`threadRoot`),
+        FfiConverterString.lower(`inReplyTo`),
+        FfiConverterString.lower(`text`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The whole reply to `time.read`: `{"ok":true,"data":{"now":…,"floor":…}}`,
+         * `now` the wall clock `wall_ms` never earlier than `floor_ms`, the newest
+         * `origin_server_ts` the post has seen. A clock before the epoch is read as
+         * 0, and both are held to 2^53 − 1, so the page reads each exactly.
+         */ fun `spiralPostTime`(`wallMs`: kotlin.Long, `floorMs`: kotlin.Long): kotlin.String {
+            return FfiConverterString.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_time(
+    
+        
+        FfiConverterLong.lower(`wallMs`),
+        FfiConverterLong.lower(`floorMs`),_status)
 }
     )
     }

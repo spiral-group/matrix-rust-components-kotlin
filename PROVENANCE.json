@@ -1,11 +1,11 @@
 {
-  "artifactName": "sdk-android-26.11.17-spiral.1.aar",
-  "artifactSHA256": "3960db6c54cc7bcfd9717ae7d44c5ee173702eb4f566b266a5695513be630522",
+  "artifactName": "sdk-android-26.11.17-spiral.31.aar",
+  "artifactSHA256": "70695a0be2bba788ad2a3ce626b846850247b6b3f73f5aa83f4fc4db8da8e950",
   "artifacts": {
-    "sdk-android-26.11.17-spiral.1-sources.jar": "877f68e3e015b3c50a147c6f8ac07624992936ae9aa5c8228c3e6349001e242a",
-    "sdk-android-26.11.17-spiral.1.aar": "3960db6c54cc7bcfd9717ae7d44c5ee173702eb4f566b266a5695513be630522",
-    "sdk-android-26.11.17-spiral.1.module": "459308bc04ffa45501809d0ac1109662193f0d59ea4335d5adae4eede79bac59",
-    "sdk-android-26.11.17-spiral.1.pom": "416298a7ae01dd10cf91f95dbd9b5d8a3a44ff4b52c5d68e6351dbf24429c550"
+    "sdk-android-26.11.17-spiral.31-sources.jar": "000251f1a905f969422b0c01ba7bbb8d40b25e666d253f0fa8bd644ac26877f1",
+    "sdk-android-26.11.17-spiral.31.aar": "70695a0be2bba788ad2a3ce626b846850247b6b3f73f5aa83f4fc4db8da8e950",
+    "sdk-android-26.11.17-spiral.31.module": "766a08a4b962b376c3b52e8d1cc2ababfb2efc3d56a0dd771822d40aacef8b83",
+    "sdk-android-26.11.17-spiral.31.pom": "5aaaa879006bef995e81fe543fb2ff6fb70d3be9da674e4c5838c9bc7ead8d0d"
   },
   "build": {
     "androidGradlePlugin": "8.13.2",
@@ -16,8 +16,9 @@
     "profile": "small-release-stripped",
     "rustc": "rustc 1.100.0 (0ef1bc386 2026-11-09)"
   },
-  "packageVersion": "26.11.17-spiral.1",
+  "componentsCommit": "70bdba3b0b4b0e1d20b20b318412f8b421bc1a2c",
+  "packageVersion": "26.11.17-spiral.31",
   "sourceBranch": "spiral/main",
-  "sourceCommit": "e3bb63936c6ddf89f92ba29e6719e6513ff9891f",
+  "sourceCommit": "5cf93de3df89093923da31f267a0fc4a276fded5",
   "sourceUpstreamURL": "https://github.com/spiral-group/matrix-rust-sdk.git"
 }

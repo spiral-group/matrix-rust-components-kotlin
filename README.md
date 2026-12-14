@@ -8,7 +8,8 @@ as GitHub release assets in the layout an Ivy repository reads: tag `sdk-<versio
 `<upstream>-spiral.<n>`. It is never published to Maven Central. NOTICE says what was changed;
 `PROVENANCE.json` names the SDK commit, the toolchain and the sha256 of every file of the release.
 A release is built with `Tools/Release/build-release.sh` and checked with `Tools/Release/release_assets.py check`,
-which also runs on the downloaded assets. Source requests and security reports: support@spiral.md.
+which also runs on the downloaded assets. The build adds the version to `build/dist` beside the ones already there and
+refuses one that is there already unless `--replace` (`Tools/Release/test_dist.sh` proves it). Source requests and security reports: support@spiral.md.
 
 The upstream text follows.
 

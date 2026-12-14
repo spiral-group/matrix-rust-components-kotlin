@@ -15,8 +15,12 @@
 
 """Writes PROVENANCE.json for a Kotlin SDK release, or checks its assets.
 
-    release_assets.py provenance <assets dir> <version> <commit> [name=value ...]
-    release_assets.py check <assets dir> <version> <commit>
+    release_assets.py provenance <assets dir> <version> <commit> [sourceBranch=…] [sourceUpstreamURL=…] [name=value ...]
+    release_assets.py check <assets dir> <version> <commit> [sourceBranch=…] [sourceUpstreamURL=…]
+
+sourceBranch and sourceUpstreamURL name where the commit lives (default: spiral/main of the public fork);
+componentsCommit, the commit of this repository the assets were built from, is written and checked when given. Every
+other name=value goes under "build".
 
 `check` reads the files only, so it also runs on assets downloaded from GitHub.
 It prints every problem it finds and exits 1 if there is one.
@@ -36,6 +40,16 @@ GROUP = "org.matrix.rustcomponents"
 MODULE = "sdk-android"
 LIBRARY = "libmatrix_sdk_ffi.so"
 SOURCE_URL = "https://github.com/spiral-group/matrix-rust-sdk.git"
+SOURCE_BRANCH = "spiral/main"
+SOURCE_KEYS = ("sourceBranch", "sourceUpstreamURL", "componentsCommit")
+
+
+def source(extra):
+    """The source fields given among name=value arguments, with the public fork's as defaults, and the rest."""
+    given = dict(item.split("=", 1) for item in extra)
+    found = {"sourceBranch": SOURCE_BRANCH, "sourceUpstreamURL": SOURCE_URL}
+    found.update({key: given.pop(key) for key in SOURCE_KEYS if key in given})  # componentsCommit has no default
+    return found, given
 # ABI -> (ELF class, e_machine)
 ABIS = {
     "arm64-v8a": (2, 183),
@@ -157,13 +171,13 @@ def module_problems(path, version, assets):
     return problems
 
 
-def provenance_problems(path, version, commit, assets):
+def provenance_problems(path, version, commit, assets, sources):
     provenance = json.loads(path.read_text())
     problems = []
     for key, expected in (
         ("packageVersion", version),
         ("sourceCommit", commit),
-        ("sourceUpstreamURL", SOURCE_URL),
+        *((key, value) for key, value in sources.items()),
         ("artifactName", f"{MODULE}-{version}.aar"),
     ):
         if provenance.get(key) != expected:
@@ -177,7 +191,11 @@ def provenance_problems(path, version, commit, assets):
     return problems
 
 
-def check(assets, version, commit):
+def check(assets, version, commit, extra):
+    sources, unknown = source(extra)
+    if unknown:
+        print(f"check takes only {', '.join(SOURCE_KEYS)}, not {', '.join(unknown)}", file=sys.stderr)
+        return 2
     names = asset_names(version)
     allowed = {"PROVENANCE.json"} | set(names) | {f"{name}.{a}" for name in names for a in CHECKSUMS}
     present = {path.name for path in assets.iterdir()}
@@ -200,7 +218,7 @@ def check(assets, version, commit):
     provenance = assets / "PROVENANCE.json"
     if provenance.is_file():
         problems += archive_path_problems(provenance.name, provenance.read_bytes())
-        problems += provenance_problems(provenance, version, commit, assets)
+        problems += provenance_problems(provenance, version, commit, assets, sources)
     for problem in problems:
         print(f"PROBLEM {problem}")
     print(f"{len(problems)} problems in {assets}")
@@ -209,15 +227,15 @@ def check(assets, version, commit):
 
 def write_provenance(assets, version, commit, extra):
     artifacts = {name: digest(assets / name) for name in asset_names(version)}
+    sources, build = source(extra)
     provenance = {
         "artifactName": f"{MODULE}-{version}.aar",
         "artifactSHA256": artifacts[f"{MODULE}-{version}.aar"],
         "artifacts": artifacts,
-        "build": dict(item.split("=", 1) for item in extra),
+        "build": build,
         "packageVersion": version,
-        "sourceBranch": "spiral/main",
         "sourceCommit": commit,
-        "sourceUpstreamURL": SOURCE_URL,
+        **sources,
     }
     text = json.dumps(provenance, indent=2, sort_keys=True) + "\n"
     (assets / "PROVENANCE.json").write_text(text)
@@ -233,7 +251,7 @@ def main(arguments):
         print(f"{commit} is not a full commit SHA", file=sys.stderr)
         return 2
     if command == "check":
-        return check(Path(assets), version, commit)
+        return check(Path(assets), version, commit, extra)
     return write_provenance(Path(assets), version, commit, extra)
 
 
