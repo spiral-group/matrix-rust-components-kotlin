@@ -2436,6 +2436,8 @@ internal object IntegrityCheckingUniffiLib {
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_write_send_bound_s(
     ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_opening(
+    ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_catalog_digest_matches(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_catalog_max_bytes(
@@ -2443,6 +2445,8 @@ internal object IntegrityCheckingUniffiLib {
     external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_catalog_parse(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_catalog_template_title(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_age_check(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_call_translation_read(
     ): Int
@@ -2543,6 +2547,8 @@ internal object IntegrityCheckingUniffiLib {
     external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_capability_name(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_change_wording_max_bytes(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_content_check(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_func_spiral_post_content_json(
     ): Int
@@ -3450,6 +3456,8 @@ internal object IntegrityCheckingUniffiLib {
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_room_spiral_tools_redacted_membership(
     ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_room_spiral_post_edit_check(
+    ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_room_spiral_post_edit_content(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_room_spiral_post_live_post(
@@ -3877,6 +3885,8 @@ internal object IntegrityCheckingUniffiLib {
     external fun uniffi_matrix_sdk_ffi_checksum_method_taskhandle_cancel(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_taskhandle_is_finished(
+    ): Int
+    external fun uniffi_matrix_sdk_ffi_checksum_method_lazytimelineitemprovider_came_in_clear(
     ): Int
     external fun uniffi_matrix_sdk_ffi_checksum_method_lazytimelineitemprovider_contains_only_emojis(
     ): Int
@@ -5293,6 +5303,8 @@ internal object UniffiLib {
     ): RustBuffer.ByValue
     external fun uniffi_matrix_sdk_ffi_fn_method_room_spiral_tools_redacted_membership(`ptr`: Long,`eventId`: RustBuffer.ByValue,`userId`: RustBuffer.ByValue,`originServerTsMs`: Long,
     ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_method_room_spiral_post_edit_check(`ptr`: Long,`post`: RustBuffer.ByValue,`eventId`: RustBuffer.ByValue,
+    ): Long
     external fun uniffi_matrix_sdk_ffi_fn_method_room_spiral_post_edit_content(`ptr`: Long,`post`: RustBuffer.ByValue,`fileJson`: RustBuffer.ByValue,`eventId`: RustBuffer.ByValue,
     ): Long
     external fun uniffi_matrix_sdk_ffi_fn_method_room_spiral_post_live_post(`ptr`: Long,`threadRoot`: RustBuffer.ByValue,`draftEventId`: RustBuffer.ByValue,
@@ -5859,6 +5871,8 @@ internal object UniffiLib {
     ): Long
     external fun uniffi_matrix_sdk_ffi_fn_free_lazytimelineitemprovider(`handle`: Long,uniffi_out_err: UniffiRustCallStatus, 
     ): Unit
+    external fun uniffi_matrix_sdk_ffi_fn_method_lazytimelineitemprovider_came_in_clear(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
+    ): Byte
     external fun uniffi_matrix_sdk_ffi_fn_method_lazytimelineitemprovider_contains_only_emojis(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
     ): Byte
     external fun uniffi_matrix_sdk_ffi_fn_method_lazytimelineitemprovider_debug_info(`ptr`: Long,uniffi_out_err: UniffiRustCallStatus, 
@@ -6249,6 +6263,8 @@ internal object UniffiLib {
     ): RustBuffer.ByValue
     external fun uniffi_matrix_sdk_ffi_fn_func_spiral_write_send_bound_s(uniffi_out_err: UniffiRustCallStatus, 
     ): Double
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_opening(`cameInClear`: Byte,`encryption`: RustBufferEncryptionState.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
     external fun uniffi_matrix_sdk_ffi_fn_func_spiral_catalog_digest_matches(`bytes`: RustBuffer.ByValue,`expected`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
     ): Byte
     external fun uniffi_matrix_sdk_ffi_fn_func_spiral_catalog_max_bytes(uniffi_out_err: UniffiRustCallStatus, 
@@ -6256,6 +6272,8 @@ internal object UniffiLib {
     external fun uniffi_matrix_sdk_ffi_fn_func_spiral_catalog_parse(`indexJson`: RustBuffer.ByValue,`languages`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
     ): Long
     external fun uniffi_matrix_sdk_ffi_fn_func_spiral_catalog_template_title(`storedTitlesJson`: RustBuffer.ByValue,`appId`: RustBuffer.ByValue,`languages`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): RustBuffer.ByValue
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_age_check(`check`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
     ): RustBuffer.ByValue
     external fun uniffi_matrix_sdk_ffi_fn_func_spiral_call_translation_read(`roomTools`: RustBuffer.ByValue,`agentId`: RustBuffer.ByValue,`listenLanguage`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
     ): RustBuffer.ByValue
@@ -6357,6 +6375,8 @@ internal object UniffiLib {
     ): RustBuffer.ByValue
     external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_change_wording_max_bytes(uniffi_out_err: UniffiRustCallStatus, 
     ): Long
+    external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_content_check(`post`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
+    ): Unit
     external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_content_json(`post`: RustBuffer.ByValue,`fileJson`: RustBuffer.ByValue,uniffi_out_err: UniffiRustCallStatus, 
     ): RustBuffer.ByValue
     external fun uniffi_matrix_sdk_ffi_fn_func_spiral_post_content_max_bytes(uniffi_out_err: UniffiRustCallStatus, 
@@ -6632,6 +6652,9 @@ private fun uniffiCheckApiChecksums(lib: IntegrityCheckingUniffiLib) {
     if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_write_send_bound_s() and 0xFFFF) != 8361) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_opening() and 0xFFFF) != 61754) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_catalog_digest_matches() and 0xFFFF) != 9456) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
@@ -6642,6 +6665,9 @@ private fun uniffiCheckApiChecksums(lib: IntegrityCheckingUniffiLib) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_catalog_template_title() and 0xFFFF) != 7174) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_age_check() and 0xFFFF) != 11632) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_call_translation_read() and 0xFFFF) != 44877) {
@@ -6794,7 +6820,10 @@ private fun uniffiCheckApiChecksums(lib: IntegrityCheckingUniffiLib) {
     if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_change_wording_max_bytes() and 0xFFFF) != 62999) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
-    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_content_json() and 0xFFFF) != 41809) {
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_content_check() and 0xFFFF) != 5004) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_content_json() and 0xFFFF) != 22223) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_func_spiral_post_content_max_bytes() and 0xFFFF) != 47906) {
@@ -8129,7 +8158,7 @@ private fun uniffiCheckApiChecksums(lib: IntegrityCheckingUniffiLib) {
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_allow_state_types_at_default_level() and 0xFFFF) != 22173) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
-    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_spiral_latest_move_line() and 0xFFFF) != 65535) {
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_spiral_latest_move_line() and 0xFFFF) != 14292) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_ignore_device_trust() and 0xFFFF) != 11524) {
@@ -8141,7 +8170,7 @@ private fun uniffiCheckApiChecksums(lib: IntegrityCheckingUniffiLib) {
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_spiral_event_observer() and 0xFFFF) != 16088) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
-    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_spiral_load_or_fetch_event_with_relations() and 0xFFFF) != 10167) {
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_spiral_load_or_fetch_event_with_relations() and 0xFFFF) != 23752) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_withdraw_verification() and 0xFFFF) != 37849) {
@@ -8153,10 +8182,13 @@ private fun uniffiCheckApiChecksums(lib: IntegrityCheckingUniffiLib) {
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_spiral_tools_redacted_membership() and 0xFFFF) != 37354) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
-    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_spiral_post_edit_content() and 0xFFFF) != 60866) {
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_spiral_post_edit_check() and 0xFFFF) != 24566) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
-    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_spiral_post_live_post() and 0xFFFF) != 21817) {
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_spiral_post_edit_content() and 0xFFFF) != 62885) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_room_spiral_post_live_post() and 0xFFFF) != 18569) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_roommembersiterator_len() and 0xFFFF) != 36990) {
@@ -8492,7 +8524,7 @@ private fun uniffiCheckApiChecksums(lib: IntegrityCheckingUniffiLib) {
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiraltokenbucket_take() and 0xFFFF) != 17768) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
-    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiraleventobserver_subscribe() and 0xFFFF) != 18245) {
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiraleventobserver_subscribe() and 0xFFFF) != 9196) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_spiralcatalog_introduction() and 0xFFFF) != 11087) {
@@ -8793,6 +8825,9 @@ private fun uniffiCheckApiChecksums(lib: IntegrityCheckingUniffiLib) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_taskhandle_is_finished() and 0xFFFF) != 35721) {
+        throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
+    }
+    if ((lib.uniffi_matrix_sdk_ffi_checksum_method_lazytimelineitemprovider_came_in_clear() and 0xFFFF) != 65509) {
         throw RuntimeException("UniFFI API checksum mismatch: try cleaning and rebuilding your project")
     }
     if ((lib.uniffi_matrix_sdk_ffi_checksum_method_lazytimelineitemprovider_contains_only_emojis() and 0xFFFF) != 34117) {
@@ -20726,6 +20761,15 @@ public object FfiConverterTypeKnockRequestActions: FfiConverter<KnockRequestActi
  */
 public interface LazyTimelineItemProviderInterface {
     
+    /**
+     * Whether what this item shows came in the clear: false while it is being
+     * sent from here, and for one this device couldn't decrypt. An edit
+     * applied to the item counts as what it shows: an encrypted one shows
+     * what its sender encrypted, and one in the clear is never applied to an
+     * encrypted item.
+     */
+    fun `cameInClear`(): kotlin.Boolean
+    
     fun `containsOnlyEmojis`(): kotlin.Boolean
     
     /**
@@ -20857,6 +20901,26 @@ open class LazyTimelineItemProvider: Disposable, AutoCloseable, LazyTimelineItem
             UniffiLib.uniffi_matrix_sdk_ffi_fn_clone_lazytimelineitemprovider(handle, status)
         }
     }
+
+    
+    /**
+     * Whether what this item shows came in the clear: false while it is being
+     * sent from here, and for one this device couldn't decrypt. An edit
+     * applied to the item counts as what it shows: an encrypted one shows
+     * what its sender encrypted, and one in the clear is never applied to an
+     * encrypted item.
+     */override fun `cameInClear`(): kotlin.Boolean {
+            return FfiConverterBoolean.lift(
+    callWithHandle {
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_method_lazytimelineitemprovider_came_in_clear(
+        it,
+        _status)
+}
+    }
+    )
+    }
+    
 
     override fun `containsOnlyEmojis`(): kotlin.Boolean {
             return FfiConverterBoolean.lift(
@@ -26513,7 +26577,9 @@ public interface RoomInterface {
      * line for some language (`latest_event_message_types`), so a move with
      * no line never takes the room's last line or place, and a redacted one
      * gives them back to the event before it. A move lifts the room as a
-     * message does; it never counts as unread.
+     * message does; it never counts as unread. One in the clear in an
+     * encrypted room does neither, and has no line
+     * (`spiral_app_state::clear_action_counts`).
      */
     suspend fun `spiralLatestMoveLine`(`language`: kotlin.String): SpiralMoveLine?
     
@@ -26598,6 +26664,13 @@ public interface RoomInterface {
      * event JSON, so a caller can read custom content the typed FFI
      * `TimelineEvent` cannot represent.
      *
+     * An Interactive Post action a server could have written itself is left
+     * out: one that came in the clear, unless the room is known not to be
+     * encrypted (`spiral_app_state::clear_action_counts`). When one came and
+     * the room's encryption isn't known yet, it is asked of the server
+     * first; without an answer within 10 s the whole read fails, for a list
+     * with a move missing would read as complete.
+     *
      * Named apart from upstream's typed `load_or_fetch_event_with_relations`
      * (26.10), which cannot carry custom content.
      */
@@ -26678,6 +26751,15 @@ public interface RoomInterface {
     suspend fun `spiralToolsRedactedMembership`(`eventId`: kotlin.String, `userId`: kotlin.String, `originServerTsMs`: kotlin.Long): SpiralToolsTimelineEvent
     
     /**
+     * Whether `spiral_post_edit_content` would refuse to replace the post
+     * `event_id` with `post`, before the new artifact is uploaded: a post
+     * deleted or too large is told at once, with the same refusal. It reads
+     * the event the same way, and knows as little of the upload as
+     * `spiral_post_content_check`.
+     */
+    suspend fun `spiralPostEditCheck`(`post`: InteractivePostContent, `eventId`: kotlin.String)
+    
+    /**
      * The `m.room.message` content, as JSON text, of an edit replacing the
      * post `event_id` in this room with `post` and its upload `file_json`:
      * what Element's `timeline.edit` builds and checks (the SDK's
@@ -26703,9 +26785,10 @@ public interface RoomInterface {
      * (`ReadFailed`: try again, never an answer about the post); it was
      * deleted (`Redacted`, whatever its type); it is a message but no post
      * (`NotAPost`); someone else sent it (`NotAuthor`); it is no message
-     * (`NotEditable`). Last, the edit past
-     * `spiral_post_content_max_bytes()` (`TooLarge`): an edit carries the
-     * post's content twice, so it reaches the bound first.
+     * (`NotEditable`), or a post sent in the clear in a room that is encrypted
+     * now, in whose place a new one is sent (`NotEditable` too). Last, the
+     * edit past `spiral_post_content_max_bytes()` (`TooLarge`): an edit
+     * carries the post's content twice, so it reaches the bound first.
      */
     suspend fun `spiralPostEditContent`(`post`: InteractivePostContent, `fileJson`: kotlin.String, `eventId`: kotlin.String): kotlin.String
     
@@ -26733,6 +26816,18 @@ public interface RoomInterface {
      * but can't be read (not decrypted, oversize, unreadable JSON), a read
      * without the draft, too many pages or too long
      * ([`SpiralThreadReadError`]).
+     *
+     * In an encrypted room a marker in the clear is passed over: a server can
+     * write one with the person's name on it. It fails when the room's
+     * encryption can't be read.
+     *
+     * `None` too when the post the marker names was sent in the clear in a
+     * room that is encrypted now, this one or another. It isn't opened as it
+     * was sent, and an update would leave what came in the clear at its root,
+     * so the draft goes out as a new post. That takes the post itself, from
+     * the event cache, else one request of up to 10 s. A post that can't
+     * be read, or whose room isn't joined or isn't known to be encrypted,
+     * keeps its marker; an older marker is never looked for.
      *
      * A known limit: the server picks the thread's events, so in an
      * encrypted room it could replay one of the person's own genuine
@@ -29810,7 +29905,9 @@ open class Room: Disposable, AutoCloseable, RoomInterface
      * line for some language (`latest_event_message_types`), so a move with
      * no line never takes the room's last line or place, and a redacted one
      * gives them back to the event before it. A move lifts the room as a
-     * message does; it never counts as unread.
+     * message does; it never counts as unread. One in the clear in an
+     * encrypted room does neither, and has no line
+     * (`spiral_app_state::clear_action_counts`).
      */
     @Suppress("ASSIGNED_BUT_NEVER_ACCESSED_VARIABLE")
     override suspend fun `spiralLatestMoveLine`(`language`: kotlin.String) : SpiralMoveLine? {
@@ -29978,6 +30075,13 @@ open class Room: Disposable, AutoCloseable, RoomInterface
      * event JSON, so a caller can read custom content the typed FFI
      * `TimelineEvent` cannot represent.
      *
+     * An Interactive Post action a server could have written itself is left
+     * out: one that came in the clear, unless the room is known not to be
+     * encrypted (`spiral_app_state::clear_action_counts`). When one came and
+     * the room's encryption isn't known yet, it is asked of the server
+     * first; without an answer within 10 s the whole read fails, for a list
+     * with a move missing would read as complete.
+     *
      * Named apart from upstream's typed `load_or_fetch_event_with_relations`
      * (26.10), which cannot carry custom content.
      */
@@ -30133,6 +30237,37 @@ open class Room: Disposable, AutoCloseable, RoomInterface
 
     
     /**
+     * Whether `spiral_post_edit_content` would refuse to replace the post
+     * `event_id` with `post`, before the new artifact is uploaded: a post
+     * deleted or too large is told at once, with the same refusal. It reads
+     * the event the same way, and knows as little of the upload as
+     * `spiral_post_content_check`.
+     */
+    @Throws(SpiralPostEditRefusal::class)
+    @Suppress("ASSIGNED_BUT_NEVER_ACCESSED_VARIABLE")
+    override suspend fun `spiralPostEditCheck`(`post`: InteractivePostContent, `eventId`: kotlin.String) {
+        return uniffiRustCallAsync(
+        callWithHandle { uniffiHandle ->
+            UniffiLib.uniffi_matrix_sdk_ffi_fn_method_room_spiral_post_edit_check(
+                uniffiHandle,
+                
+        FfiConverterTypeInteractivePostContent.lower(`post`),
+        FfiConverterString.lower(`eventId`),
+            )
+        },
+        { future, callback, continuation -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_poll_void(future, callback, continuation) },
+        { future, continuation -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_complete_void(future, continuation) },
+        { future -> UniffiLib.ffi_matrix_sdk_ffi_rust_future_free_void(future) },
+        // lift function
+        { Unit },
+        
+        // Error FFI converter
+        SpiralPostEditRefusal.ErrorHandler,
+    )
+    }
+
+    
+    /**
      * The `m.room.message` content, as JSON text, of an edit replacing the
      * post `event_id` in this room with `post` and its upload `file_json`:
      * what Element's `timeline.edit` builds and checks (the SDK's
@@ -30158,9 +30293,10 @@ open class Room: Disposable, AutoCloseable, RoomInterface
      * (`ReadFailed`: try again, never an answer about the post); it was
      * deleted (`Redacted`, whatever its type); it is a message but no post
      * (`NotAPost`); someone else sent it (`NotAuthor`); it is no message
-     * (`NotEditable`). Last, the edit past
-     * `spiral_post_content_max_bytes()` (`TooLarge`): an edit carries the
-     * post's content twice, so it reaches the bound first.
+     * (`NotEditable`), or a post sent in the clear in a room that is encrypted
+     * now, in whose place a new one is sent (`NotEditable` too). Last, the
+     * edit past `spiral_post_content_max_bytes()` (`TooLarge`): an edit
+     * carries the post's content twice, so it reaches the bound first.
      */
     @Throws(SpiralPostEditRefusal::class)
     @Suppress("ASSIGNED_BUT_NEVER_ACCESSED_VARIABLE")
@@ -30210,6 +30346,18 @@ open class Room: Disposable, AutoCloseable, RoomInterface
      * but can't be read (not decrypted, oversize, unreadable JSON), a read
      * without the draft, too many pages or too long
      * ([`SpiralThreadReadError`]).
+     *
+     * In an encrypted room a marker in the clear is passed over: a server can
+     * write one with the person's name on it. It fails when the room's
+     * encryption can't be read.
+     *
+     * `None` too when the post the marker names was sent in the clear in a
+     * room that is encrypted now, this one or another. It isn't opened as it
+     * was sent, and an update would leave what came in the clear at its root,
+     * so the draft goes out as a new post. That takes the post itself, from
+     * the event cache, else one request of up to 10 s. A post that can't
+     * be read, or whose room isn't joined or isn't known to be encrypted,
+     * keeps its marker; an older marker is never looked for.
      *
      * A known limit: the server picks the thread's events, so in an
      * encrypted room it could replay one of the person's own genuine
@@ -40370,6 +40518,16 @@ public interface SpiralEventObserverInterface {
      * later one, until the returned handle is dropped.
      *
      * Matching is exact, not a prefix: pass every type you want.
+     *
+     * An Interactive Post action that came in the clear is never delivered
+     * in an encrypted room: a server could have written it
+     * (`spiral_app_state::clear_action_counts`). While this device doesn't
+     * know whether the room is encrypted, one is held back and the server is
+     * asked, again at each later update and, between updates, ever more
+     * rarely; everything else is delivered, an update at most 10 s late for
+     * the question. Once the room is known not
+     * to be encrypted, the cached events are delivered again, with those held
+     * back.
      */
     suspend fun `subscribe`(`eventTypes`: List<kotlin.String>, `listener`: SpiralEventListener): TaskHandle
     
@@ -40486,6 +40644,16 @@ open class SpiralEventObserver: Disposable, AutoCloseable, SpiralEventObserverIn
      * later one, until the returned handle is dropped.
      *
      * Matching is exact, not a prefix: pass every type you want.
+     *
+     * An Interactive Post action that came in the clear is never delivered
+     * in an encrypted room: a server could have written it
+     * (`spiral_app_state::clear_action_counts`). While this device doesn't
+     * know whether the room is encrypted, one is held back and the server is
+     * asked, again at each later update and, between updates, ever more
+     * rarely; everything else is delivered, an update at most 10 s late for
+     * the question. Once the room is known not
+     * to be encrypted, the cached events are delivered again, with those held
+     * back.
      */
     @Throws(ClientException::class)
     @Suppress("ASSIGNED_BUT_NEVER_ACCESSED_VARIABLE")
@@ -51652,7 +51820,8 @@ public object FfiConverterTypeMatrixRtcEncryptionKey: FfiConverterRustBuffer<Mat
  */
 data class MatrixRtcJoinConfiguration (
     /**
-     * Lifetime of the published membership, in milliseconds.
+     * Lifetime of the published membership, in milliseconds; at most four
+     * hours, as long as any reader counts a membership.
      */
     var `membershipExpiryMs`: kotlin.ULong
     , 
@@ -51674,7 +51843,8 @@ data class MatrixRtcJoinConfiguration (
     /**
      * The language this participant speaks and wants to hear, published in
      * the membership verbatim (e.g. `"uk"`, `"zh-Hans"`, `"pt-BR"`; never
-     * case-folded). `None` or an empty string publishes no language.
+     * case-folded). `None`, or a string that isn't 1 to 35 ASCII letters,
+     * digits and `-`, publishes no language, and a member's reads so too.
      *
      * Membership state is not end-to-end encrypted: the homeserver and every
      * room member can read it.
@@ -55778,6 +55948,149 @@ public object FfiConverterTypeSpiralActionRef: FfiConverterRustBuffer<SpiralActi
     override fun write(value: SpiralActionRef, buf: ByteBuffer) {
             FfiConverterString.write(value.`eventId`, buf)
             FfiConverterString.write(value.`sender`, buf)
+    }
+}
+
+
+
+/**
+ * What the rule decides from. An app never logs it.
+ */
+data class SpiralAgeCheck (
+    /**
+     * With the store's answer, the same reading that the age was asked for
+     * with. An answer under `Unknown` is judged as if the law applies.
+     */
+    var `law`: SpiralAgeLaw
+    , 
+    var `answer`: SpiralAgeAnswer
+    , 
+    var `situation`: SpiralAgeSituation
+    , 
+    /**
+     * What the phone keeps, as the last `SpiralAgeOutcome.keep` gave it.
+     */
+    var `record`: SpiralAgeRecord?
+    , 
+    /**
+     * Now, in milliseconds since 1 January 1970 UTC.
+     */
+    var `nowMs`: kotlin.ULong
+    , 
+    /**
+     * The age-check revision of this release: a constant the app raises with
+     * each release declared a significant change. A mark of another revision
+     * is due for a new check.
+     */
+    var `revision`: kotlin.UInt
+    , 
+    /**
+     * Whether the person tapped «Check again» on the closed screen.
+     */
+    var `isCheckAgain`: kotlin.Boolean
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAgeCheck: FfiConverterRustBuffer<SpiralAgeCheck> {
+    override fun read(buf: ByteBuffer): SpiralAgeCheck {
+        return SpiralAgeCheck(
+            FfiConverterTypeSpiralAgeLaw.read(buf),
+            FfiConverterTypeSpiralAgeAnswer.read(buf),
+            FfiConverterTypeSpiralAgeSituation.read(buf),
+            FfiConverterOptionalTypeSpiralAgeRecord.read(buf),
+            FfiConverterULong.read(buf),
+            FfiConverterUInt.read(buf),
+            FfiConverterBoolean.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralAgeCheck) = (
+            FfiConverterTypeSpiralAgeLaw.allocationSize(value.`law`) +
+            FfiConverterTypeSpiralAgeAnswer.allocationSize(value.`answer`) +
+            FfiConverterTypeSpiralAgeSituation.allocationSize(value.`situation`) +
+            FfiConverterOptionalTypeSpiralAgeRecord.allocationSize(value.`record`) +
+            FfiConverterULong.allocationSize(value.`nowMs`) +
+            FfiConverterUInt.allocationSize(value.`revision`) +
+            FfiConverterBoolean.allocationSize(value.`isCheckAgain`)
+    )
+
+    override fun write(value: SpiralAgeCheck, buf: ByteBuffer) {
+            FfiConverterTypeSpiralAgeLaw.write(value.`law`, buf)
+            FfiConverterTypeSpiralAgeAnswer.write(value.`answer`, buf)
+            FfiConverterTypeSpiralAgeSituation.write(value.`situation`, buf)
+            FfiConverterOptionalTypeSpiralAgeRecord.write(value.`record`, buf)
+            FfiConverterULong.write(value.`nowMs`, buf)
+            FfiConverterUInt.write(value.`revision`, buf)
+            FfiConverterBoolean.write(value.`isCheckAgain`, buf)
+    }
+}
+
+
+
+/**
+ * What the rule says.
+ */
+data class SpiralAgeOutcome (
+    /**
+     * What the app draws. While `request_age` is set it holds only until the
+     * answer: a launch goes on with it, creating an account and signing in
+     * wait for the answer instead.
+     */
+    var `decision`: SpiralAgeDecision
+    , 
+    /**
+     * What the phone keeps from now on, in place of what it kept; `None` for
+     * nothing.
+     */
+    var `keep`: SpiralAgeRecord?
+    , 
+    /**
+     * Whether to ask the store for the age now, then call again with its
+     * answer.
+     */
+    var `requestAge`: kotlin.Boolean
+    
+){
+    
+
+    
+
+    
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAgeOutcome: FfiConverterRustBuffer<SpiralAgeOutcome> {
+    override fun read(buf: ByteBuffer): SpiralAgeOutcome {
+        return SpiralAgeOutcome(
+            FfiConverterTypeSpiralAgeDecision.read(buf),
+            FfiConverterOptionalTypeSpiralAgeRecord.read(buf),
+            FfiConverterBoolean.read(buf),
+        )
+    }
+
+    override fun allocationSize(value: SpiralAgeOutcome) = (
+            FfiConverterTypeSpiralAgeDecision.allocationSize(value.`decision`) +
+            FfiConverterOptionalTypeSpiralAgeRecord.allocationSize(value.`keep`) +
+            FfiConverterBoolean.allocationSize(value.`requestAge`)
+    )
+
+    override fun write(value: SpiralAgeOutcome, buf: ByteBuffer) {
+            FfiConverterTypeSpiralAgeDecision.write(value.`decision`, buf)
+            FfiConverterOptionalTypeSpiralAgeRecord.write(value.`keep`, buf)
+            FfiConverterBoolean.write(value.`requestAge`, buf)
     }
 }
 
@@ -78666,6 +78979,406 @@ public object FfiConverterTypeSpaceListUpdate : FfiConverterRustBuffer<SpaceList
 
 
 /**
+ * What the store said of the person's age. `NotAsked`: it wasn't asked since
+ * the last call. `Shared` takes both bounds as the store gave them: a minor on
+ * iPhone has no lower one. A range that says nothing of the person or makes no
+ * sense counts as `Error`. An app never logs it.
+ */
+sealed class SpiralAgeAnswer {
+    
+    object NotAsked : SpiralAgeAnswer()
+    
+    
+    data class Shared(
+        val `lowerBound`: kotlin.Int?, 
+        val `upperBound`: kotlin.Int?) : SpiralAgeAnswer()
+        
+    {
+        
+
+        companion object
+    }
+    
+    object NotShared : SpiralAgeAnswer()
+    
+    
+    object VerificationNeeded : SpiralAgeAnswer()
+    
+    
+    object Error : SpiralAgeAnswer()
+    
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAgeAnswer : FfiConverterRustBuffer<SpiralAgeAnswer>{
+    override fun read(buf: ByteBuffer): SpiralAgeAnswer {
+        return when(buf.getInt()) {
+            1 -> SpiralAgeAnswer.NotAsked
+            2 -> SpiralAgeAnswer.Shared(
+                FfiConverterOptionalInt.read(buf),
+                FfiConverterOptionalInt.read(buf),
+                )
+            3 -> SpiralAgeAnswer.NotShared
+            4 -> SpiralAgeAnswer.VerificationNeeded
+            5 -> SpiralAgeAnswer.Error
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralAgeAnswer): ULong = when(value) {
+        is SpiralAgeAnswer.NotAsked -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralAgeAnswer.Shared -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterOptionalInt.allocationSize(value.`lowerBound`)
+                + FfiConverterOptionalInt.allocationSize(value.`upperBound`)
+            )
+        }
+        is SpiralAgeAnswer.NotShared -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralAgeAnswer.VerificationNeeded -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+        is SpiralAgeAnswer.Error -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralAgeAnswer, buf: ByteBuffer) {
+        when(value) {
+            is SpiralAgeAnswer.NotAsked -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralAgeAnswer.Shared -> {
+                buf.putInt(2)
+                FfiConverterOptionalInt.write(value.`lowerBound`, buf)
+                FfiConverterOptionalInt.write(value.`upperBound`, buf)
+                Unit
+            }
+            is SpiralAgeAnswer.NotShared -> {
+                buf.putInt(3)
+                Unit
+            }
+            is SpiralAgeAnswer.VerificationNeeded -> {
+                buf.putInt(4)
+                Unit
+            }
+            is SpiralAgeAnswer.Error -> {
+                buf.putInt(5)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * Why the app is closed.
+ */
+
+enum class SpiralAgeClosedReason {
+    
+    REFUSED,
+    NOT_SHARED,
+    VERIFICATION_NEEDED;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAgeClosedReason: FfiConverterRustBuffer<SpiralAgeClosedReason> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralAgeClosedReason.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralAgeClosedReason) = 4UL
+
+    override fun write(value: SpiralAgeClosedReason, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
+ * What the app draws.
+ */
+
+enum class SpiralAgeDecision {
+    
+    /**
+     * The app is open.
+     */
+    ALLOW,
+    /**
+     * The app is open though the age isn't known, or is due for a new check.
+     */
+    ALLOW_FOR_NOW,
+    /**
+     * Closed until the range is shared.
+     */
+    ASK_TO_SHARE,
+    /**
+     * Closed until the store verifies the age.
+     */
+    ASK_TO_VERIFY,
+    /**
+     * No account is created before the store answers: «Try again».
+     */
+    ASK_TO_TRY_AGAIN,
+    /**
+     * Closed: the person isn't an adult.
+     */
+    REFUSE;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAgeDecision: FfiConverterRustBuffer<SpiralAgeDecision> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralAgeDecision.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralAgeDecision) = 4UL
+
+    override fun write(value: SpiralAgeDecision, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
+ * Whether a law on app stores and age applies to the person, as the store
+ * says. `Unknown`: an error, no network, no such question on this system, an
+ * app that came from elsewhere.
+ */
+
+enum class SpiralAgeLaw {
+    
+    APPLIES,
+    DOES_NOT_APPLY,
+    UNKNOWN;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAgeLaw: FfiConverterRustBuffer<SpiralAgeLaw> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralAgeLaw.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralAgeLaw) = 4UL
+
+    override fun write(value: SpiralAgeLaw, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
+ * What the phone keeps, one for all its accounts, and nothing else.
+ */
+sealed class SpiralAgeRecord {
+    
+    /**
+     * The store said on this day, in whole UTC days since 1 January 1970,
+     * that the person is an adult, under this `SpiralAgeCheck.revision`.
+     */
+    data class Adult(
+        val `checkedOn`: kotlin.UInt, 
+        val `revision`: kotlin.UInt) : SpiralAgeRecord()
+        
+    {
+        
+
+        companion object
+    }
+    
+    /**
+     * The app is closed.
+     */
+    data class Closed(
+        val `reason`: org.matrix.rustcomponents.sdk.SpiralAgeClosedReason) : SpiralAgeRecord()
+        
+    {
+        
+
+        companion object
+    }
+    
+
+    
+
+    
+    
+
+
+    companion object
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAgeRecord : FfiConverterRustBuffer<SpiralAgeRecord>{
+    override fun read(buf: ByteBuffer): SpiralAgeRecord {
+        return when(buf.getInt()) {
+            1 -> SpiralAgeRecord.Adult(
+                FfiConverterUInt.read(buf),
+                FfiConverterUInt.read(buf),
+                )
+            2 -> SpiralAgeRecord.Closed(
+                FfiConverterTypeSpiralAgeClosedReason.read(buf),
+                )
+            else -> throw RuntimeException("invalid enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralAgeRecord): ULong = when(value) {
+        is SpiralAgeRecord.Adult -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterUInt.allocationSize(value.`checkedOn`)
+                + FfiConverterUInt.allocationSize(value.`revision`)
+            )
+        }
+        is SpiralAgeRecord.Closed -> {
+            // Add the size for the Int that specifies the variant plus the size needed for all fields
+            (
+                4UL
+                + FfiConverterTypeSpiralAgeClosedReason.allocationSize(value.`reason`)
+            )
+        }
+    }
+
+    override fun write(value: SpiralAgeRecord, buf: ByteBuffer) {
+        when(value) {
+            is SpiralAgeRecord.Adult -> {
+                buf.putInt(1)
+                FfiConverterUInt.write(value.`checkedOn`, buf)
+                FfiConverterUInt.write(value.`revision`, buf)
+                Unit
+            }
+            is SpiralAgeRecord.Closed -> {
+                buf.putInt(2)
+                FfiConverterTypeSpiralAgeClosedReason.write(value.`reason`, buf)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * What the person is doing. `SignIn` is before a sign-in; there is no second
+ * check after it, not even when it made a new account, and an error leaves the
+ * check due at the next launch. `SignedIn` opens the app, or returns to it,
+ * with an account on the phone.
+ */
+
+enum class SpiralAgeSituation {
+    
+    CREATE_ACCOUNT,
+    SIGN_IN,
+    SIGNED_IN;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralAgeSituation: FfiConverterRustBuffer<SpiralAgeSituation> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralAgeSituation.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralAgeSituation) = 4UL
+
+    override fun write(value: SpiralAgeSituation, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
+    }
+}
+
+
+
+
+
+/**
  * What the Agents tab asks the app to do. Its tickets are its own; a read's
  * and a wait's are kept apart too.
  */
@@ -82865,6 +83578,87 @@ public object FfiConverterTypeSpiralPostCapability: FfiConverterRustBuffer<Spira
 
 
 /**
+ * Why no content of a post was built.
+ */
+sealed class SpiralPostContentRefusal: kotlin.Exception() {
+    
+    /**
+     * The post's content is past `spiral_post_content_max_bytes()`: it would
+     * not fit a homeserver's event once encrypted.
+     */
+    class TooLarge(
+        ) : SpiralPostContentRefusal() {
+        override val message
+            get() = ""
+    }
+    
+    /**
+     * The post and its file are not content every reader reads as a post.
+     */
+    class NotAPost(
+        ) : SpiralPostContentRefusal() {
+        override val message
+            get() = ""
+    }
+    
+
+    
+
+
+    companion object ErrorHandler : UniffiRustCallStatusErrorHandler<SpiralPostContentRefusal> {
+        override fun lift(error_buf: RustBuffer.ByValue): SpiralPostContentRefusal = FfiConverterTypeSpiralPostContentRefusal.lift(error_buf)
+    }
+
+    
+}
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPostContentRefusal : FfiConverterRustBuffer<SpiralPostContentRefusal> {
+    override fun read(buf: ByteBuffer): SpiralPostContentRefusal {
+        
+
+        return when(buf.getInt()) {
+            1 -> SpiralPostContentRefusal.TooLarge()
+            2 -> SpiralPostContentRefusal.NotAPost()
+            else -> throw RuntimeException("invalid error enum value, something is very wrong!!")
+        }
+    }
+
+    override fun allocationSize(value: SpiralPostContentRefusal): ULong {
+        return when(value) {
+            is SpiralPostContentRefusal.TooLarge -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+            is SpiralPostContentRefusal.NotAPost -> (
+                // Add the size for the Int that specifies the variant plus the size needed for all fields
+                4UL
+            )
+        }
+    }
+
+    override fun write(value: SpiralPostContentRefusal, buf: ByteBuffer) {
+        when(value) {
+            is SpiralPostContentRefusal.TooLarge -> {
+                buf.putInt(1)
+                Unit
+            }
+            is SpiralPostContentRefusal.NotAPost -> {
+                buf.putInt(2)
+                Unit
+            }
+        }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+
+}
+
+
+
+
+
+/**
  * Why no edit of a post was built.
  */
 sealed class SpiralPostEditRefusal: kotlin.Exception() {
@@ -82935,7 +83729,8 @@ sealed class SpiralPostEditRefusal: kotlin.Exception() {
     }
     
     /**
-     * The event is no message: a state event, or another type.
+     * The event is no message (a state event, or another type), or a post
+     * sent in the clear in a room that is encrypted now.
      */
     class NotEditable(
         ) : SpiralPostEditRefusal() {
@@ -83213,6 +84008,56 @@ public object FfiConverterTypeSpiralPostMountVerdict : FfiConverterRustBuffer<Sp
                 Unit
             }
         }.let { /* this makes the `when` an expression, which ensures it is exhaustive */ }
+    }
+}
+
+
+
+
+
+/**
+ * Whether a post runs, by how it came and by its room's encryption.
+ */
+
+enum class SpiralPostOpening {
+    
+    /**
+     * It runs.
+     */
+    OPENS,
+    /**
+     * It came in the clear, and this device doesn't know yet whether the room
+     * is encrypted: the card waits as it does while loading, and the post
+     * neither runs nor is refused.
+     */
+    ROOM_NOT_KNOWN,
+    /**
+     * It came in the clear in an encrypted room, where a server can write one
+     * with anybody's name on it: it doesn't run.
+     */
+    SENT_IN_CLEAR;
+
+    
+
+
+    companion object
+}
+
+
+/**
+ * @suppress
+ */
+public object FfiConverterTypeSpiralPostOpening: FfiConverterRustBuffer<SpiralPostOpening> {
+    override fun read(buf: ByteBuffer) = try {
+        SpiralPostOpening.values()[buf.getInt() - 1]
+    } catch (e: IndexOutOfBoundsException) {
+        throw RuntimeException("invalid enum value, something is very wrong!!", e)
+    }
+
+    override fun allocationSize(value: SpiralPostOpening) = 4UL
+
+    override fun write(value: SpiralPostOpening, buf: ByteBuffer) {
+        buf.putInt(value.ordinal + 1)
     }
 }
 
@@ -96580,6 +97425,38 @@ public object FfiConverterOptionalTypeRtcCallIntent: FfiConverterRustBuffer<RtcC
 /**
  * @suppress
  */
+public object FfiConverterOptionalTypeSpiralAgeRecord: FfiConverterRustBuffer<SpiralAgeRecord?> {
+    override fun read(buf: ByteBuffer): SpiralAgeRecord? {
+        if (buf.get().toInt() == 0) {
+            return null
+        }
+        return FfiConverterTypeSpiralAgeRecord.read(buf)
+    }
+
+    override fun allocationSize(value: SpiralAgeRecord?): ULong {
+        if (value == null) {
+            return 1UL
+        } else {
+            return 1UL + FfiConverterTypeSpiralAgeRecord.allocationSize(value)
+        }
+    }
+
+    override fun write(value: SpiralAgeRecord?, buf: ByteBuffer) {
+        if (value == null) {
+            buf.put(0)
+        } else {
+            buf.put(1)
+            FfiConverterTypeSpiralAgeRecord.write(value, buf)
+        }
+    }
+}
+
+
+
+
+/**
+ * @suppress
+ */
 public object FfiConverterOptionalTypeSpiralAudienceScope: FfiConverterRustBuffer<SpiralAudienceScope?> {
     override fun read(buf: ByteBuffer): SpiralAudienceScope? {
         if (buf.get().toInt() == 0) {
@@ -100829,6 +101706,24 @@ public typealias FfiConverterTypeTimestamp = FfiConverterULong
     
 
         /**
+         * Whether a post, or a draft of one, runs: `came_in_clear` is its timeline
+         * item's (`LazyTimelineItemProvider::came_in_clear`), `encryption` the room's
+         * now (`RoomInfo.encryption_state`). Ask it again when either changes. Posts
+         * and their moves go by the same rule.
+         */ fun `spiralPostOpening`(`cameInClear`: kotlin.Boolean, `encryption`: EncryptionState): SpiralPostOpening {
+            return FfiConverterTypeSpiralPostOpening.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_opening(
+    
+        
+        FfiConverterBoolean.lower(`cameInClear`),
+        FfiConverterTypeEncryptionState.lower(`encryption`),_status)
+}
+    )
+    }
+    
+
+        /**
          * Whether a file fetched from the catalogue, a module or a still, is the
          * one its index describes: its SHA-256 is `expected` (hex, case aside). A
          * file that isn't is treated as missing: a grey still, Send off.
@@ -100903,6 +101798,21 @@ public typealias FfiConverterTypeTimestamp = FfiConverterULong
         FfiConverterString.lower(`storedTitlesJson`),
         FfiConverterString.lower(`appId`),
         FfiConverterSequenceString.lower(`languages`),_status)
+}
+    )
+    }
+    
+
+        /**
+         * The rule: whether the app may open, what the phone keeps, and whether to
+         * ask the store for the age.
+         */ fun `spiralAgeCheck`(`check`: SpiralAgeCheck): SpiralAgeOutcome {
+            return FfiConverterTypeSpiralAgeOutcome.lift(
+    uniffiRustCall() { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_age_check(
+    
+        
+        FfiConverterTypeSpiralAgeCheck.lower(`check`),_status)
 }
     )
     }
@@ -101758,6 +102668,26 @@ public typealias FfiConverterTypeTimestamp = FfiConverterULong
     
 
         /**
+         * Whether `spiral_post_content_json` would refuse `post`, before its
+         * artifact is uploaded: with the same refusal, or none.
+         *
+         * The upload's `file` isn't known yet, so the shortest one a reader fetches
+         * from stands in for it. It therefore never refuses a post that would fit;
+         * one within the last few hundred bytes of the bound passes here and is
+         * refused after the upload.
+         */
+    @Throws(SpiralPostContentRefusal::class) fun `spiralPostContentCheck`(`post`: InteractivePostContent)
+        = 
+    uniffiRustCallWithError(SpiralPostContentRefusal) { _status ->
+    UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_content_check(
+    
+        
+        FfiConverterTypeInteractivePostContent.lower(`post`),_status)
+}
+    
+    
+
+        /**
          * A post's `m.room.message` content as JSON text, carrying `file_json`, the
          * upload's `EncryptedFile`, as its `file` object: the fields the SDK writes
          * for an `InteractivePost`, plus `msgtype` `com.spiral.app` and the post's
@@ -101765,17 +102695,19 @@ public typealias FfiConverterTypeTimestamp = FfiConverterULong
          * Compact, keys sorted, `/` written `\/`: the same JSON as the iOS
          * client's, whose keys come in no fixed order.
          *
-         * `None` when `file_json` is not one JSON object; when the content is not
-         * one the SDK reads back as a post (a blank `app_id` or `sha256`, or a
-         * `file` without a `url` that is not blank, whatever the post's `url`):
-         * what a phone sends is what every reader's SDK reads; and when the text is
-         * past `spiral_post_content_max_bytes()` (46,031 bytes), the most content
+         * Refused as `NotAPost` when `file_json` is not one JSON object, and when the
+         * content is not one the SDK reads back as a post (a blank `app_id` or
+         * `sha256`, or a `file` without a `url` that is not blank, whatever the
+         * post's `url`): what a phone sends is what every reader's SDK reads.
+         * Refused as `TooLarge` when the text is past
+         * `spiral_post_content_max_bytes()` (46,031 bytes), the most content
          * that still fits a homeserver's 65,536-byte event once Megolm-encrypted,
          * its envelope and signatures included, in a room with or without
          * encryption alike.
-         */ fun `spiralPostContentJson`(`post`: InteractivePostContent, `fileJson`: kotlin.String): kotlin.String? {
-            return FfiConverterOptionalString.lift(
-    uniffiRustCall() { _status ->
+         */
+    @Throws(SpiralPostContentRefusal::class) fun `spiralPostContentJson`(`post`: InteractivePostContent, `fileJson`: kotlin.String): kotlin.String {
+            return FfiConverterString.lift(
+    uniffiRustCallWithError(SpiralPostContentRefusal) { _status ->
     UniffiLib.uniffi_matrix_sdk_ffi_fn_func_spiral_post_content_json(
     
         
