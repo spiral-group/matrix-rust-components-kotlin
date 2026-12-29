@@ -15,8 +15,13 @@
 
 """Writes PROVENANCE.json for a Kotlin SDK release, or checks its assets.
 
-    release_assets.py provenance <assets dir> <version> <commit> [sourceBranch=…] [sourceUpstreamURL=…] [name=value ...]
-    release_assets.py check <assets dir> <version> <commit> [sourceBranch=…] [sourceUpstreamURL=…]
+    release_assets.py provenance [--dev] <assets dir> <version> <commit> [sourceBranch=…] [sourceUpstreamURL=…] [name=value ...]
+    release_assets.py check [--dev] <assets dir> <version> <commit> [sourceBranch=…] [sourceUpstreamURL=…]
+
+A release is <upstream>-spiral.<n> and has the libraries of armeabi-v7a, arm64-v8a and x86_64, no more and no fewer. A
+development cut is <upstream>-spiral.<n>-dev and has arm64-v8a only; it is never published, so both commands refuse its
+version unless --dev says that a development cut is meant, and with --dev they refuse a release's. PROVENANCE.json names
+the architectures the AAR has ("architectures"). The cuts made before it did have 32-bit x86 too and are checked for that.
 
 sourceBranch and sourceUpstreamURL name where the commit lives (default: spiral/main of the public fork);
 componentsCommit, the commit of this repository the assets were built from, is written and checked when given. Every
@@ -44,12 +49,27 @@ SOURCE_BRANCH = "spiral/main"
 SOURCE_KEYS = ("sourceBranch", "sourceUpstreamURL", "componentsCommit")
 
 
+RELEASE_VERSION = re.compile(r"[0-9]+\.[0-9]+\.[0-9]+-spiral\.[0-9]+")
+DEV_VERSION = re.compile(RELEASE_VERSION.pattern + "-dev")
+
+
+def version_problem(version, dev):
+    """Why the version isn't one of the kind asked for, or None."""
+    if (DEV_VERSION if dev else RELEASE_VERSION).fullmatch(version):
+        return None
+    if DEV_VERSION.fullmatch(version):
+        return f"{version} is a development cut: it lacks architectures and is never published (--dev checks it as one)"
+    return f"{version} is not <upstream>-spiral.<n>{'-dev' if dev else ''}"
+
+
 def source(extra):
     """The source fields given among name=value arguments, with the public fork's as defaults, and the rest."""
     given = dict(item.split("=", 1) for item in extra)
     found = {"sourceBranch": SOURCE_BRANCH, "sourceUpstreamURL": SOURCE_URL}
     found.update({key: given.pop(key) for key in SOURCE_KEYS if key in given})  # componentsCommit has no default
     return found, given
+
+
 # ABI -> (ELF class, e_machine)
 ABIS = {
     "arm64-v8a": (2, 183),
@@ -57,6 +77,9 @@ ABIS = {
     "x86": (1, 3),
     "x86_64": (2, 62),
 }
+RELEASE_ABIS = {"arm64-v8a", "armeabi-v7a", "x86_64"}
+DEV_ABIS = {"arm64-v8a"}
+OLD_ABIS = RELEASE_ABIS | {"x86"}  # the cuts whose PROVENANCE.json doesn't name the architectures
 PAGE_SIZE_64 = 0x4000
 CHECKSUMS = ("md5", "sha1", "sha256", "sha512")
 # What a build that isn't remapped leaves behind, on macOS and on Linux.
@@ -120,14 +143,23 @@ def elf_problems(name, data, abi):
     return problems
 
 
-def aar_problems(path, commit):
+def aar_libraries(aar):
+    return {name for name in aar.namelist() if name.startswith("jni/") and not name.endswith("/")}
+
+
+def aar_architectures(path):
+    with zipfile.ZipFile(path) as aar:
+        return sorted({name.split("/")[1] for name in aar_libraries(aar)})
+
+
+def aar_problems(path, commit, abis):
     problems = []
     with zipfile.ZipFile(path) as aar:
-        libraries = {name for name in aar.namelist() if name.startswith("jni/") and not name.endswith("/")}
-        expected = {f"jni/{abi}/{LIBRARY}" for abi in ABIS}
+        libraries = aar_libraries(aar)
+        expected = {f"jni/{abi}/{LIBRARY}" for abi in abis}
         problems += [f"{path.name}: {name} is missing" for name in sorted(expected - libraries)]
         problems += [f"{path.name}: {name} is not expected" for name in sorted(libraries - expected)]
-        for abi in ABIS:
+        for abi in sorted(abis):
             name = f"jni/{abi}/{LIBRARY}"
             if name in libraries:
                 data = aar.read(name)
@@ -171,9 +203,10 @@ def module_problems(path, version, assets):
     return problems
 
 
-def provenance_problems(path, version, commit, assets, sources):
-    provenance = json.loads(path.read_text())
+def provenance_problems(path, provenance, version, commit, assets, sources, abis):
     problems = []
+    if "architectures" in provenance and provenance["architectures"] != sorted(abis):
+        problems.append(f"{path.name}: architectures is {provenance['architectures']!r}, not {sorted(abis)!r}")
     for key, expected in (
         ("packageVersion", version),
         ("sourceCommit", commit),
@@ -191,7 +224,7 @@ def provenance_problems(path, version, commit, assets, sources):
     return problems
 
 
-def check(assets, version, commit, extra):
+def check(assets, version, commit, extra, dev):
     sources, unknown = source(extra)
     if unknown:
         print(f"check takes only {', '.join(SOURCE_KEYS)}, not {', '.join(unknown)}", file=sys.stderr)
@@ -211,17 +244,21 @@ def check(assets, version, commit, extra):
                 problems.append(f"{companion.name} differs")
         problems += archive_path_problems(name, path.read_bytes())
     aar, module, *_ = (assets / name for name in names)
+    record = assets / "PROVENANCE.json"
+    provenance = json.loads(record.read_text()) if record.is_file() else None
+    abis = DEV_ABIS if dev else RELEASE_ABIS
+    if not dev and provenance is not None and "architectures" not in provenance:
+        abis = OLD_ABIS
     if aar.is_file():
-        problems += aar_problems(aar, commit)
+        problems += aar_problems(aar, commit, abis)
     if module.is_file():
         problems += module_problems(module, version, assets)
-    provenance = assets / "PROVENANCE.json"
-    if provenance.is_file():
-        problems += archive_path_problems(provenance.name, provenance.read_bytes())
-        problems += provenance_problems(provenance, version, commit, assets, sources)
+    if provenance is not None:
+        problems += archive_path_problems(record.name, record.read_bytes())
+        problems += provenance_problems(record, provenance, version, commit, assets, sources, abis)
     for problem in problems:
         print(f"PROBLEM {problem}")
-    print(f"{len(problems)} problems in {assets}")
+    print(f"{len(problems)} problems in {assets}" + (", a development cut: not for publication" if dev else ""))
     return 1 if problems else 0
 
 
@@ -229,6 +266,7 @@ def write_provenance(assets, version, commit, extra):
     artifacts = {name: digest(assets / name) for name in asset_names(version)}
     sources, build = source(extra)
     provenance = {
+        "architectures": aar_architectures(assets / f"{MODULE}-{version}.aar"),
         "artifactName": f"{MODULE}-{version}.aar",
         "artifactSHA256": artifacts[f"{MODULE}-{version}.aar"],
         "artifacts": artifacts,
@@ -243,6 +281,9 @@ def write_provenance(assets, version, commit, extra):
 
 
 def main(arguments):
+    dev = "--dev" in arguments[1:2]
+    if dev:
+        del arguments[1]
     if len(arguments) < 4 or arguments[0] not in ("provenance", "check"):
         print(__doc__, file=sys.stderr)
         return 2
@@ -250,8 +291,12 @@ def main(arguments):
     if not re.fullmatch(r"[0-9a-f]{40}", commit):
         print(f"{commit} is not a full commit SHA", file=sys.stderr)
         return 2
+    problem = version_problem(version, dev)
+    if problem:
+        print(f"error: {problem}", file=sys.stderr)
+        return 2
     if command == "check":
-        return check(Path(assets), version, commit, extra)
+        return check(Path(assets), version, commit, extra, dev)
     return write_provenance(Path(assets), version, commit, extra)
 
 

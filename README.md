@@ -9,7 +9,24 @@ as GitHub release assets in the layout an Ivy repository reads: tag `sdk-<versio
 `PROVENANCE.json` names the SDK commit, the toolchain and the sha256 of every file of the release.
 A release is built with `Tools/Release/build-release.sh` and checked with `Tools/Release/release_assets.py check`,
 which also runs on the downloaded assets. The build adds the version to `build/dist` beside the ones already there and
-refuses one that is there already unless `--replace` (`Tools/Release/test_dist.sh` proves it). Source requests and security reports: support@spiral.md.
+refuses one that is there already unless `--replace`. A release has the libraries of armeabi-v7a, arm64-v8a and x86_64,
+which `PROVENANCE.json` names (the older ones, which name none, have 32-bit x86 too). `Tools/Release/test_dist.sh` and
+`Tools/Release/test_release_assets.py` prove it. Source requests and security reports: support@spiral.md.
+
+## A release or a development cut
+
+Both are built from an SDK checkout without changes, with `RUSTUP_TOOLCHAIN` and `ANDROID_NDK_HOME` set, into `build/dist`:
+
+| | Release cut | Development cut |
+|---|---|---|
+| Command | `Tools/Release/build-release.sh <upstream>-spiral.<n> <SDK checkout>` | `Tools/Release/build-release.sh --dev <upstream>-spiral.<n>-dev <SDK checkout>` |
+| Libraries | armeabi-v7a, arm64-v8a, x86_64 | arm64-v8a |
+| When | anything a person installs: a release build of the app, for a store or a tester | trying an SDK change in the app's development builds, on an arm64 emulator or phone |
+| In this working copy | the version stamp, the generated Kotlin and `PROVENANCE.json` change: commit them | nothing changes |
+
+Everything else is the same: profile, features, toolchain, checks. A development cut is never published:
+`release_assets.py check` refuses its version (only `check --dev` takes it), and its assets never reach `build/release-assets`.
+A release is always built anew, under a number of its own and from the SDK commit it names, never made from a development cut.
 
 The upstream text follows.
 

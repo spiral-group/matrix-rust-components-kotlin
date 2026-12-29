@@ -15,7 +15,8 @@
 
 # Proves that a release build leaves the versions already in build/dist alone (dist.sh, and build-release.sh end to end),
 # without a Rust or Gradle build: scratch working copies whose scripts/release.sh does what upstream's does to build/dist —
-# empties it, then publishes — and writes stand-in assets; cargo, rustc, the NDK and the asset checks are stand-ins too.
+# empties it, then publishes — and writes stand-in assets; cargo, rustc and the NDK are stand-ins too. The asset checks are
+# the real ones, on the small libraries and assets that test_release_assets.py makes. Also proves what a --dev cut is.
 #
 #   Tools/Release/test_dist.sh        prints PASS or the first FAIL, exits 1 on a failure
 
@@ -87,7 +88,7 @@ dist_install "$root" 1.0.0-spiral.2 yes > /dev/null
 (cd "$root" && scripts/release.sh 1.0.0-spiral.3 > /dev/null)
 [ ! -e "$root/build/dist/sdk-1.0.0-spiral.1" ] || fail "the stand-in for upstream's script doesn't empty build/dist"
 
-# 5. build-release.sh itself, in a sandbox with stand-ins for cargo, rustc, the NDK, the asset tool and upstream's script:
+# 5. build-release.sh itself, in a sandbox with stand-ins for cargo, rustc, the NDK and upstream's script:
 #    it runs upstream's script in the stage and never in place, parses --replace and --allow-dirty, refuses a
 #    working copy with changes, records the working copy's commit, and leaves the existing version alone.
 box=$scratch/box
@@ -103,10 +104,20 @@ cat > "$box/bin/cargo" << 'EOF2'
 #!/bin/bash
 case "$1" in
     ndk) echo "cargo-ndk 0.0.0" ;;
-    xtask) # ... --src-dir <module>: the libraries and the bindings
+    xtask) # ... --only-target <target> --src-dir <module>: the libraries and the bindings; every target without the option
         module=${@: -1}
-        for abi in arm64-v8a armeabi-v7a x86 x86_64; do mkdir -p "$module/jniLibs/$abi"; echo so > "$module/jniLibs/$abi/libmatrix_sdk_ffi.so"; done
-        mkdir -p "$module/kotlin"; echo bindings > "$module/kotlin/Sdk.kt" ;;
+        echo "$*" | sed 's/ --src-dir .*//' >> "$CARGO_CALLS"
+        case "$*" in
+            *"--only-target aarch64-linux-android "*) abis=arm64-v8a ;;
+            *"--only-target armv7-linux-androideabi "*) abis=armeabi-v7a ;;
+            *"--only-target x86_64-linux-android "*) abis=x86_64 ;;
+            *) abis="arm64-v8a armeabi-v7a x86 x86_64" ;;
+        esac
+        for abi in $abis; do
+            mkdir -p "$module/jniLibs/$abi"
+            python3 -I "$MAKE" library "$abi" "$(git rev-parse HEAD)" "$module/jniLibs/$abi/libmatrix_sdk_ffi.so"
+        done
+        mkdir -p "$module/kotlin"; echo "bindings made in ${module##*/components/}" > "$module/kotlin/Sdk.kt" ;;
 esac
 EOF2
 printf '#!/bin/bash\necho "rustc 0.0.0"\n' > "$box/bin/rustc"
@@ -117,14 +128,7 @@ git -C "$box/sdk" init -q -b fix/x && git -C "$box/sdk" add -A && git -C "$box/s
 repo=$box/components
 mkdir -p "$repo/Tools/Release" "$repo/scripts" "$repo/buildSrc/src/main/kotlin" "$repo/buildSrc/build" "$repo/gradle/wrapper" \
     "$repo/sdk/sdk-android/src/main" "$repo/sdk/sdk-android/build" "$repo/build/dist/sdk-1.0.0-spiral.1"
-cp "$tools/build-release.sh" "$tools/dist.sh" "$repo/Tools/Release/"
-# The asset tool: provenance writes what it was given, check passes; the real one reads ELF files these stand-ins aren't.
-cat > "$repo/Tools/Release/release_assets.py" << 'EOF2'
-import json, sys
-command, assets, version, commit, *extra = sys.argv[1:]
-if command == "provenance":
-    json.dump({"sourceCommit": commit, **dict(e.split("=", 1) for e in extra)}, open(f"{assets}/PROVENANCE.json", "w"))
-EOF2
+cp "$tools/build-release.sh" "$tools/dist.sh" "$tools/release_assets.py" "$repo/Tools/Release/"
 echo 'const val patchVersion = "0"' > "$repo/buildSrc/src/main/kotlin/BuildVersionsSDK.kt"
 echo 'distributionUrl=https\://services.gradle.org/distributions/gradle-0.0-bin.zip' > "$repo/gradle/wrapper/gradle-wrapper.properties"
 echo 'val androidGradlePlugin = "0.0"' > "$repo/buildSrc/src/main/kotlin/Dependencies.kt"
@@ -139,17 +143,17 @@ cd "$(dirname "$0")/.."
 echo "$PWD" >> "$RAN_IN"
 [ -d "$WATCHED" ] || echo "spiral.1 was missing while the build ran" >> "$PROBLEMS"
 [ ! -e buildSrc/build ] && [ ! -e sdk/sdk-android/build ] || echo "the stage holds Gradle build folders" >> "$PROBLEMS"
-[ -f sdk/sdk-android/src/main/jniLibs/x86/libmatrix_sdk_ffi.so ] || echo "the stage lacks the native libraries" >> "$PROBLEMS"
+[ -f sdk/sdk-android/src/main/jniLibs/arm64-v8a/libmatrix_sdk_ffi.so ] || echo "the stage lacks the native libraries" >> "$PROBLEMS"
 echo "const val patchVersion = \"$version\"" > buildSrc/src/main/kotlin/BuildVersionsSDK.kt
 rm -rf build/dist build/release-assets
-mkdir -p build/release-assets
-echo "aar of $version" > "build/release-assets/sdk-android-$version.aar"
+python3 -I "$MAKE" assets "$version" sdk/sdk-android/src/main/jniLibs sdk/sdk-android/src/main/kotlin build/release-assets
 EOF2
 chmod +x "$repo/scripts/release.sh"
 echo "spiral.1" > "$repo/build/dist/sdk-1.0.0-spiral.1/sdk-android-1.0.0-spiral.1.aar"
 git -C "$repo" init -q && git -C "$repo" add -A && git -C "$repo" -c user.name=t -c user.email=t@t commit -qm components
 before=$(tree_sum "$repo/build/dist/sdk-1.0.0-spiral.1")
 export WATCHED=$repo/build/dist/sdk-1.0.0-spiral.1 PROBLEMS=$scratch/problems5 RAN_IN=$scratch/ran-in
+export MAKE=$tools/test_release_assets.py CARGO_CALLS=$scratch/cargo-calls
 build() { PATH="$box/bin:$PATH" RUSTUP_TOOLCHAIN=stand-in ANDROID_NDK_HOME=$box/ndk bash "$repo/Tools/Release/build-release.sh" "$@" "$box/sdk"; }
 commit_all() { git -C "$repo" add -A && git -C "$repo" -c user.name=t -c user.email=t@t commit -qm "$1"; }
 
@@ -199,6 +203,75 @@ SPIRAL_SDK_SOURCE_BRANCH=other build 1.0.0-spiral.4 > "$scratch/build5.log" 2>&1
 grep -q '"sourceBranch": "other"' "$repo/build/dist/sdk-1.0.0-spiral.4/PROVENANCE.json" \
     || fail "PROVENANCE.json doesn't name SPIRAL_SDK_SOURCE_BRANCH"
 
+# 6. A development cut: arm64-v8a alone, under a version that says so, beside the others and outside what is published.
+commit_all "spiral.4"
+git -C "$box/sdk" switch -q other
+at() { python3 -I -c 'import json, sys; print(json.dumps(json.load(open(sys.argv[1]))[sys.argv[2]]))' "$@"; }
+libraries() { unzip -l "$repo/build/dist/sdk-$1/sdk-android-$1.aar" | sed -n 's|.* jni/\(.*\)/.*|\1|p' | sort | tr '\n' ' '; }
+refused() { # <what the refusal says> <build arguments...>
+    local says=$1; shift
+    : > "$CARGO_CALLS"
+    if build "$@" > "$scratch/build6.log" 2>&1; then fail "build $* was not refused"; fi
+    grep -q -e "$says" "$scratch/build6.log" || fail "the refusal of $* doesn't say why: $(tail -1 "$scratch/build6.log")"
+    [ ! -s "$CARGO_CALLS" ] || fail "$* was refused only after a build"
+}
+refused "pass --dev" 1.0.0-spiral.5-dev
+refused "as a --dev cut is named" --dev 1.0.0-spiral.5
+refused "as a --dev cut is named" --dev 1.0.0-spiral.5-dev-dev
+refused "is not <upstream>-spiral.<n>" 1.0.0-spiral.5-DEV
+
+published=$(tree_sum "$repo/build/release-assets") symbols=$(tree_sum "$repo/build/debuginfo") others=$(tree_sum "$repo/build/dist")
+: > "$CARGO_CALLS"; : > "$RAN_IN"
+build --dev 1.0.0-spiral.5-dev > "$scratch/build6.log" 2>&1 || fail "--dev was not taken: $(tail -3 "$scratch/build6.log")"
+[ "$(cat "$RAN_IN")" = "$repo/build/release-stage" ] || fail "with --dev, upstream's script ran outside the stage"
+xtask="xtask kotlin build-android-library --package full-sdk --profile small-release-stripped --only-target"
+[ "$(cat "$CARGO_CALLS")" = "$xtask aarch64-linux-android" ] || fail "--dev built $(cat "$CARGO_CALLS")"
+dev=$repo/build/dist/sdk-1.0.0-spiral.5-dev
+[ "$(libraries 1.0.0-spiral.5-dev)" = "arm64-v8a " ] || fail "the --dev AAR has $(libraries 1.0.0-spiral.5-dev)"
+[ "$(at "$dev/PROVENANCE.json" architectures)" = '["arm64-v8a"]' ] || fail "PROVENANCE.json doesn't name arm64-v8a alone"
+case "$(unzip -p "$dev/"*-sources.jar)" in
+    *"bindings made in build/dev/src"*) ;;
+    *) fail "the --dev cut's sources aren't the bindings of its own run" ;;
+esac
+[ "$(at "$dev/PROVENANCE.json" componentsCommit)" = "\"$(git -C "$repo" rev-parse HEAD)\"" ] || fail "--dev: wrong componentsCommit"
+[ "$(at "$dev/PROVENANCE.json" build)" = "$(at "$repo/build/dist/sdk-1.0.0-spiral.4/PROVENANCE.json" build)" ] \
+    || fail "a --dev cut's profile, features or tools are not a release's"
+[ -z "$(git -C "$repo" status --porcelain)" ] || fail "--dev changed the working copy: $(git -C "$repo" status --short)"
+[ "$(tree_sum "$repo/build/release-assets")" = "$published" ] || fail "--dev changed build/release-assets"
+[ "$(tree_sum "$repo/build/debuginfo")" = "$symbols" ] || fail "--dev changed the release's debug info"
+devsum=$(tree_sum "$dev")
+mv "$dev" "$scratch/dev" && [ "$(tree_sum "$repo/build/dist")" = "$others" ] || fail "--dev changed another version"
+mv "$scratch/dev" "$dev"
+refused "pass --replace" --dev 1.0.0-spiral.5-dev
+
+# What is published can't be laid out from it, by dist.sh or by the check that each release passes.
+if (dist_stage_release "$repo" 1.0.0-spiral.5-dev) 2> /dev/null; then fail "dist_stage_release took a -dev version"; fi
+[ "$(tree_sum "$repo/build/release-assets")" = "$published" ] || fail "a refused stage changed build/release-assets"
+if (dist_stage_dev "$repo" 1.0.0-spiral.5) 2> /dev/null; then fail "dist_stage_dev took a release's version"; fi
+if python3 -I "$tools/release_assets.py" check "$dev" 1.0.0-spiral.5-dev "$(git -C "$box/sdk" rev-parse HEAD)" sourceBranch=other \
+    > "$scratch/check6.log" 2>&1; then fail "the release check took a -dev version"; fi
+grep -q "development cut" "$scratch/check6.log" || fail "the release check doesn't say why: $(cat "$scratch/check6.log")"
+
+# The release of the same number is built from nothing, with its three architectures, and is another version in every file.
+: > "$CARGO_CALLS"
+build 1.0.0-spiral.5 > "$scratch/build6.log" 2>&1 || fail "the release after a --dev cut failed: $(tail -3 "$scratch/build6.log")"
+[ "$(cat "$CARGO_CALLS")" = "$(printf "$xtask %s\n" x86_64-linux-android armv7-linux-androideabi aarch64-linux-android)" ] \
+    || fail "the release built $(cat "$CARGO_CALLS")"
+[ "$(libraries 1.0.0-spiral.5)" = "arm64-v8a armeabi-v7a x86_64 " ] || fail "the release's AAR has $(libraries 1.0.0-spiral.5)"
+[ "$(at "$repo/PROVENANCE.json" architectures)" = '["arm64-v8a", "armeabi-v7a", "x86_64"]' ] || fail "the release doesn't name three"
+[ "$(tree_sum "$dev")" = "$devsum" ] || fail "the release changed the --dev cut"
+release=$repo/build/dist/sdk-1.0.0-spiral.5
+for extension in aar module pom; do
+    ours=$dev/sdk-android-1.0.0-spiral.5-dev.$extension theirs=$release/sdk-android-1.0.0-spiral.5.$extension
+    [ -f "$ours" ] && [ -f "$theirs" ] || fail "no .$extension to compare"
+    ! cmp -s "$ours" "$theirs" || fail "the --dev cut and the release have the same .$extension"
+    [ "$(cat "$ours.sha256")" != "$(cat "$theirs.sha256")" ] || fail "the two have the same sha256 of the .$extension"
+done
+for file in "$dev"/sdk-android-*; do
+    [ ! -e "$release/$(basename "$file")" ] || fail "the two share the file name $(basename "$file")"
+done
+
 echo "PASS: an existing version survives a release build; a version already there is refused unless --replace;"
 echo "      build-release.sh runs upstream's script only in the stage, refuses a dirty working copy unless --allow-dirty,"
-echo "      and names the working copy's commit in PROVENANCE.json, and the branch a detached checkout is told it is at"
+echo "      and names the working copy's commit in PROVENANCE.json, and the branch a detached checkout is told it is at;"
+echo "      a --dev cut is arm64-v8a alone, touches nothing that is published or committed, and no release step takes it"
